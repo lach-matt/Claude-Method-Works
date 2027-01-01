@@ -60,7 +60,7 @@ every n no row shows. Five of the ten bounds move, and two conditions are missin
 | electron beside proton | under 1 in 725; water's ties 1 in 250 | hydrogen; water | exact on the row above; estimate |
 | warmth | 310 K × light² × electron's weight | living; for the form alone it may be warmer | scaling exact for slow electrons |
 | gravity over light | 2e8 to 2e9 flesh, 2e10 to 4e10 bones, 1e13 to 2e14 bonds | form; bonds | estimate |
-| sky lasts | over the time light takes across the body | standing at all | a bare least, chosen |
+| sky lasts, *and grows slowly (1031)* | over the time light takes across the body; *under some 2 to 5 e-folds a second by n's own clock* | standing at all | a bare least, chosen; *an estimate* |
 | stock | 4.2e28 protons and neutrons, in the README's elements; fewer only if as much of the opposite kind is left over, and at the largest ℓ at least 95 in 100 of them (1009), or 90 if the rest's count comes from elsewhere or isn't kept (1013) | building | exact on its premises |
 | light, and a plane | on a plane | atoms | deduced |
 | R3's window | – | the same *list of levels* only, not the same body | no condition for a body |
@@ -72,7 +72,9 @@ every n no row shows. Five of the ten bounds move, and two conditions are missin
   electrons are slow and light (c13). *To build it one thing more is asked:* that the README's light and what n has turn
   into its own body (TAKER, 1006: needed is exact; that any n has it isn't known).
 - **An n unlike us only by its place on the wave differs in gravity alone** (premise: its stuff is our fields in our
-  amounts, by its own rulers). There one line is left, gravity under the body's own hold (c15): M's condition, derived.
+  amounts, by its own rulers). There one line is left above, gravity under the body's own hold (c15): M's condition,
+  derived. *And its sky may not grow too fast (1031). Kept at its depth, or as old as our sky, it is too fast for flesh
+  from 41 to 43 reaches down. Laid later, with a push that fits, it stands at any depth.*
 - **The best form, a clause at the end of the sentence:** *"They can stand where charges balance one to one, cores last,
   electrons are light and keep out of each other, and the sky is cold, lasting, stocked and weaker in gravity than the
   body's own hold; there the object has our README's shape in n's own atom lengths. Where one of these fails no such body

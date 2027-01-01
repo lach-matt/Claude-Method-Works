@@ -58,7 +58,7 @@ the down quark is than the up.
 | n's number, over ours | the same string (record, `ANYN-1001.md`, 4) | the same form to 1 in 100, in n's own atom lengths | goes on the same, speeds within twice |
 |---|---|---|---|
 | light's strength, sky's warmth to match | under 1.3 | 0.67 to 1.25; *however weak, never off by more than 2 in 100 up to iron* (estimate, g09) | 0.73 to 1.21 by iron's depths, 0.94 to 1.06 by iodine's (estimate) |
-| electron's weight beside the cores' | under 2.5; water's ties under some 7 | 0.44 to 1.8 (computed on hydrogen's join, the loosest; root law seen in its two kinds, g08) | some 0.87 to 1.15, warmth to match (estimate, from heavy water, recalled; by a hydrogen's hop 0.80 to 1.22) |
+| electron's weight beside the cores' | under 2.5 for plain hydrogen *(a list names no weight, 438; heavy hydrogen: under 6.9, 1031)*; water's ties under some 7 | 0.44 to 1.8 (computed on hydrogen's join, the loosest; root law seen in its two kinds, g08) | some 0.87 to 1.15, warmth to match (estimate, from heavy water, recalled; by a hydrogen's hop 0.80 to 1.22) |
 | sky's warmth over light² × electron's weight | – | while it neither freezes nor comes undone | 0.984 to 1.016, as a fever (estimate, g10) |
 | strong pull, its drawing half | over 0.90, perhaps 0.99 | by the cores' weights only | by the cores' weights only |
 | down less up, as neutron less proton | 0.51 to 7.6 MeV; ours 1.29 | asks nothing | asks nothing |

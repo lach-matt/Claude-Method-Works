@@ -91,8 +91,9 @@ best by clocks, not by a ruler.
 ## 4. What becomes of 943, 948, 949, 950, and c(n)
 - **943's place stands on paper only:** it takes a constant that steps, by the plain law a further sort of charge for
   each wall, and a further law of light. *By light as we know it, it shares ours, so no neighbour with atoms like ours
-  is there* (we'd have made its electrons: READ, `STEP-943.md`, 2). One without charge isn't shut out. *"Three or none"*
-  is so only if the dark energy's six copies live on the walls; with T it is six or none.
+  is there* (we'd have made its electrons: READ, `STEP-943.md`, 2; *and without looking for them: the Z's whole width,
+  the electron's magnetism and hydrogen's lines count every charged kind, 1034*). One without charge isn't shut out.
+  *"Three or none"* is so only if the dark energy's six copies live on the walls; with T it is six or none.
 - **949, 960:** with no light but ours along a wall, the README runs out into no other light there, and a dying hole
   counts none (deduced). *Kinds without charge could still take a share.* **948:** its limits stand. **950:** its four
   numbers are derived; its rows, light and reach are chosen.

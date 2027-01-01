@@ -24,8 +24,9 @@ adopted, 12 with M's sign (694). They lie at 81 places: the 81 counted where, no
 *37 rulers: 13 on the universe itself, 12 on what is in it, 4 that cut nothing, 4 the bulk's own, 4 our README's.*
 - **One for all, so another value is another *bulk*:** its constant, its gravity, ħ, the beat, eight directions, its
   filling, its kinds of force and pole. *729's number* steps the constant: cells of one kind, no regions.
-- **Tied, not free:** leak, Planck length, light by the beat and depth go with gravity (656, 811 to 815), gravity with
-  the four bends; push, gravity and light go together *if* 729 holds; stars go with gravity.
+- **Tied, not free:** leak, Planck length, light by the beat and depth go with gravity (656, 811 to 815; *1031: with
+  gravity's wave. What bodies feel goes with it only where n's sheet is held*), gravity with the four bends; push,
+  gravity and light go together *if* 729 holds; stars go with gravity.
 - **The energy conditions are tied too** (exact, r6). Which of 686's five a universe meets in its life follows from its
   push, its stuff and its space's own curve. By them alone the 16 kinds of sky are 6. 687: conditions *and* amounts.
 - **Not on the map yet:** *its space's own curve* (ours is flat to some 2 in 1,000, recalled); each *wall's* two sides;
