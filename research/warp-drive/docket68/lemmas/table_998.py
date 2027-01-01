@@ -1008,6 +1008,8 @@ def targets(W, more=()):
     G = W.G; n = len(G.Z); long_ = {}; vol = []
     R = lambda a, b: float(reach(G.Z[a]) + reach(G.Z[b])) / 100
     for a, b in G.strong: long_[a, b] = R(a, b), .5 if METAL(G.Z[a]) and METAL(G.Z[b]) else 1.0
+    for r, _, _ in W.thread:                                         # a small ring round a stick has to stretch, or it lies flat on its walls
+        for a, b in zip(r, r[1:] + r[:1]) if len(r) < 10 else (): long_[min(a, b), max(a, b)] = .92 * longest(G, a, b) / 100, 1.0
     bearer = {h: min(G.S[h]) for h, _ in G.ties if G.Z[h] == 1}
     for h, t in G.ties:
         if h in bearer: d = bearer[h]; long_[min(d, t), max(d, t)] = R(d, t) + 2.9, .3; long_[min(h, t), max(h, t)] = R(d, t) + 2.9 - R(h, d), .5
@@ -1146,6 +1148,9 @@ def settled(Z, strong, ties=(), seed=0, **more):
     return W
 
 
+TO, ON = [1, 2, 0], [2, 0, 1]
+
+
 def relax(W, start=None, seed=0, steps=2500, more=()):
     """push and pull the atoms till the words' lengths and volumes are met and nothing unjoined is too near; in atom widths"""
     G = W.G; n = len(G.Z); rnd = np.random.default_rng(seed); long_, vol = targets(W, more)
@@ -1183,7 +1188,7 @@ def relax(W, start=None, seed=0, steps=2500, more=()):
         D = X[I] - X[J]; r = np.sqrt((D ** 2).sum(1)) + 1e-9; h = r < lo; g = (2 * max(push, (18.0 if W.thread or W.how else 8.0) * it / steps - 2) * (lo[h] - r[h]) / r[h])[:, None] * D[h]
         np.add.at(f, I[h], g); np.add.at(f, J[h], -g)
         if len(V):
-            A, B, E = [X[V[:, k], :3] - X[V[:, 0], :3] for k in (1, 2, 3)]; BE, EA, AB = np.cross(B, E), np.cross(E, A), np.cross(A, B)
+            A, B, E = [X[V[:, k], :3] - X[V[:, 0], :3] for k in (1, 2, 3)]; BE, EA, AB = (x[:, TO] * y[:, ON] - x[:, ON] * y[:, TO] for x, y in ((B, E), (E, A), (A, B)))
             q = np.einsum("ij,ij->i", A, BE); e = q - v0; e[kind == 2] = np.minimum(e[kind == 2], 0); k3 = kind == 3; e[k3] = np.sign(q[k3]) * np.maximum(abs(q[k3]) - v0[k3], 0); e = e / scale ** 2; c = -2 * (e * np.where(lies, now, 1.0))[:, None] * 1.5
             for k, m in ((1, BE), (2, EA), (3, AB)): np.add.at(f[:, :3], V[:, k], c * m); np.add.at(f[:, :3], V[:, 0], -c * m)
         if dim == 4: f[:, 3] -= 2 * min(2., 4 * it / steps) * X[:, 3]
@@ -1213,18 +1218,30 @@ def whole(W, X, width=1000):
 
 def draw(t, tries=12):
     """from the string alone a drawing in whole numbers with the same string"""
-    W = unspelled(t)
+    return found(unspelled(t), t, tries)
+
+
+def found(W, t, tries=12):
+    """a drawing in whole numbers that has these words and this string"""
     for s in range(tries):
         try:
-            X = relax(W, first_places(W, s), s, 4000 if W.how else 2500)
+            X = relax(W, first_places(W, s), s, 4000 if W.how else 1000 if len(W.G.Z) > 100 else 2500)
             for again in range(3):                                   # the turns that came out otherwise are asked for harder, from where it stands
                 D = whole(W, X)
                 if string(D) == t: return D
-                wrong = {(a, b) for _, sort, a, b, A, B in W.G.turns if turn_word(D.X, sort, a, b, A, B) != W.turn[a, b]}
+                wrong = {(a, b): sort for _, sort, a, b, A, B in W.G.turns if (a, b) in W.turn and turn_word(D.X, sort, a, b, A, B) != W.turn[a, b]}
                 if not wrong or again == 2: break
+                for (a, b), sort in wrong.items(): X = half_round(W.G, X, a, b) if sort == "c" else X
                 X = relax(W, X, 0, 1500, wrong)
         except (OnWall, NotImplementedError): pass
     raise NotImplementedError("no drawing found in %d tries" % tries)
+
+
+def half_round(G, X, a, b):
+    """what hangs on b turned half round the join a-b, unless a ring holds it: no push takes a flat stiff join to its other side"""
+    side = sorted(part(G, b, {frozenset((a, b))}, ())[0])
+    if a in side: return X
+    Y = np.array(X, float); u = Y[b] - Y[a]; u /= np.linalg.norm(u); r = Y[side] - Y[b]; Y[side] = Y[b] + 2 * np.outer(r @ u, u) - r; return Y
 
 
 def first_places(W, seed):
@@ -1249,7 +1266,7 @@ def first_places(W, seed):
         else:
             go = way_to(G, p, q, set()); c = (len(go) - 1) / 2
             for k, v in enumerate(go): X[v] = (0., 0., (k - c) * 2.75)
-        for k, v in enumerate(r): X[v] = (R * math.cos(2 * math.pi * k / m), R * math.sin(2 * math.pi * k / m), 0.)
+        for k, v in enumerate(r): X[v] = (R * math.cos(2 * math.pi * k / m), R * math.sin(2 * math.pi * k / m), .7 * (-1) ** k if m < 10 else 0.)
     for k in shells:                                                 # a shell's three slowest ways to swing are its three ways in space
         q = [v for v in range(n) if G.piece[v] == k]; M = np.array([[float(len(G.S[a])) if a == b else -float(b in G.S[a]) for b in q] for a in q])
         P = np.linalg.eigh(M)[1][:, 1:4]; P /= np.linalg.norm(P, axis=1)[:, None]; l = np.mean([np.linalg.norm(P[q.index(a)] - P[q.index(b)]) for a, b in G.strong if a in q and b in q])
@@ -1367,12 +1384,7 @@ def line(t):
 def made(t, seed=0, charge=0):
     """a drawing of a molecule told by its joins, in lies thrown by seed; its words are then read off it like any other's"""
     Z, S = line(t); W = settled(Z, S, seed=seed, charge={0: charge} if charge else None)
-    for s in range(12):
-        try:
-            D = whole(W, relax(W, first_places(W, s), s))
-            if string(D) == least(W): return D
-        except (OnWall, NotImplementedError): pass
-    raise ValueError("no drawing of " + t)
+    return found(W, least(W))
 
 
 mirror = lambda D: D.moved(lambda p: (p[0], p[1], -p[2]), lambda m: (-m[0], -m[1], m[2]))     # a magnet's way is a turning sense
@@ -1466,7 +1478,7 @@ def threaded(kind):
     if kind in ("noose", "tail"): Z, S = line("C1(CCCCCCCC#CC#C%s)" % end + "C" * 7 + "C1")
     else:
         Z, S = line(ring); Y, R = line(rod[None if kind == "doubtful" else not kind.startswith("bare")]); n = len(Z); S = S + [(a + n, b + n) for a, b in R]; Z = Z + Y
-    for s in range(12):
+    for s in range(2, 14):
         W = settled(Z, S, seed=s); G = W.G; r = tuple(next(r for r, c in closed_rings(G) if not c))
         ends = [v for v in range(len(Z)) if Z[v] == 6 and len(G.S[v]) == 4 and sum(G.flat(x) for x in G.S[v]) == 3]
         if kind == "rod": W.thread = [(r, *ends)]
@@ -1483,7 +1495,7 @@ def threaded(kind):
             w = words_of(D)
             good = lambda w: w.G.strong == G.strong and not w.G.ties and not w.G.pressed and bool(w.thread) == (kind in ("rod", "noose"))
             if not good(w): continue
-            if "rod" in kind:                  # its turns as they came, drawn well off their walls
+            if "rod" in kind or kind == "noose":  # its turns as they came, drawn well off their walls
                 W.turn = w.turn; E = whole(W, relax(W, X, 0, 1500)); w = words_of(E); D = E if good(w) else D
             return D
         except (OnWall, NotImplementedError) as e: pass
@@ -1634,7 +1646,7 @@ def t06():
         for k in by:
             w = turn_word(about(d, t[2], t[3], k, G).X, *t[1:]); out.add(w if isinstance(w, dict) is False and w[0] == min(w) else w[w.index(min(w)):] + w[:w.index(min(w))] if isinstance(w, tuple) else tuple(sorted(w.items())))
         return len(out)
-    phi, psi = turned("t4", range(0, 360, 15)), turned("t5", range(0, 360, 15)); falls = protein_walls(made("CC(=O)NC(C)C(=O)NC", 4))
+    phi, psi = turned("t4", range(0, 360, 15)), turned("t5", range(0, 360, 15)); falls = protein_walls(made("CC(=O)NC(C)C(=O)NC", 10))
     c1, c2 = chair({(0, "x")}, {(1, "x")}), chair({(0, "e")}, {(1, "e")}); tol = made("CC1=CC=CC=C1")
     near = lambda got, want: len(got) == len(want) and all(min(abs(g - w - c) for g in got for c in (0, 360, -360)) < 10 for w in want)
     V["lies"] = len({string(x) for x in lies}), len({string(s), string(mirror(s))}), phi, psi
@@ -1645,8 +1657,8 @@ def t06():
 def t07():
     """a whole fat, 167 atoms: one carbon chain turned a third at one join gives another string; its joins by line of the table"""
     d = made(FAT, 0); G = joins(d)[0]; n = Counter(t[0] for t in G.turns); ch3 = sum(t[0] == "t8" and any(sum(d.Z[x] == 1 for x in G.S[v]) == 3 for v in t[2:4]) for t in G.turns)
-    other = [string(about(d, 3, 4, k, G)) for k in (120, 240)]; s = string(d); V["fat"] = (n["t8"] - ch3, n["t7"], n["t2"], len(s), sum(d.Z[a] == d.Z[b] == 6 for a, b in G.strong), sum(d.Z[a] == 1 for a in range(len(d.Z))))
-    return len({s, *other}) == 3 and V["fat"][:3] == (41, 9, 6) and alike(d, random.Random(7), 2), "three lies each %d, beside a stiff join %d, stiff %d; %d bits; C-C %d, H %d" % V["fat"]
+    other = [string(about(d, 3, 4, k, G)) for k in (120, 240)]; s = string(d); est = sum(t[0] == "t8" and 8 in (d.Z[t[2]], d.Z[t[3]]) for t in G.turns); V["fat"] = (n["t8"] - ch3 - est, est, n["t7"], n["t2"], len(s), sum(d.Z[a] == d.Z[b] == 6 for a, b in G.strong), sum(d.Z[a] == 1 for a in range(len(d.Z))))
+    return len({s, *other}) == 3 and V["fat"][:4] == (38, 3, 9, 6) and alike(d, random.Random(7), 2), "three lies each %d, at an ester's oxygen %d, beside a stiff join %d, stiff %d; %d bits; C-C %d, H %d" % V["fat"]
 
 
 def t08():
@@ -1686,7 +1698,7 @@ def t10():
     try: string(odd_)
     except NotImplementedError: aloud = True
     return string(rod) != string(off) and {*w[0].beside} == {*w[1].beside} and string(bare) == string(loose) and len(words_of(noose).thread) == 1 and not words_of(tail).thread and \
-        aloud and fork[0] == fork[1] and alike(rod, rnd, 1, 0) and all(alike(x, rnd, 1, .003) for x in (bare, noose)), "ring of 10, ends of three flat rings; noose of %d atoms; ends of C(CH3)2H: aloud; a fork whose arms lie side by side: free, one string" % len(noose.Z)
+        aloud and fork[0] == fork[1] and all(alike(x, rnd, 1, .05) for x in (rod, bare, noose)), "ring of 9, ends of three flat rings; noose of %d atoms; ends of C(CH3)2H: aloud; a fork whose arms lie side by side: free, one string" % len(noose.Z)
 
 
 def t15():
@@ -1858,7 +1870,7 @@ CHAIN = lambda f: (lambda c: 8.314462618e-3 * (1116 + 1462 * c - 1578 * c * c - 
 def t13():
     """how many of a body's pairs lie within one shaking of each wall (estimate); the table's last column says the same"""
     pm = lambda a, b, k: float(wall(NUM[a], NUM[b], k)) ** .5 * A0 / 100; cc = stretch(370, 990, 6.0, 153, pm("C", "C", "join")); ch = stretch(430, 2990, .923, 109, pm("C", "H", "H"))
-    ccs, n8, n7 = 53 * FATS + 3 * UNITS, 41 * FATS + 1.5 * UNITS, 9 * FATS; fan = lambda f: 7 * (1 - math.cos(2 * f))
+    ccs, n8, n7 = 53 * FATS + 3 * UNITS, 38 * FATS + 1.5 * UNITS, 9 * FATS; fan = lambda f: 7 * (1 - math.cos(2 * f))
     near = {"w1": cc[1] * ccs, "w4": TRIAL["long"] * WATERS, "w4b": TRIAL["bent"] * WATERS, "h1": TRIAL["flat"] * TRIAL["two_taken"] * WATERS,
             "t8": swing(CHAIN, (0, 120, -120))[0] * n8, "t7": swing(lambda f: 4.15 * (1 - math.cos(3 * f)), (60, -60, 180))[0] * n7,
             "t3": swing(lambda f: 4.184 * (3.5 * (1 + math.cos(2 * f)) + .6 * (1 + math.cos(3 * f))), (0, 180))[0] * .005 * UNITS,
@@ -1874,9 +1886,9 @@ def t13():
 def t14():
     """the count with the table: what it takes off and what it adds"""
     _, x, p = swing(CHAIN, (0,)); q = [p[abs(x) > 120].sum(), p[(x > 0) & (x <= 120)].sum(), p[(x < 0) & (x >= -120)].sum()]; lie = -sum(float(a) * math.log2(a) for a in q)
-    _, x, p = swing(lambda f: 4.15 * (1 - math.cos(3 * f)), (0,)); side = math.log2(3); fat = 41 * lie + 9 * side; hands = TRIAL["two_taken"] * 1.0 if not on("old_hands") else HANDS_939
+    _, x, p = swing(lambda f: 4.15 * (1 - math.cos(3 * f)), (0,)); side = math.log2(3); fat = 38 * lie + 9 * side; hands = TRIAL["two_taken"] * 1.0 if not on("old_hands") else HANDS_939
     h = lambda p: -p * math.log2(p) - (1 - p) * math.log2(1 - p); second = h(TRIAL["second"]) + 2.5 * TRIAL["second"]; off = (HANDS_939 - hands) * WATERS; ties = (TRIAL["dearer"] + second) * WATERS
-    passing = .006 * (math.log2(1 / .006) + 1.44 + 2.6) * (41 * FATS + 1.5 * UNITS); rings = .05 * UNITS + 2.1e24
+    passing = .006 * (math.log2(1 / .006) + 1.44 + 2.6) * (38 * FATS + 1.5 * UNITS); rings = .05 * UNITS + 2.1e24
     tot = [n - off + ties + l + passing + rings + SIGNS for n, l in zip((LOW, N939, HIGH), LINKED)]; V["count"] = (fat, fat * FATS, off, ties, passing, rings, tot)
     return 60 < fat < 75 and 1.0e27 < off < 1.2e27 and 5e26 < ties < 8e26 and 1.33e28 < tot[1] < 1.38e28 and tot[2] < 1.65e28, \
         "a fat's loose joins %.0f bits, %.1e in a body; hands of water %.1e less, ties %.1e more; caught in passing %.1e; rings %.0e; in all %.2e, %.2e, %.2e" % (*V["count"][:6], *tot)

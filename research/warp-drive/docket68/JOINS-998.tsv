@@ -1,7 +1,7 @@
 id	kind	elements	number	unit	ground	label	how many of a body's lie within their shaking of it
 r.H	reach: half a join's length	H	62	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 32.6 pm here	READ	see w1, w2
 r.He	reach: half a join's length	He	53	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 28 pm here	recalled	-
-r.Li	reach: half a join's length	Li	242		0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 128 pm here	recalled	see w1, w2
+r.Li	reach: half a join's length	Li	242	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 128 pm here	recalled	see w1, w2
 r.Be	reach: half a join's length	Be	181	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 96 pm here	recalled	-
 r.B	reach: half a join's length	B	158	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 83.4 pm here	READ	see w1, w2
 r.C	reach: half a join's length	C	143	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 75.7 pm here	READ	see w1, w2
@@ -11,7 +11,7 @@ r.F	reach: half a join's length	F	114	0.01 of the place's own atom width	mean of
 r.Ne	reach: half a join's length	Ne	110	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 58 pm here	recalled	-
 r.Na	reach: half a join's length	Na	301	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 2; 159.4 pm here	READ	see w1, w2
 r.Mg	reach: half a join's length	Mg	266	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 141 pm here	recalled	-
-r.Al	reach: half a join's length	Al	229		0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 121 pm here	recalled	see w1, w2
+r.Al	reach: half a join's length	Al	229	0.01 of the place's own atom width	measured lengths in crystals, the common list of 2008; 121 pm here	recalled	see w1, w2
 r.Si	reach: half a join's length	Si	206	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 109.0 pm here	READ	see w1, w2
 r.P	reach: half a join's length	P	198	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 105.0 pm here	READ	see w1, w2
 r.S	reach: half a join's length	S	197	0.01 of the place's own atom width	mean of computed lengths, 1906.11724, table 1; 104.0 pm here	READ	see w1, w2
@@ -147,11 +147,11 @@ t4	turn, flat N to four arms	N of two or three joins beside an atom of four	2 or
 t5	turn, protein's second angle	C that holds a lone O and an N, beside C with an N, an H and one arm more	2	lies, wall where that one arm more lies in the flat	walls at 60 and 240 degrees, between helix and sheet; glycine has no such arm and isn't told	ours	2e24 (4 in 100, recalled)
 t6	turn, flat carbon with like sides	a ring of five or six flat atoms, or two like arms; the other end has one arm that isn't H	2	lies, wall where that arm lies in the flat	side rings of proteins stand upright, ridge 3 kT; with none such or more than one it isn't told	ours	5.8e22
 t7	turn, flat carbon with unlike sides	one arm stiffer: lone O or S, then N of two, then C of three	3	lies, walls where the other arm passes an arm	beside a double bond an arm lies over it; ridge 3 kT	ours	1.7e24: 2 in 100
-t8	turn, every other join of atoms that aren't metals	four arms to four, or to O S Se of two	3	lies, walls where an arm passes an arm; at an ester's O only where neither is H	the order of all arms round the join, ridge 5 kT; rings of six and up too, so the two chairs are two things if they differ	ours	3.6e24: 8 in 1,000
+t8	turn, every other join of atoms that aren't metals	four arms to four, or to O S Se of two	3	lies, walls where an arm passes an arm; at an ester's O only where neither is H	the order of all arms round the join, ridge 5 kT; rings of six and up too, so the two chairs are two things if they differ	ours	3.4e24: 8 in 1,000
 t9	turn, not told	at a metal; at a tie; at an O or S that bears only H beyond, but on a flat end; with a straight chain between but for t3; at CH3 it makes no odds	1	lies	no ridge, or told by h4	ours	-
 t10	screw of flat rings	along the outer rim of fused flat rings, where the rings turn by 180 degrees or more round three fused atoms or more; round two, if both ends bear more than H	2	lies, left or right, for each five (four) atoms in a row, wall where they lie flat	they can't lie flat, ridge 6 kT and far more	ours, on recalled	none
 k1	a small ring lets nothing through	rings whose joins, each at its longest, can't go round an atom at the wall of w5	360	degrees in all	of seven carbons or fewer (exact)	ours	-
-k2	a wide end	an end that branches, or has a ring	0.86		of the wall of w1, for each strand that has to go through at once, round which the ring goes at the wall of w5	arms may be laid side by side and taken one by one; if all of the ring's joins at their longest are too short even so, it is held	ours	-
+k2	a wide end	an end that branches, or has a ring	0.86	of the wall of w1, for each strand that has to go through at once, round which the ring goes at the wall of w5	arms may be laid side by side and taken one by one; if all of the ring's joins at their longest are too short even so, it is held	ours	-
 k3	inside a cage	a piece within a closed shell of small rings	1/2	of a full turn of the sky	inside or out	ours	-
 e1	electrons	each piece that hangs together by joins	1	whole number	a charged side group, a stray charge	ours	none, but where a hydrogen hops
 e2	unpaired electrons	each metal atom, if told	1	whole number	iron with four or with five	ours	none

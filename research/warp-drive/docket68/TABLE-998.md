@@ -1,8 +1,8 @@
 # The table that row ENCODE was owed: what is joined, how near, which way turned (item 998, after S0)
-*[2027-01-01.]* Second reader: `CHECK-TABLE-998.md`; what was found in both looks is mended since (part 8). *(The
-program's own trial t12 is being brought in line with the last seven lines.)* The table is data: `JOINS-998.tsv`, 157
-lines. `lemmas/table_998.py` (own code, t01 to t18 in 53 s, 26 broken copies caught) reads every number from it;
-`lemmas/Table998.lean` (core only, **[L]**). Labels: exact, computed, estimate, deduced, READ (at the source), recalled.
+*[2027-01-01, its first edition.]* Second reader: `CHECK-TABLE-998.md`; what was found in both looks is mended since, or
+told (part 8; 0, 3). The table is data: `JOINS-998.tsv`, 157 lines. `lemmas/table_998.py` (own code, t01 to t18 in 50 s,
+26 broken copies caught) reads every number from it; `lemmas/Table998.lean` (core only, **[L]**). Labels: exact,
+computed, estimate, deduced, READ (at the source), recalled.
 *Trial*: my own runs, folder `work`. 441 and 901 hold. **Words.** *Join*: a chemical bond. *Tie*: what a hydrogen, or a
 big metal ion, leans on. *Arm*: a join or tie as seen from its atom. *Lie*: one of the ways a thing can stand. *Ridge*:
 where few are found, between two lies; it counts from 3 kT at a body's warmth. *kT*: what warmth gives a thing to shake
@@ -31,16 +31,18 @@ body's README is 1.4e28 bits (1.2 to 1.6e28, estimate): 939's figure again, by 9
    holds for one instant only.
 3. **Right on a wall in their best lie,** so without a string there: a hydrogen midway between two fluorines, and three
    hydrogens in a ring. A hair off it they have one, and shaking gives them two. A body holds neither. Hard by a wall in
-   their best lie: [2.2]paracyclophane, a bare ring of four carbons and an oxygen, and in a body the copper of its
-   blood, 132 degrees beside 135 (second reader).
+   their best lie (second reader): [2.2]paracyclophane, a bare ring of four carbons and an oxygen, an amide's nitrogen on
+   a flat ring with one iodine beside it, zinc with five arms halfway between its two shapes, and in a body the copper
+   of its blood, 132 degrees beside 135. Shaken by 4 pm, these get more than one string.
 4. **Joined that aren't:** the tips of a cage of five carbons, 187 pm apart, and two sulphurs across a ring of four
    (second reader). No distance mends it, for a body's own joins are stretched as far now and then.
 5. **100 of the 157 lines are recalled,** most of them reaches of elements no body holds. 15 are READ; 42 are choices.
 6. **Quanta alone carry some joins past their wall:** some 4e12 of 6.6e26 pairs of joined carbons at any instant
    (estimate). The string calls those broken.
-7. **Its strings are exact, not short:** 3,870 bits for a fat where 939's code takes 92. The count is on 939's price.
+7. **Its strings are exact, not short:** 3,860 bits for a fat where 939's code takes 92. The count is on 939's price.
 8. *"The same at every point"* is exact for how wide the atom is **[L]** (`same_side`, `vol_wider`). If nuclei weigh
-   otherwise, lengths move by up to 2 in 1,000 in R3's window (READ, `CHECK-LINKS-998.md`); known lengths keep 6 in 100.
+   otherwise, lengths move by up to 2 in 1,000 in R3's window (READ, `CHECK-LINKS-998.md`); from their walls the lengths
+   on my list keep 7 in 100 (t01), iodine's next molecule 5, and caesium's second ring only 7 in 1,000.
 ## 1. The walls (numbers in shares of the two reaches, or of the two breadths; the unit is the place's atom width)
 | wall | where | why there | in a body, within one shaking of it |
 |---|---|---|---|
@@ -111,7 +113,7 @@ and 35 there are mostly 3 in 100 more than the least, and never over 15. So by m
 | 939's code | 1.39e28 (1.2 to 1.6e28) |
 | water's hands, told at four arms only: 0.64 bits a water, not 1.42 | -1.1e27 |
 | water's ties at the new wall, by 939's own coder; hydrogens that lean on two | +6.5e26 |
-| loose joins: in 939's figure already; by this table 68 bits a fat, 6.2e26 (72 and 85 before) | 0 |
+| loose joins: in 939's figure already; by this table 64 bits a fat, 5.9e26 (68 before the second look: 4e25 less, 3 in 1,000, not taken off) | 0 |
 | joins caught in passing; rings of five and six | +3e25; +5e24 |
 | links and turns (S0's second reader); charge and magnets | +1.1e26 (2e25 to 3.9e26); +2e23 |
 | **the README of a body** | **1.4e28 (1.2 to 1.6e28); the sum is 1.36e28** |
@@ -126,15 +128,38 @@ and 35 there are mostly 3 in 100 more than the least, and never over 15. So by m
 ## 6. What it does for the rows
 | row | what it may say now, exact words | on which ground | |
 |---|---|---|---|
-| ENCODE | the second reader's short words, in part 7 | none; the table is a definition | stands |
+| ENCODE | the second reader's short words, in `WORDS-998-TABLE.tsv` | none; the table is a definition | stands |
 | R3 | as its second reader put it | the law of quanta | unchanged |
 - *For M to hear:* 828's sentence, on hands and sides, leaves the row and is the table's now.
 ## Words to change
 They stand in `WORDS-998-TABLE.tsv`: those for other pages are carried, those for the theorem and the maps wait.
-## 8. Mended since the second reading
-*"Shaken": each atom moved by chance, 4 pm each way, hydrogen 8. Checked by the reader's drawings (t18) and mine (t17).*
-- *The reader's program holds the table as it was* (its k02 to k06 and k12 find faults that are gone now).
+## 8. Mended since the second reading, and since its second look
+*"Shaken": each atom moved by chance, 4 pm each way, hydrogen 8. Checked by the reader's drawings (t18; k01 to k13 of
+`check_table_998.py`, which passes beside this table in 8 s) and by mine (t17).*
+| line | what was | what is, and why so | how checked |
+|---|---|---|---|
+| *first look:* t2, now t2b | crowded flat rings told by side only: left and right, one string | left or right *instead of* the side: such rings stand upright, just where the side has its wall | at 75 and at 90 degrees; two rings of ten (trial) |
+| t10, new | screws of flat rings: one string | a sign for each five atoms in a row on the rim where the rings turn by half a turn | six rings; four and five, and flat ones, stay untold (trial) |
+| h3 | no nitrogen of three joins told | told where it is surely upright, not only in rings of three with O, N or a halogen; the ridge is 7 kT and more (recalled) | with chlorine in a ring of three; with H, F and CH3; an amide's stays untold |
+| h4 | blood's iron beside the wall | threes with two opposite arms aren't told. A wall at 3/5 would stand on iron metal's own corners (0.58); this way no number has to move | 0, 36, 40, 50 pm out of the ring, 40 shakes each |
+| h4b, h7 | boron cages on a wall | no hand for boron or carbon of five joins; a closed shell has one of its own | boron cage; marked shell of sixty |
+| t0 | arms that lie right over each other (t8) | not told where a bridge holds them so | cage of eight carbons |
+| k2 | "held" though the ring could go round all arms at once | held only if the ring at its longest can't hold as many strands as must go through at once; else it is led off in whole numbers, or the program stops aloud | the reader's fork: one string on and off; mine |
+| t3 | a two-armed carbon in a ring of three taken for straight (a plain fault) | straight only outside rings of up to seven | that ring, 30 shakes |
+| w4, w4b | 350 pm, 30 degrees | 340 pm, 35 degrees (part 4) | three simulated waters; the reader's own two |
+| ties | a knot closed by a tie: one string, no word | stops aloud | the reader's knot and mine; the plain ring has a string |
+| others | near the tie's wall halved by mistake; four fluorines flat on xenon, diborane, a flat pair of bases refused; carbon on magnesium "pressed"; iodine's next molecule joined; a hydroxyl's swing told | counted singly; each has a string; joined; not joined; not told, its ridge is under 3 kT | t13, t18 |
+| *second look:* r.Al, r.Li | a piece of aluminium had no joins: 286 pm, wall 278; lithium's second ring of neighbours 3 pm from the wall | reaches 121 and 128 pm, from the list the other metals have (recalled): walls 303 and 320 | k07. Caesium's and cerium's second ring stays 4 to 5 pm from the wall, and has many strings when shaken |
+| t2b | a wall just where a hydroxyl lies flat between two neighbours (thyroid hormone, vitamin E) | told only where the other end's arms go on; N, O or F beside the join count half | k04: 30 shakes each, one string |
+| h3 | nitrogen of a nitrate and of a nitro group called upright | O on the line's list only with two joins | k05 |
+| t3, the program | it broke off at a two-armed carbon in a small ring beside one with four arms | the straight arm is passed over there | k06: cyclohexyne; 80 crowded heaps |
+| k2 | "held" by a hair, for a ring of nine at an end of two single carbons | 0.86 of the wall, not 1: two strands shifted along each other lie nearer. The program's own rod and noose now have a ring of nine, its joins drawn at about 186 pm: it is a test of the rule and no thing one would find | k08; t10 |
+| t8, t9 | at an ester's oxygen, and at S-H, turns told over ridges of 0.5 to 2.3 kT | at an ester's oxygen only arms that aren't H count; S-H as O-H | k09 |
+- *Three of the reader's 13 broken copies slip through now* (k06, k07, k13): they ape faults that are gone.
+- *In the program only, no line:* in the way back a stiff join that comes out on its wrong side is turned half round.
 *Least sure:* who lies beside whom (702's guess of 40 bits a fat still stands in for it; a bag of fats in a bag wasn't
-tried, only a guest in a cage of carbon); the recalled ridges; what a tie more costs.
+tried, only a guest in a cage of carbon); the recalled ridges; what a tie more costs; whether more such slips are hidden:
+the second look found seven with a few dozen drawings.
 
-**For M, in plain words.** See the last paragraph of `CHECK-TABLE-998.md`, which takes this one's place.
+**For M, in plain words.** See the last paragraph of `CHECK-TABLE-998.md`, which takes this one's place. The slips it
+names are mended here, and the row stands.
