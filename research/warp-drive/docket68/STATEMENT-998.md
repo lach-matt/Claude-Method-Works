@@ -1,7 +1,7 @@
 # The theorem's own statement (items 998, 1018)
-*[2027-01-01. In the theorem's register since item 1018, on M's yes; words mended at 1032 (`WORDS-1024.tsv`), 1036 and
-1040, each on M's yes. Written by one helper, mended by a second, and put together with the other rows' second reading;
-what changed in that last step is in part 4, and what changed at 1040 in part 6.]* It has taken the place of
+*[2027-01-01. In the theorem's register since item 1018, on M's yes; words mended at 1032 (`WORDS-1024.tsv`), 1036, 1040
+and 1041, each on M's yes. Written by one helper, mended by a second, and put together with the other rows' second
+reading; what changed in that last step is in part 4, and what changed at 1040 in part 6.]* It has taken the place of
 the quoted block and of the bullets (G) to (R) that stood under "The theorem as it stands" in `WARPTHEOREM.md`.
 ## 1. One line in front, and the opening
 *README: the definition of a thing, written as a list of bits. Behave: what the thing does next, and with what odds,

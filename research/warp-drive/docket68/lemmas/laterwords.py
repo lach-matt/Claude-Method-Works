@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""laterwords.py -- do a change's new words still stand, or did a later item (1040) change the longer passage they lie in?
-stands(file, new): True if the new words stand in the file, or if they lie in the old text of a change carried at 1040, and that
+"""laterwords.py -- do a change's new words still stand, or did a later item (1040, 1041) change the longer passage they lie in?
+stands(file, new): True if the new words stand in the file, or if they lie in the old text of a change carried then, and that
 change's own new text stands there.  Older checks of carried words ask here.  --selftest: three checks, one of them a false text."""
 import csv
 import os
@@ -15,7 +15,7 @@ def later():
     out = []
     for f in LISTS:
         with open(os.path.join(D, f), encoding="utf8") as q:
-            out += [(flat(r[2]), flat(r[3])) for r in csv.reader(q, delimiter="\t", quoting=csv.QUOTE_NONE) if r[-1] == "carried (1040)"]
+            out += [(flat(r[2]), flat(r[3])) for r in csv.reader(q, delimiter="\t", quoting=csv.QUOTE_NONE) if r[-1] in ("carried (1040)", "carried (1041)")]
     return out
 
 
