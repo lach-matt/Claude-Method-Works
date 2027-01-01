@@ -104,7 +104,8 @@ leans on a field that nobody has seen, and on its law.
   constant still allows a slant. It speaks of a law and not of how the sky began. 660 is a reason for it and isn't
   needed.
 - **How alike must they be? New.** The two ℓ have to agree to 1 part in 7e11 at 0.667 nm (so the record, too), and to 1
-  in 1e11 to 5e11 at 10.607 µm with the fewest lines. *[1053: for a body's hole; a wide one on its way to its end passes a
+  in 1e11 to 5e11 at 10.607 µm with the fewest lines. *[1053: for a body's hole; a wide one on its way to its end passes
+  a
   width, five times a body's, where it is 1 in 7e14]* It eases as the third power of their number (estimate). The fading
   gives 1e40 times better. A measurement sees tenths. *So SIDES can be denied from here, and never shown from here.*
 
