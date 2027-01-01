@@ -10,7 +10,8 @@ with.
 
 **The answer.** *The table is written, and row ENCODE can stand with no premise named: that hangs on no single line of
 it. This is its first edition, with the second look's seven lines in (the reach of aluminium and of lithium, h3, t2b,
-t8, t9, k2). A slip found later makes a new edition; the row stays.* It is a definition: two atoms are joined when
+t8, t9, k2). A slip found later makes a new edition; the row stays.* It is a definition, of the look alone.
+How a thing behaves follows from its list and its place (1035). Two atoms are joined when
 nearer than a set share of their two reaches, and hands, sides and turns are told by signs. Nothing is refused for want
 of a line; but what lies right on a wall has no string, and the program stops aloud at some things. All the cases asked
 for come out alike or unlike as they should, and 24 of 24 drawings come back from the string alone. *The count of a

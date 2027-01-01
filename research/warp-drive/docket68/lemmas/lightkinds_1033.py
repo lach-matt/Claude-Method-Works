@@ -343,11 +343,12 @@ def selftest(quiet=False):
     al_ = set(" ".join(TEN.values()).split()) | set(" ".join(SIXTEEN).split())
     hid = [n for n, v in list(R.items())+list(P.items()) if v[3] == "untold"]
     t("t22", al_ <= set(CODE) and len(TEN) == 10 and hid == ["OURS","B3s","B4ds","R5","ARRIVALs","SOURCEs","TURN","TAKER","GATHER"], f"first thoughts and LIGHTREC's kinds have a place; untold: {hid}")
+    import laterwords
     miss = []; WL = words_list()
     for fn, old, new in WL:
         with open(os.path.join(D68, fn), encoding="utf-8") as h: x = h.read()
         x, old, new = (" ".join(y.replace("\n> ", "\n").split()) for y in (x, old, new))                     # lines may have been filled anew since
-        if x.count(old) != 1 and new not in x: miss.append((fn, old[:40], x.count(old)))
+        if x.count(old) != 1 and not laterwords.stands(fn, new): miss.append((fn, old[:40], x.count(old)))
     t("t23", not miss and len(WL) == 40, f"each old text of the 40 changes stands once in its file, or is mended {miss}")
     t("t24", all(3 < least_q(N,e)/readme_q(N,e) < 5 and 2.9 < spot_q(N,e)/least_q(N,e) < 3.2 for e in ELL), "the very least is 4 to 5 times the old colour, a third of «well within»")
     t("t25", least_q(N,ELL[1]) > 2*hbar*c/r_small(N,ELL[1])/eV > readme_q(N,ELL[1]), "the very least is over print's theorem, the old colour under it")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""register_1018.py -- is the theorem's register what M said yes to (items 1018, 1032 and 1036)?  Own code; it reads and adds nothing.
+"""register_1018.py -- is the theorem's register what M said yes to (items 1018, 1032, 1036 and 1040)?  Own code; it reads and adds nothing.
 
 It holds five places against one another: ROWS-998.md (the page M saw), ROWS-998.tsv and PREMISES-998.tsv (the tables),
 STATEMENT-998.md, WARPTHEOREM.md ("The theorem now", "The register now") and warptheorem.py (REGISTER_1018), and sees that
@@ -18,7 +18,9 @@ the register as it stood from 331 to 1017 is still there word for word.
   r12 mended    1032 is in the record with M's yes; each of its changes of words stands in its file, and no old word is left
   r13 light     1036 is in the record with M's yes; its changes stand too, in the theorem's own page as well; the table «The light in
                 the theorem» is one text in two places and names every row and premise it speaks of as the register does
-The page that M saw at 1018 is kept as it was sent. So r05 and r06 put the words of 1036 and 1032 back (the lists say which) before
+  r14 defines   1040 is in the record with M's yes; its changes stand, each once, in the theorem's own page as well; the README is
+                told as a definition, LOADED claims no maker, and HEAVY's number, which M hasn't been shown, still waits
+The page that M saw at 1018 is kept as it was sent. So r05 and r06 put the words of 1040, 1036 and 1032 back (the lists say which) before
 they hold the tables and the statement against it.
 Run: --selftest | --mutants | nothing: the selftest.  Some 15 s, Lean and the loading of warptheorem.py included.
 """
@@ -59,15 +61,17 @@ def load():
             "rows": table(rd("ROWS-998.tsv")), "prem": table(rd("PREMISES-998.tsv")), "page": rd("ROWS-998.md"),
             "state": rd("STATEMENT-998.md"), "wt": rd("WARPTHEOREM.md"), "rec": rd("M-RULINGS-2026-10-03.md"),
             "lean": rd("lemmas/Statement998.lean"), "signs": rd("SIGNS-998.md"), "premtext": rd("PREMISES-998.tsv"),
-            "rowstext": rd("ROWS-998.tsv"), "mend": mended("1032"), "mend2": mended("1036")}
+            "rowstext": rd("ROWS-998.tsv"), "mend": mended("1032"), "mend2": mended("1036"), "mend3": mended("1040"),
+            "waits": [r["n"] for r in table(rd("CHECK-FARADAY-1038.tsv")) if r["became"] == "waits for M"]}
 
 
 LISTS = {"1032": ("WORDS-1024.tsv", "WORDS-1015.tsv", "CHECK-KNOWNHOLE-1017.tsv", "CHECK-EMLINES-1020.tsv"),
-         "1036": ("WORDS-1033-R.tsv", "CHECK-CANSHARE-1030.tsv", "WORDS-1027.tsv", "WORDS-1028.tsv")}
+         "1036": ("WORDS-1033-R.tsv", "CHECK-CANSHARE-1030.tsv", "WORDS-1027.tsv", "WORDS-1028.tsv"),
+         "1040": ("CHECK-DEFINITION-1035.tsv", "CHECK-LAW-1031.tsv", "CHECK-FARADAY-1038.tsv", "WORDS-1040.tsv")}
 
 
 def mended(item):
-    """the changes of words of item 1032 or 1036: (file, old, new), from their lists"""
+    """the changes of words of item 1032, 1036 or 1040: (file, old, new), from their lists"""
     out = []
     for f in LISTS[item]:
         for c in csv.reader(rd(f).splitlines(), delimiter="\t", quoting=csv.QUOTE_MINIMAL if f == "WORDS-1028.tsv" else csv.QUOTE_NONE):
@@ -78,17 +82,20 @@ def mended(item):
 
 def back(text, s, name):
     """the text as it stood at 1018: each new word of that file turned back into the old one, the latest first"""
-    for f, old, new in s["mend2"] + s["mend"]:
+    for f, old, new in s["mend3"] + s["mend2"] + s["mend"]:
         if f == name and one(new) in text:
             text = text.replace(one(new), one(old))
     return text
 
 
-def later(text, s, name):
-    """a text of 1032 as 1036 left it"""
-    for f, old, new in s["mend2"]:
+def later(text, s, name, lists=("mend2", "mend3")):
+    """a text of 1032 as 1036 and 1040 left it, or one of 1036 as 1040 did"""
+    for f, old, new in [c for k in lists for c in s[k]]:
+        f = name if name == "WARPTHEOREM.md" and f in ("ROWS-998.tsv", "PREMISES-998.tsv", "STATEMENT-998.md") else f       # the theorem's page has their words too
         if f == name and one(old) in text and one(new) not in text:
             text = text.replace(one(old), one(new))
+        elif f == name and text in one(old) and text not in one(new):                       # a phrase inside a longer one that was changed whole
+            text = one(new)
     return text
 
 
@@ -154,7 +161,7 @@ def r05(s):
 
 def r06(s):
     top = cut(s["wt"], "## The theorem now (item 1018)", "## The theorem as it stands (item 331)")
-    a = lambda t: (lambda u: u[u.index("**A thing's README is its geometry"):u.index("in n's own lengths.**") + 21])(one(t))
+    a = lambda t: (lambda u: re.search(r"\*\*A thing's README is .*?in n's own lengths(?: and by n's own clocks)?\.\*\*", u).group(0))(one(t))
     opening = one("""**Space has more axes than those we walk along. One of them, in and out, is far wider than the
         README's hole, and empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as
         one wave, and still reaches far in our sky.**""")
@@ -218,7 +225,7 @@ def r13(s):
     wt = one(s["wt"][:s["wt"].index("## The theorem as it stands (item 331)")])
     text = {"ROWS-998.tsv": one(s["rowstext"]), "PREMISES-998.tsv": one(s["premtext"]), "STATEMENT-998.md": one(s["state"]),
             "SIGNS-998.md": one(s["signs"]), "WARPTHEOREM.md": wt, "ROWS-998.md": one(s["page"])}
-    left = [(f, old[:50]) for f, old, new in s["mend2"] if text[f].count(one(new)) != 1 or (one(old) not in one(new) and one(old) in text[f])]
+    left = [(f, old[:50]) for f, old, new in s["mend2"] if text[f].count(later(one(new), s, f, ("mend3",))) != 1 or (one(old) not in one(new) and one(old) in text[f])]
     # what the theorem's own page has word for word from the tables and the statement is mended there too
     left += [("wt", old[:50]) for f, old, new in s["mend2"] if f in ("ROWS-998.tsv", "PREMISES-998.tsv", "STATEMENT-998.md") and one(old) not in one(new) and one(old) in wt]
     a = one(cut(s["state"], "### The light in the theorem (1033)", "## 4. What changed")); b = one(cut(s["wt"], "### The light in the theorem (1033)", "### What stands beside it"))
@@ -229,7 +236,25 @@ def r13(s):
         and not left and a == b and len(said) > 40 and said <= known | {"TABLE"}
 
 
-CHECKS = [r01, r02, r03, r04, r05, r06, r07, r08, r09, r10, r11, r12, r13]
+def r14(s):
+    it = one(s["rec"][s["rec"].index("\n1040. "):])
+    wt = one(s["wt"][:s["wt"].index("## The theorem as it stands (item 331)")])
+    text = {"ROWS-998.tsv": one(s["rowstext"]), "PREMISES-998.tsv": one(s["premtext"]), "STATEMENT-998.md": one(s["state"]),
+            "SIGNS-998.md": one(s["signs"]), "WARPTHEOREM.md": wt}
+    for f in {f for f, _, _ in s["mend3"]} - set(text):
+        text[f] = one(rd(f))
+    flat = lambda t: one(t.replace("\n> ", " "))
+    now = lambda t, f: one(flat(t))
+    left = [(f, old[:50]) for f, old, new in s["mend3"] if now(new, f) not in text[f] or (flat(old) not in flat(new) and flat(old) in text[f])]
+    left += [("wt", old[:50]) for f, old, new in s["mend3"] if f in ("ROWS-998.tsv", "PREMISES-998.tsv", "STATEMENT-998.md") and flat(old) not in flat(new) and flat(old) in wt]
+    a = [re.search(r"\*README: the definition of a thing.*?and behave as defined\.\*", t).group(0) for t in (text["STATEMENT-998.md"], wt)]
+    loaded = next(p for p in s["prem"] if p["name"] == "LOADED")
+    return "Yes, put both changes into the register and both maps" in it and len(s["mend3"]) == 35 and not left and a[0] == a[1] \
+        and "is its geometry, written" not in cut(wt, "## The theorem now", "## The register now") and "something puts" not in str(loaded) \
+        and s["waits"] == ["80"] and "theorem it_behaves_as_defined" in s["lean"]
+
+
+CHECKS = [r01, r02, r03, r04, r05, r06, r07, r08, r09, r10, r11, r12, r13, r14]
 
 
 def selftest(s=None):
@@ -289,12 +314,17 @@ def mutants():
          ("M's second yes isn't there", r12, sub("rec", "Yes, put the mended words into the register", "Put the mended words")),
          ("WRITEs has its old number again", r12, sub("rowstext", "0.24 N beats or more, if no lines cross its edge.",
                                                       "0.28 N beats or more.")),
-         ("the README is light once more", r12, sub("state", "the README itself\n> is sent in", "the README\n> is sent in as light")),
+         ("the README is light once more", r12, sub("state", "the README itself is sent in", "the README is sent in as light")),
          ("the W isn't named", r12, sub("premtext", "but one: the weak force's own W, 0.08 TeV.", "")),
          ("M's third yes isn't there", r13, sub("rec", "carry them onto both maps? - yes", "carry them onto both maps?")),
-         ("the pairs are shares again", r13, sub("state", "held enough pairs with the hole", "shared enough with the hole")),
+         ("the pairs are shares again", r13, sub("state", "enough pairs with the hole", "enough shared with the hole")),
          ("the two tables of light differ", r13, sub("wt", "short-lived particles that fall apart", "short-lived particles")),
          ("the table of light names a row there isn't", r13, lambda s: [s.__setitem__(k, s[k].replace("OURS B3s B4ds", "OURS B3z B4ds", 1)) for k in ("state", "wt")]),
+         ("M's fourth yes isn't there", r14, sub("rec", "Yes, put both changes into the register", "Put both changes into the register")),
+         ("the README is a geometry again", r14, sub("wt", "**A thing's README is the definition of what its geometry", "**A thing's README is its geometry, written and what its geometry")),
+         ("LOADED has a maker again", r14, lambda s: [p.update(plain="something puts them there", **{k: "something puts them there" for k in list(p) if k not in ("name", "rows")}) for p in s["prem"] if p["name"] == "LOADED"]),
+         ("HEAVY's number went in unshown", r14, lambda s: s.__setitem__("waits", [])),
+         ("the warmth left out of TAKER", r14, sub("premtext", "defines, as warm as its list tells.", "defines.")),
          ("a word mended that no list has", r05, row(at["RL"], "plain", "In a quiet sky nearly all of it gets out."))]
     bad = 0
     for name, f, hurt in M:

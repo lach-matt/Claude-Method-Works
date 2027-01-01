@@ -6,7 +6,8 @@ these another sense.*
 | s, N(s) | a README: a finite string of bits; its length in bits |
 | Obj, name : Obj → s | geometries of bodies up to what TABLE doesn't tell apart; ENCODE |
 | 𝒰; u ∈ 𝒰; us, n ∈ 𝒰 | universes by their amounts; us = ours; n = a position n |
-| G(u,s) ∈ Geo ∪ {⊥} | the geometry that s comes to in u, or none; W(s) ⊂ 𝒰 its walls: {u : G(u,s) ≠ ⊥} |
+| G(u,s) ∈ Geo ∪ {⊥} | the geometry that s comes to in u, or none; W(s) ⊂ 𝒰 its walls: {u : G(u,s) ≠ ⊥ ∧ B(u,s) ≈ B*(s)} |
+| B(u,s), B*(s), ≈ | what s does next in u, with what odds, by its own clock, as warm as s tells; the same at the relations that s's own counts tell (where they tell none: at any with G(u,s) ≠ ⊥); alike as a whole (a body: it lives) |
 | G₄(u), ℓ(u), l_P(u) | a universe's gravity, depth of reach, Planck length; x(u) the pace of its clocks over ours (and nothing else) |
 | D; G_D, l_D | number of directions (4 or 5); gravity and least length there; G₅, l₅ for five |
 | H; r, A, M, w, β | a hole: radius, area of its face, room in bits M = A/(4 ln 2 · l_D^(D−2)), weight w (energy), beat β = r/c |

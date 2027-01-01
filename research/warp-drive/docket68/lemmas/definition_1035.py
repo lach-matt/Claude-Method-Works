@@ -237,7 +237,7 @@ def d21():
     """the words to change: each old text stands just once in its file (read only)"""
     here = os.path.dirname(os.path.abspath(__file__)); tab = os.path.join(here, "..", "CHECK-DEFINITION-1035.tsv"); root = os.path.dirname(here)
     if not os.path.exists(tab) or not os.path.isdir(root): return not m("d21"), "no table of words, or no record, beside this copy: not tried"
-    rows = [l.rstrip("\n").split("\t") for l in open(tab, encoding="utf8")][1:]; rows = [r for r in rows if r[4] != "page"]; bad = []; flat = lambda s: " ".join(s.replace("\n> ", "\n").split())
+    rows = [l.rstrip("\n").split("\t") for l in open(tab, encoding="utf8")][1:]; rows = [r for r in rows if r[4] != "page" and not r[6].startswith("taken over")]; bad = []; flat = lambda s: " ".join(s.replace("\n> ", "\n").split())
     for r in rows:
         t = flat(open(os.path.join(root, r[1]), encoding="utf8").read()); old = flat((r[3] if r[6].startswith("carried") else r[2]).replace("⏎", "\n")) + ("~" if m("d21") else "")
         if t.count(old) != 1: bad.append((r[0], t.count(old)))

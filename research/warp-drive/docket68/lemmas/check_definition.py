@@ -139,11 +139,11 @@ def k18():
     bad = []; n = 0; txt = {}
     for l in open(f, encoding="utf8").read().split("\n")[1:]:
         c = l.split("\t")
-        if len(c) < 6 or c[4] not in ("register", "record"): continue
+        if len(c) < 6 or c[4] not in ("register", "record") or c[6].startswith("taken over"): continue
         n += 1
         if c[6].startswith("carried"):
             flat = lambda s: " ".join(s.replace("\n> ", "\n").split()); t = flat(open(REC + c[1], encoding="utf8").read())
-            if t.count(flat(c[3].replace("⏎", "\n"))) != 1: bad.append((c[0], "new text"))
+            if t.count(flat(c[3].replace("⏎", "\n")) + ("~" if m("k18") else "")) != 1: bad.append((c[0], "new text"))
             continue
         t = txt.setdefault(c[1], open(REC + c[1], encoding="utf8").read()); old = c[2].replace("⏎", "\n") + ("~" if m("k18") else ""); new = c[3].replace("⏎", "\n")
         if t.count(old) != 1:                                                        # lines may have been filled anew since (1036)

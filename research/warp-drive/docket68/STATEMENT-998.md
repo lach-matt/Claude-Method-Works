@@ -1,25 +1,30 @@
 # The theorem's own statement (items 998, 1018)
-*[2027-01-01. In the theorem's register since item 1018, on M's yes; words mended at 1032, on M's yes (`WORDS-1024.tsv`). Written by one helper, mended by a second, and put
-together with the other rows' second reading; what changed in that last step is in part 4.]* It has taken the place of
+*[2027-01-01. In the theorem's register since item 1018, on M's yes; words mended at 1032 (`WORDS-1024.tsv`), 1036 and
+1040, each on M's yes. Written by one helper, mended by a second, and put together with the other rows' second reading;
+what changed in that last step is in part 4, and what changed at 1040 in part 6.]* It has taken the place of
 the quoted block and of the bullets (G) to (R) that stood under "The theorem as it stands" in `WARPTHEOREM.md`.
 ## 1. One line in front, and the opening
-*README: the list that says what a thing is, told in bits. Its hole: a small hole in space with room for that list.
-Position n: the place where that hole opens again.*
+*README: the definition of a thing, written as a list of bits. Behave: what the thing does next, and with what odds,
+by its own clock, as warm as its list tells; where that tells nothing, at any warmth that leaves it whole.
+Its hole: a small hole in space with room for that list.
+Position n: the place where that hole opens again. It shares a README if the geometry that the README defines can
+form there, under n's conditions and from n's stock, and behave as defined.*
 > **Space has more axes than those we walk along. One of them, in and out, is far wider than the README's hole, and
 > empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as one wave, and still
 > reaches far in our sky.** *(Item 999, word for word.)*
 ## 2. The theorem, in plain words
-> **A thing's README is its geometry, written in N bits: which atoms there are, and how each is joined, turned and
-> linked; no amount of any universe is in it. If light (for a body gamma rays) worth 1.01 times the lightest hole with
-> room for N bits is gathered evenly along our plane, well within that hole's width (GATHER), it makes a round hole with
-> that room, by numbers and before quanta. While magnetic lines hold the hole on our plane (LOADED), the README itself
-> is sent in (GATHER, too: at least a third of that weight again), and at least as many bits glow out, nearly all of
-> them on our side. What is in the hole turns round and stands behind a white face at position n; but for its glow, it
-> goes one way. In a quiet sky under 2 in 1,000 of it gets out while that face is white. In the end all of it is out:
-> here, in the bulk and at position n together. Where n held enough pairs with the hole beforehand and gets what the
-> hole then holds, so that it has all of it by itself (PAIRS), where the body can stand, and where n's own matter and
-> what has come there turn into it (TAKER), it stands there as the object: the same geometry, of n's own matter, in n's
-> own lengths.**
+> **A thing's README is the definition of what its geometry should look like and how it should behave. It has N bits:
+> which atoms there are, and how each is joined, turned and linked. It names no amount of any universe. If light (for a
+> body gamma rays) worth 1.01 times the lightest hole with room for N bits is gathered evenly along our plane, well
+> within that hole's width (GATHER), it makes a round hole with that room, by numbers and before quanta. While magnetic
+> lines hold the hole on our plane (LOADED), the README itself is sent in (GATHER, too: at least a third of that weight
+> again), and at least as many bits glow out, nearly all of them on our side. What is in the hole turns round and stands
+> behind a white face at position n; but for its glow, it goes one way. In a quiet sky under 2 in 1,000 of it gets out
+> while that face is white. In the end all of it is out: here, in the bulk and at position n together. Where n held
+> enough pairs with the hole beforehand and gets what the hole then holds, so that it has all of it by itself (PAIRS),
+> where position n shares the README, and where n's own matter and what has come there turn into the geometry that it
+> defines, as warm as its list tells (TAKER), it stands there as the object: the same geometry, behaving the same way,
+> of n's own matter, whatever its grains weigh, in n's own lengths and by n's own clocks.**
 
 **Under it, and not smaller:** *in a hole of the README's own size (162), filled by a write that keeps its size,
 position n by itself tells none of it, unless it held beforehand a partner for each bit that glowed out: N full pairs at
@@ -34,9 +39,9 @@ quickly, for some two million times the energy.*
 estimate); o : Obj, name(o) = s; n the place in whose sky the hole opens white; at(s) what is at n when the hole has
 ended, ours(s) what is then here and in the bulk; tells(s) :⇔ ∀ s′ ≠ s, at(s′) and at(s) have nothing in common. *Near
 n's face the sky is quiet; n ∈ W(s).* Signs: `SIGNS-998.md`. **Hypotheses, each a claim on the world (15):** WORLD, LAW,
-ROOM, GATHER, LOADED, SIDES, THIN, HEAVY, GLOW, TURN, EDGE, NOLOSS, END, and PAIRS: ∀ s, tells(s) (n shared enough
-beforehand and gets what the hole holds); TAKER: ∀ s, n ∈ W(s) ∧ tells(s) → name(turn(at(s))) = s. Each is used below,
-and no other.
+ROOM, GATHER, LOADED, SIDES, THIN, HEAVY, GLOW, TURN, EDGE, NOLOSS, END, and PAIRS: ∀ s, tells(s) (n held enough pairs
+beforehand and gets what the hole holds); TAKER: ∀ s, n ∈ W(s) ∧ tells(s) → name(turn(at(s))) = s, as warm as s tells.
+Each is used below, and no other.
 
 | | clause | on | rows |
 |---|---|---|---|
@@ -46,12 +51,13 @@ and no other.
 | (W) | while A is kept, N ≤ bits in ≤ bits out, so T_w ≥ 0.24 N β by free waves if no line crosses H's edge | LAW GLOW ROOM; that N bits are sent in: GATHER | WRITEs |
 | (O) | what is in H turns and then stands behind the white face at n; before quanta nothing comes back by ours | TURN | QB O1a M1P2xs |
 | (L) | bits out as free waves while that face is white ≤ (0.26 g L)^¼·M^¾; at the end ∀ s ≠ s′, (ours, at)(s) and (ours, at)(s′) have nothing in common | LAW EDGE NOLOSS END | FACE2s RL (told of a hole without lines; with the most lines this one bears, charges that run out along them add 1e-8 of a body's README, an estimate) |
-| (R) | ∃ y a body at n: name(y) = s ∧ ¬(TABLE ⊢dist y,o) | PAIRS TAKER | R5 without BLANK's half, R1 R2 |
+| (R) | ∃ y a body at n: name(y) = s ∧ ¬(TABLE ⊢dist y,o) ∧ B(n,s) ≈ B*(s) | PAIRS TAKER | R5 without BLANK's half, R1 R2 |
 
 **Joined:** `lemmas/Statement998.lean`, `the_statement`, each premise a hypothesis. It proves (H)'s room, (W) and (R);
 (K), (L)'s end and that N bits are sent in are hypotheses handed on. *Not in Lean, and told so:* every number, «round»,
-«white», and (O). Beside it: `pairs_are_needed`, `taker_is_needed`, `how_many_pairs`, `or_room_for_both`. *There
-«nothing in common» is told as «unlike».* *No row says* that n isn't our own sky, that we choose it, or that the way
+«white», and (O). Beside it: `pairs_are_needed`, `taker_is_needed`, `how_many_pairs`,
+`or_room_for_both`, and `it_behaves_as_defined` (1040): where n shares the README and TAKER gives its body as warm as
+its list tells, what stands there behaves as defined. *There «nothing in common» is told as «unlike».* *No row says* that n isn't our own sky, that we choose it, or that the way
 reaches an n of another gravity.
 ### The light in the theorem (1033)
 Every form of light, glow, flash or wave that the statement, the rows and the premises speak of. The maker is told
@@ -97,3 +103,14 @@ here, once.
 | (I) «held whole … released whole», «only information crosses» | all but the count | I1; E1xs |
 | (E) «the build uses exactly it» | «exactly»: 6.2e16 J at the most for 70 kg, the rest is left over | E3 |
 | (R) «Position 2 builds a copy», «keeps it» | that something builds, that it stays | R5; R6 is a name |
+## 6. What changed at 1040
+| before | now | why |
+|---|---|---|
+| «A thing's README is its geometry, written in N bits» | «… is the definition of what its geometry should look like and how it should behave. It has N bits» | M's 1035: a README isn't a geometry, it defines one |
+| «where the body can stand» | «where position n shares the README» | M's 1030: the CAN is the sharing. That it can behave so is asked of n (RECON) and not of what builds |
+| TAKER: «Whatever README comes: … turn into its body» | «Where position n shares a README: … turn into the geometry that it defines, as warm as its list tells» | smaller, for it speaks of fewer places; the warmth has to be said, for one list stands in a warm body and in the same one stopped by cold (exact) |
+| «the same geometry, of n's own matter, in n's own lengths» | «…, behaving the same way, of n's own matter, whatever its grains weigh, in n's own lengths and by n's own clocks» | M's 1035 and 1037; exact where all grains are heavier in step |
+| LOADED: «Soon after the hole begins something puts enough magnetic lines on its edge …» | «From soon after the hole begins, for as long as it has to stay, enough magnetic lines cross its edge …. They may end in the hole or only run through it» | 1038: no lone pole is asked for. The old words, read as lines that end in the hole, give the new ones (Lean: `approved_gives_offered`) |
+
+*Against it:* the gap isn't closed by either change. Something has to keep the lines there, and something at n has to
+build. Words: `CHECK-DEFINITION-1035.tsv`, `CHECK-LAW-1031.tsv`, `CHECK-FARADAY-1038.tsv`, `WORDS-1040.tsv`.

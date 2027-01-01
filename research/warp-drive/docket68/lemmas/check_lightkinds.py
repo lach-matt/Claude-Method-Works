@@ -106,11 +106,12 @@ def selftest(quiet=False, text=True):
     m = [gamma_up_to(l) for l in ELL]
     t("k15", 1e42 < m[1] < 1e43 and m[0] > m[1], "gamma rays for any README up to %.0e; %.0e bits, a mountain's (%.0e kg)" % (m[0], m[1], m[1]/N*70))
     if text:
+        import laterwords
         W = words(); miss = []
         for w_ in W:
             x = rd(w_[1])
             x, o_, n_ = (" ".join(y.replace("\n> ", "\n").split()) for y in (x, un(w_[2]), un(w_[3])))
-            if not (n_ in x if w_[-1].startswith("carried") else x.count(o_) == 1 and n_ not in x): miss.append(w_[0])
+            if not (laterwords.stands(w_[1], w_[3]) if w_[-1].startswith("carried") else x.count(o_) == 1 and n_ not in x): miss.append(w_[0])
         t("k16", not miss and len(W) >= 30 and all(len(w_) == 7 for w_ in W), "%d changes, each old text stands once, or the new one where it has been carried %s" % (len(W), miss))
         # the register with the changes worked in: same rows, same premises, no formal line but B4ds's moved, each row with such a word is in the table
         # (1036 has carried them: the register as it stood before is the one with its new words turned back)

@@ -39,11 +39,12 @@ falls is some 1.4e28 pairs that nothing could show.
    mark of it left here** (998). By electrons alone it takes 3.8; 3.2 N, by free light alone 24 to 44 N.
 6. EDGE («while a hole is young») is now asked for the whole write: within its range (998), but longer than before.
 ## 1. The CAN, exactly
-> **n shares s :⇔ the geometry of s can form under n's conditions and from n's stock.** *By the walls we know that asks:*
-> the table of joins draws s; n has the grains that s names; a pull joins them and reaches past each join; three ways to
-> go; charges close; cores last; electrons weigh little; warmth, and weight against growth, together take less than
-> each join bears; the place outlasts the slowest step; the relations that set its paces lie in s's windows. All
-> told by n's own metre and clock. Needed for what joins hold; that they are enough isn't shown (`LAW-1031.md`, 1).
+> **n shares s :⇔ the geometry that s defines can form there, under n's conditions and from n's stock, and can behave
+> there as s defines.** *By the walls we know that asks:* the table of joins draws s; n has the grains that s names; a
+> pull joins them and reaches past each join; three ways to go; charges close; cores last; electrons weigh little;
+> warmth, and weight against growth, together take less than each join bears; the place outlasts the slowest step; the
+> relations that set its paces lie in s's windows. All told by n's own metre and clock. Needed for what joins hold; that
+> they are enough isn't shown (`LAW-1031.md`, 1).
 
 | what is asked | answer | how sure |
 |---|---|---|

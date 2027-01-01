@@ -14,25 +14,31 @@ ledger's remainder from item 139 alone, and left out four lemmas. All are correc
 
 ## The theorem now (item 1018)
 
-*Item 1018, your "yes" of 2027-01-01, with the words mended at 1032 on your second yes (`WORDS-1024.tsv`): the new statement, the new words for the 99 rows, the row OURS and your eight names
-are the theorem's. By 441 a yes fixes the words and is no proof; what each row stands on is told beside it. The register
+*Item 1018, your "yes" of 2027-01-01, with the words mended on your later ones at 1032 (`WORDS-1024.tsv`), 1036
+(`WORDS-1033-R.tsv`) and 1040 (`WORDS-1040.tsv` names the lists): the new statement, the new words for the 99 rows, the
+row OURS and your eight names are the theorem's. By 441 a yes fixes the words and is no proof; what each row stands on is told beside it. The register
 as it stood before is kept below, word for word: "as it stands (item 331)" there means from item 331 to item 1017.*
 
-*README: the list that says what a thing is, told in bits. Its hole: a small hole in space with room for that list.
-Position n: the place where that hole opens again.*
+*README: the definition of a thing, written as a list of bits. Behave: what the thing does next, and with what odds,
+by its own clock, as warm as its list tells; where that tells nothing, at any warmth that leaves it whole.
+Its hole: a small hole in space with room for that list.
+Position n: the place where that hole opens again. It shares a README if the geometry that the README defines can
+form there, under n's conditions and from n's stock, and behave as defined.*
 > **Space has more axes than those we walk along. One of them, in and out, is far wider than the README's hole, and
 > empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as one wave, and still
-> reaches far in our sky.** *(Item 999, word for word.)* **A thing's README is its geometry, written in N bits: which
-> atoms there are, and how each is joined, turned and linked; no amount of any universe is in it. If light (for a body
-> gamma rays) worth 1.01 times the lightest hole with room for N bits is gathered evenly along our plane, well within
-> that hole's width (GATHER), it makes a round hole with that room, by numbers and before quanta. While magnetic lines
-> hold the hole on our plane (LOADED), the README itself is sent in (GATHER, too: at least a third of that weight
-> again), and at least as many bits glow out, nearly all of them on our side. What is in the hole turns round and stands
-> behind a white face at position n; but for its glow, it goes one way. In a quiet sky under 2 in 1,000 of it gets out
-> while that face is white. In the end all of it is out: here, in the bulk and at position n together. Where n held
-> enough pairs with the hole beforehand and gets what the hole then holds, so that it has all of it by itself (PAIRS),
-> where the body can stand, and where n's own matter and what has come there turn into it (TAKER), it stands there as
-> the object: the same geometry, of n's own matter, in n's own lengths.**
+> reaches far in our sky.** *(Item 999, word for word.)* **A thing's README is the definition of what its geometry
+> should look like and how it should behave. It has N bits: which atoms there are, and how each is joined, turned and
+> linked. It names no amount of any universe. If light (for a body gamma rays) worth 1.01 times the lightest hole with
+> room for N bits is gathered evenly along our plane, well within that hole's width (GATHER), it makes a round hole with
+> that room, by numbers and before quanta. While magnetic lines hold the hole on our plane (LOADED), the README itself
+> is sent in (GATHER, too: at least a third of that weight again), and at least as many bits glow out, nearly all of
+> them on our side. What is in the hole turns round and stands behind a white face at position n; but for its glow, it
+> goes one way. In a quiet sky under 2 in 1,000 of it gets out while that face is white. In the end all of it is out:
+> here, in the bulk and at position n together. Where n held enough pairs with the hole beforehand and gets what the
+> hole then holds, so that it has all of it by itself (PAIRS), where position n shares the README, and where n's own
+> matter and what has come there turn into the geometry that it defines, as warm as its list tells (TAKER), it stands
+> there as the object: the same geometry, behaving the same way, of n's own matter, whatever its grains weigh, in n's
+> own lengths and by n's own clocks.**
 
 **Under it, and not smaller:** *in a hole of the README's own size (162), filled by a write that keeps its size,
 position n by itself tells none of it, unless it held beforehand a partner for each bit that glowed out: N full pairs at
@@ -48,9 +54,9 @@ quickly, for some two million times the energy.*
 estimate); o : Obj, name(o) = s; n the place in whose sky the hole opens white; at(s) what is at n when the hole has
 ended, ours(s) what is then here and in the bulk; tells(s) :⇔ ∀ s′ ≠ s, at(s′) and at(s) have nothing in common. *Near
 n's face the sky is quiet; n ∈ W(s).* Signs: `SIGNS-998.md`. **Hypotheses, each a claim on the world (15):** WORLD, LAW,
-ROOM, GATHER, LOADED, SIDES, THIN, HEAVY, GLOW, TURN, EDGE, NOLOSS, END, and PAIRS: ∀ s, tells(s) (n shared enough
-beforehand and gets what the hole holds); TAKER: ∀ s, n ∈ W(s) ∧ tells(s) → name(turn(at(s))) = s. Each is used below,
-and no other.
+ROOM, GATHER, LOADED, SIDES, THIN, HEAVY, GLOW, TURN, EDGE, NOLOSS, END, and PAIRS: ∀ s, tells(s) (n held enough pairs
+beforehand and gets what the hole holds); TAKER: ∀ s, n ∈ W(s) ∧ tells(s) → name(turn(at(s))) = s, as warm as s tells.
+Each is used below, and no other.
 
 | | clause | on | rows |
 |---|---|---|---|
@@ -60,12 +66,13 @@ and no other.
 | (W) | while A is kept, N ≤ bits in ≤ bits out, so T_w ≥ 0.24 N β by free waves if no line crosses H's edge | LAW GLOW ROOM; that N bits are sent in: GATHER | WRITEs |
 | (O) | what is in H turns and then stands behind the white face at n; before quanta nothing comes back by ours | TURN | QB O1a M1P2xs |
 | (L) | bits out as free waves while that face is white ≤ (0.26 g L)^¼·M^¾; at the end ∀ s ≠ s′, (ours, at)(s) and (ours, at)(s′) have nothing in common | LAW EDGE NOLOSS END | FACE2s RL (told of a hole without lines; with the most lines this one bears, charges that run out along them add 1e-8 of a body's README, an estimate) |
-| (R) | ∃ y a body at n: name(y) = s ∧ ¬(TABLE ⊢dist y,o) | PAIRS TAKER | R5 without BLANK's half, R1 R2 |
+| (R) | ∃ y a body at n: name(y) = s ∧ ¬(TABLE ⊢dist y,o) ∧ B(n,s) ≈ B*(s) | PAIRS TAKER | R5 without BLANK's half, R1 R2 |
 
 **Joined:** `lemmas/Statement998.lean`, `the_statement`, each premise a hypothesis. It proves (H)'s room, (W) and (R);
 (K), (L)'s end and that N bits are sent in are hypotheses handed on. *Not in Lean, and told so:* every number, «round»,
-«white», and (O). Beside it: `pairs_are_needed`, `taker_is_needed`, `how_many_pairs`, `or_room_for_both`. *There
-«nothing in common» is told as «unlike».* *No row says* that n isn't our own sky, that we choose it, or that the way
+«white», and (O). Beside it: `pairs_are_needed`, `taker_is_needed`, `how_many_pairs`,
+`or_room_for_both`, and `it_behaves_as_defined` (1040): where n shares the README and TAKER gives its body as warm as
+its list tells, what stands there behaves as defined. *There «nothing in common» is told as «unlike».* *No row says* that n isn't our own sky, that we choose it, or that the way
 reaches an n of another gravity.
 
 ### The light in the theorem (1033)
@@ -199,13 +206,13 @@ OURS.
 | E4rs | By Einstein's law the field outside an empty round hole at rest has no energy of its own: in five directions the weight inside every sphere round it is the same. | stands | – | exact: rows_small.py (E4r-s), check_971_ac.py (k01), rows_f_B.py (n12); Lean: E4_same_in_every_sphere |
 | E4r | By Einstein's law the field outside an empty round hole at rest has no energy of its own: in our own four directions the weight inside every sphere round it is the same. | stands | – | exact: check_971_ac.py (k01), rows_f_B.py (n12); Lean: E4_same_in_every_sphere |
 | R0 | “The read” is our name for writing a thing's README in the one code, and N is our name for how many bits that README has. | a name | – | a definition. That there is such a code is ENCODE's (Lean: encode); the code is fixed by TABLE. rows_971_e.py (e16: N is one number only once the code is named) |
-| R1 | A true, complete reconstruction of a README at position n means a body that stands there, in n's own lengths, weights and warmth, and whose own README is the same, bit for bit; one bit off and it is none. | a name | – | a definition; the words are CHECK-GEOMSHARE-1010.md's and WORDS-1010.tsv's. M's «only one» needs no claim here, it follows from ENCODE: two reconstructions of one README have one geometry (Lean: one_reconstruction) |
-| R2 | An exact copy of an object at position n means a body that stands there under n's own laws, made of n's own matter, whatever that is, with the same geometry as the object. | a name | – | a definition; CHECK-GEOMSHARE-1010.md, WORDS-1010.tsv. It is R1 told from the object and not from its README: one and the same by ENCODE (Lean: copy_iff_reconstruction) |
+| R1 | A true, complete reconstruction of a README at position n means a body that stands there, in n's own lengths, weights and warmth, whose own README is the same, bit for bit, and which behaves as that README defines; one bit off and it is none. | a name | – | a definition; the words are CHECK-GEOMSHARE-1010.md's and WORDS-1010.tsv's. M's «only one» needs no claim here, it follows from ENCODE: two reconstructions of one README have one geometry (Lean: one_reconstruction) |
+| R2 | An exact copy of an object at position n means a body that stands there under n's own laws, made of n's own matter, whatever that is, with the same geometry as the object and behaving the same way, by n's own clocks. | a name | – | a definition; CHECK-GEOMSHARE-1010.md, WORDS-1010.tsv. It is R1 told from the object and not from its README: one and the same by ENCODE (Lean: copy_iff_reconstruction) |
 | R3 | Each bond has a window of masses, ours in it, with as many levels as here. A bond with our exact mean and spread can be set up at position n for a moment, at an energy that, for small differences, goes as their square. | stands | – | the law of quanta, measured for atoms; mathematics. Lean: window. rows_971_e.py (e08), check_971_de.py (k11), check_anyn_1001.py (c11); exactcopy.py, rearrange.py; the energy done again in rows_f_C.py |
 | R4 | The corridor's length is our name for how many bits it takes to tell position n's trajectory, its laws and its history, when ours is known. It is no distance. | a name | – | a definition. What can be proved of any such count: nought for one and the same story, never more by a stop on the way: r4_length.py (R4b, R4d), rows_971_e.py (e09) |
 | R5 | Where one and the same place turns every README that comes into its own body, nothing that tells one body from another begins there before the README arrives, and nothing more is needed than its arrival. The README's case is such a one if position n by itself holds nothing of it beforehand (BLANK), if in the end n can tell it (PAIRS), and if what has come there and what n has then turn into its own body (TAKER). | on named premises | BLANK PAIRS TAKER | the first sentence is mathematics: Lean: row_R5; CheckTrigger1006.lean (row_R5, a_go_will_do); check_trigger_1006.py (k03 to k05, k17); CHECK-TRIGGER-1006.md. That TAKER can't be left out: Lean: taker_is_needed. CHECK-LIGHTMATTER-1009.md leaves the words as they are |
 | R6 | The copy's room is our name for the room that its atoms fill at position n, and the new whole is our name for position n with the copy in it. | a name | – | a definition; ROWS-971-E.md; CHECK-ANYN-1001.md |
-| RECON | The reconstructible region of a README means all universes, told by their own 26, their stock and their sky, in which its body can stand. None of their amounts is asked to be ours. Position n shares a README if it lies in that README's region. | a name | – | a definition; CHECK-GEOMSHARE-1010.md (6). What its walls are, as far as worked: ANYN-1001.md (4), check_anyn_1001.py (c07 to c13). That strict walls leave play: GeomShare1010.lean (walls_leave_play) |
+| RECON | The reconstructible region of a README means all universes, told by their own 26, their stock and their sky, in which the geometry that it defines can form and, once it is there as warm as its list tells, stays and behaves as defined. None of their amounts is asked to be ours, nor what their grains weigh; a few relations between them have to lie near those that its list tells. Position n shares a README if it lies in that README's region. | a name | – | a definition; CHECK-GEOMSHARE-1010.md (6). What its walls are, as far as worked: ANYN-1001.md (4), check_anyn_1001.py (c07 to c13). That strict walls leave play: GeomShare1010.lean (walls_leave_play) |
 | ENCODE | One fixed code gives every thing built of finitely many parts, none right on a wall of TABLE, one finite string: what TABLE tells apart gets unlike strings, what it doesn't gets one, and each string gives its thing back. Only whole numbers are in it, no amount of any universe. | stands | – | mathematics: Lean: encode; CheckLinks998.lean (one_code, play_of_strict); check_links_998.py (k01, k03, k04, k06); CHECK-LINKS-998.md. That a program can always find the string: READ 1305.3211, Th. 1.2, as that page reads it |
 | M1s | By Einstein's law a thin plane through the middle of a round, empty hole in five directions lies there unbent and needs nothing on it. A clock at rest on it at radius R runs at √(1 − r_h²/R²) of its far pace, and the hole weighs 3πc⁴r_h²/(8G₅). | stands | – | mathematics: m1_small.py; c4_oneway.py; rows_971_f.py (c05); CHECK-971-F.md; the weight again in rows_f_C.py, from warmth and room |
 | M1 | By Einstein's law in our own four directions a hole that has come to rest, without spin or charge, has the radius r₀ = 2Gw/c⁴, w its weight as energy, and a pull of c²/(2r₀) at its face, told from far off. | stands | – | mathematics, and Einstein's law as measured in our sky: m1_large.py (M0 to M10); CHECK-971-F.md; the pull again in rows_f_C.py |
@@ -229,7 +236,7 @@ OURS.
 | SOURCEs | Something gathers light (for a body gamma rays) worth 1.01 E(N), kept to our plane and even all round, well within r_h(N) of one point, in one flash. That is this row's own open step: no law forbids it, single quanta of such light are seen, and nothing known gathers them so. The hole it makes is worked out, by numbers and before quanta. | computed and theorized | WORLD LAW ROOM GATHER | its own claim is the open step (534, 538); the rest of the proof: ARRIVALs, SETTLEs, WRITEs; SOURCE-PROOF.md; CHECK-SHEETLIGHT-998.md; CHARGES-1005.md. That the step can't be left out: Lean: gather_is_needed |
 | SOURCE | Any source that tells two READMEs apart without fail has to give them records with nothing in common; and the closer it sets its flash's energy the longer the flash is spread, πħ over the band at the least. | stands | – | the law of quanta, and mathematics: Lean: told_apart_iff; rows_971_f.py (c20); check_971_f.py (k12); the spread again in rows_f_C.py |
 | QB | The round, empty inside of a hole, told as one whole by a quantum law that loses nothing, with one of gravity's own constants for its clock, always turns at the middle: it goes in black and comes out white. | stands | – | mathematics of that sum: BOUNCE-PROOF.md (L5, L7); bounce_qm.py (Q1 to Q9), bounce_close.py, bounce_proof.py, BOUNCE-CLOCK-725.md (Theorem D); check_971_f.py (k03); WayOut1000.lean (turns) |
-| MB | By Einstein's law the magnetic lines that run out along a thin plane with like sides from a small round hole pull it back when it strays, and enough of them hold it there. Their net number goes by whole steps, and only a pole going in or out changes it. | stands | – | mathematics, and whole steps by the law of quanta: FIELD-PROOF.md (P1, P2); rows_971_f.py (c11); check_971_f.py (k08); check_charges_1005.py (k02, k05); Lean: born_with_none, closing_leaves_poles; CHECK-CHARGES-1005.md |
+| MB | By Einstein's law the magnetic lines that cross the edge of a small round hole along a thin plane with like sides pull it back when it strays, whether they end in it or run through, and enough of them hold it there. Their net number goes by whole steps, and only a pole going in or out changes it. | stands | – | mathematics, and whole steps by the law of quanta: FIELD-PROOF.md (P1, P2); rows_971_f.py (c11); check_971_f.py (k08); check_charges_1005.py (k02, k05); Lean: born_with_none, closing_leaves_poles; CHECK-CHARGES-1005.md |
 | RL | In a quiet sky, by known law, at most (0.26 g L)^¼ M^¾ of a hole's M bits get out as free waves before its round white face ends (no lines or spin; g kinds of wave, L its e-folds): under a millionth of a body's README in a hole its size. In the end n, our side and the bulk together tell all of it; n by itself may tell none. | on named premises | LAW EDGE NOLOSS END | CHECK-WAYOUT-1000.md, first column; check_wayout_1000.py (k01, k02, k13); wayout_1000.py (w01, w02); Lean: out_in_the_end, out_isnt_all_at_n; CheckWayOut1000.lean (finite_room_gives_it_back) |
 
 **The premises.** Twelve more are used on second roads alone: BEND, BELL, HIDDEN, CARRIERS, TIE, NMATTER, FLASH,
@@ -247,7 +254,7 @@ ASONE, FLAT, DARK, CLASS, STEADY (`PREMISES-998.tsv`).
 | TURN | What falls in turns round and then stands behind a white face: its watch never stops, nothing stays at the end, the inside is round and goes as one. | 5: OURS H2 O1a B3s B3 | yes | nothing from outside; two worlds. A law that does it is in print, for matter that is round in the bulk, without our plane, and not for a thin shell of light (2412.02740, 2604.27980). One thin shell of light does turn by the law of quanta, in five directions too, but in print it comes back into the sky it came from (gr-qc/0107102; WAYOUT-1000, 3) |
 | END | In the end nothing is left of a hole but magnetic lines that have no ends, and these keep nothing of what fell in. | 5: E1us E1u E1xs E1x RL | yes | the end of a small old hole |
 | THIN | Our plane is thinner than the hole. | 4: OURS O3s E1us E1u | yes | how thick our plane is: collisions at higher energy |
-| LOADED | Soon after the hole begins something puts enough magnetic lines on its edge along our plane, and no more than it bears; the flash brings none (1005). | 4: OURS O3s E1us E1u | yes | a magnetic field of some 1e20 T across 3e-15 m (at 10.607 um), and a run of one long hole that parts in it; or a pole seen (1020) |
+| LOADED | From soon after the hole begins, for as long as it has to stay, enough magnetic lines cross its edge along our plane, and no more than it bears. They may end in the hole or only run through it. The flash of gamma rays leaves none there. (How long: for OURS and clause (K) till the README is in; for E1us and E1u till the hole's end.) | 4: OURS O3s E1us E1u | yes | a magnetic field of some 1e20 T across 3e-15 m (at 10.607 um), kept up at the hole for as long; or one long hole that parts in such a field; or a pole seen (1020, 1038) |
 | NPLANE | The place where the hole opens again is on a plane with a gravity of its own. | 3: OURS B1 B7 | no | nothing in sight; two worlds |
 | WEIGHT | One weight goes to one weight. | 3: H2 B3s B3 | no | nothing more: energy kept gives it, by the middle too (971) |
 | EDGE | While a hole is young its edge looks empty to who falls in. | 3: FACE2s FACE2 RL | yes | nothing from outside; nearly derived (971) |
@@ -258,7 +265,7 @@ ASONE, FLAT, DARK, CLASS, STEADY (`PREMISES-998.tsv`).
 | CUT | The two sides can be counted apart and have nothing in common at first but what they had beforehand. | 1: I1 | no | nothing: how the edge is counted, a choice print makes too |
 | BLANK | n by itself is the same for every README: it holds nothing of this one beforehand. | 1: R5 | no | nothing from here; it says that n by itself has no copy |
 | PAIRS | Position n holds enough full pairs with the README's hole beforehand, and gets what that hole holds when the write is done, so that in the end it has all of the README by itself. In a hole of the README's own size that takes a full pair at the least for each bit by which the glow here outdoes the glow at n: some 1.4e28 for a body, and none in one hole that both planes drain alike. | 1: R5 | yes | nothing in sight; no sum gives it, two worlds (998) |
-| TAKER | Whatever README comes: if what is then at n tells it, n's own matter and what has come there turn into its body. | 1: R5 | yes | something at n that builds from a list; two worlds (1006) |
+| TAKER | Where position n shares a README: if what is then at n tells it, n's own matter and what has come there turn into the geometry that it defines, as warm as its list tells. | 1: R5 | yes | something at n that builds from a list; two worlds (1006) |
 | GATHER | Something gathers the README's energy, as light (for a body gamma rays), within r_h of one point, and then sends the README itself in there. | 1: SOURCEs | yes | a source |
 
 ## The theorem as it stands (item 331)
