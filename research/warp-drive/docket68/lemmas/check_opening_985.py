@@ -186,7 +186,9 @@ def s09(m=False):
     t = {c[0]: c for c in (l.rstrip("\n").split("\t") for l in open(find("ROWS-971.tsv"), encoding="utf8"))}
     on = {k: set(c[4].split()) - {"L186"} for k, c in t.items() if c[1] == "row" and "L186" in c[4].split()}
     reg = {}
-    for l in text("WARPTHEOREM.md").split("\n")[6000:6600]:
+    w = text("WARPTHEOREM.md").split("\n")                 # the register as it stood at 985 (the record since item 1018)
+    i = [k for k, l in enumerate(w) if l.startswith("## The register as it stands (item 331)")][0]
+    for l in w[i:i + 160]:
         c = [x.strip() for x in l.strip().strip("|").split(" | ")]
         if l.startswith("| ") and len(c) > 4 and c[1].split()[0] in on: reg.setdefault(c[1].split()[0], c[1])
     gives = sorted(k for k in on if re.search(r"releases (?:its|position 2's) own energy|closing energy|Hawking "

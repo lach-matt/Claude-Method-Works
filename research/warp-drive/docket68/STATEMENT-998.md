@@ -1,7 +1,7 @@
-# The theorem's own statement, as offered (item 998)
-*[2027-01-01. It waits for M's yes. Written by one helper, mended by a second, and put together with the other rows'
-second reading; what changed in that last step is in part 4.]* It would take the place of the quoted block and of the
-bullets (G) to (R) under "The theorem as it stands" in `WARPTHEOREM.md`.
+# The theorem's own statement (items 998, 1018)
+*[2027-01-01. In the theorem's register since item 1018, on M's yes. Written by one helper, mended by a second, and put
+together with the other rows' second reading; what changed in that last step is in part 4.]* It has taken the place of
+the quoted block and of the bullets (G) to (R) that stood under "The theorem as it stands" in `WARPTHEOREM.md`.
 ## 1. One line in front, and the opening
 *README: the list that says what a thing is, told in bits. Its hole: a small hole in space with room for that list.
 Position n: the place where that hole opens again.*

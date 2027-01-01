@@ -438,8 +438,10 @@ def c20():
     if m('c20'): stand.discard('L001')
     reg = {}
     lines = open(D68 + 'WARPTHEOREM.md', encoding='utf8').read().split('\n')
-    MOVED = 6 if any('Item 999, on your yes' in l for l in lines[:60]) else 0   # 999 put six lines before the statement
-    for i, l in enumerate(lines[6432:6560], 6433):
+    MOVED = 6 if any('Item 999, on your yes' in l for l in lines[:400]) else 0   # 999 put six lines before the statement
+    top = [k for k, l in enumerate(lines) if l.startswith('## The register as it stands (item 331)')][0]
+    if any('item 1018' in l for l in lines[:20]): MOVED += top - 6438 + 2      # 1018 put the register now before it
+    for i, l in enumerate(lines[top:top + 140], top + 1):
         c = [x.strip() for x in l.split('|')]
         if len(c) > 4 and c[2]: reg[c[2].split()[0]] = (c[3], i)
     ok = [r[0] for r in T] == MINE and len(H) == 10 and all(len(r) == 10 and all(r) for r in T)

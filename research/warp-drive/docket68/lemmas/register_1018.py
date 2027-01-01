@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""register_1018.py -- is the theorem's register what M said yes to (item 1018)?  Own code; it reads and adds nothing.
+
+It holds five places against one another: ROWS-998.md (the page M saw), ROWS-998.tsv and PREMISES-998.tsv (the tables),
+STATEMENT-998.md, WARPTHEOREM.md ("The theorem now", "The register now") and warptheorem.py (REGISTER_1018), and sees that
+the register as it stood from 331 to 1017 is still there word for word.
+  r01 names     the 99 names of before and OURS, none twice, in the page's tables and in the program
+  r02 counts    61, 30, 1, 8 of 100; 40, 21, 1, 7 of 69 laws, by own count of the pairs
+  r03 premises  every premise a row names is in the table, which counts its rows rightly; "stands" and a name name none
+  r04 fifteen   the statement's hypotheses are the same in all four places, and each is used in its formal table
+  r05 page      the table in WARPTHEOREM.md is the one the program prints, and each row's words are those M saw
+  r06 words     the statement and its opening: one text in three places; the opening is 999's, word for word
+  r07 old       LEMMAS_NOW's 99 rows are as pinned, and every old word quoted in the table is there
+  r08 kept      the old sections of WARPTHEOREM.md stand as they did at 1017, but for the two notes of 1018
+  r09 yes       item 1018 is in the record with M's words, and the pages say "in the register"
+  r10 approved  the six sentences beside the statement are in M's record
+  r11 lean      Statement998.lean has the statement and its four neighbours, and runs clean where Lean is at hand
+Run: --selftest | --mutants | nothing: the selftest.  Some 15 s, Lean and the loading of warptheorem.py included.
+"""
+import hashlib
+import importlib.util
+import os
+import re
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+D = os.path.dirname(HERE)
+LEAN = "/root/sci/bin/lean/lean"
+STANDS = ("stands", "on named premises", "computed and theorized", "a name")
+OLD_ROWS = "00ec4444f011848358effb9d9924daa07dad683f35c2143b47801b36cb634c0a"                     # sha256 of LEMMAS_NOW's (clause, words, status), item 1017
+OLD_PAGE = "221817ce39fa8903660232bd82927764545f82a9234f34ea663b43b40dcc5ae8"                     # sha256 of WARPTHEOREM.md from "as it stands (item 331)" on, notes of 1018 out
+NOTES = ("\n*[Item 1018: this section and the four after it are the record of how the theorem and its register stood from "
+         "item 331 to\nitem 1017. What holds now is above.]*\n",
+         "\n*[Item 1018: the record, from item 331 to item 1017. The register now is above.]*\n")
+
+
+def rd(name):
+    with open(os.path.join(D, name), encoding="utf8") as f:
+        return f.read()
+
+
+def table(text):
+    rows = [x.split("\t") for x in text.split("\n") if x]
+    return [dict(zip(rows[0], r)) for r in rows[1:]]
+
+
+def load():
+    spec = importlib.util.spec_from_file_location("wt_r1018", os.path.join(D, "warptheorem.py"))
+    wt = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wt)
+    return {"now": wt.REGISTER_1018, "old": wt.LEMMAS_NOW, "print": wt.register_table_1018(), "count": wt.counts_1018(),
+            "rows": table(rd("ROWS-998.tsv")), "prem": table(rd("PREMISES-998.tsv")), "page": rd("ROWS-998.md"),
+            "state": rd("STATEMENT-998.md"), "wt": rd("WARPTHEOREM.md"), "rec": rd("M-RULINGS-2026-10-03.md"),
+            "lean": rd("lemmas/Statement998.lean")}
+
+
+one = lambda s: " ".join(s.replace("\n> ", "\n").replace("\n>", "\n").split())
+names = lambda s: [x for x in s.split() if x not in ("–", "--", "-")]
+cut = lambda t, a, b: t[t.index(a):t.index(b, t.index(a) + 1)]
+
+
+def r01(s):
+    a = [r["row"] for r in s["rows"]]
+    page = re.findall(r"^\| \*\*(\S+?)\*\*", s["page"], re.M)
+    return len(a) == len(set(a)) == 100 and a[0] == "OURS" and s["now"] == s["rows"] and \
+        set(a) - {"OURS"} == {n.split()[0] for _, n, _, _ in s["old"]} and sorted(page) == sorted(a)
+
+
+def r02(s):
+    how = {r["row"]: r["stands"] for r in s["rows"]}
+    c = [sum(v == k for v in how.values()) for k in STANDS]
+    law = {r["row"]: frozenset([r["row"]] + [x for x in r["one law with"].split() if x in how]) for r in s["rows"]}
+    sets = {law[k] for k in how if k != "OURS"}
+    apart = sum(len(x) for x in sets) == 99                     # the pairs agree from both sides: no row in two laws
+    kinds = [{how[x] for x in g} for g in sets]
+    d = [sum(k == {t} for k in kinds) for t in STANDS]
+    text = one(s["wt"])
+    return c == [61, 30, 1, 8] and d == [40, 21, 1, 7] and apart and list(s["count"][0].values()) == c and \
+        list(s["count"][1].values()) == d and "100 rows: 61 stand with no premise, 30 on named premises, 1 is " in text \
+        and "counted by laws the 99 are 69: 40, 21, 1 and 7" in text
+
+
+def r03(s):
+    by = {p["name"]: int(re.match(r"\d+", p["rows"]).group(0)) for p in s["prem"]}
+    used = {}
+    for r in s["rows"]:
+        p = names(r["premises"])
+        if (r["stands"] in ("stands", "a name")) != (not p) or any(x not in by for x in p) or len(p) != len(set(p)):
+            return False
+        for x in p:
+            used[x] = used.get(x, 0) + 1
+    return {k: v for k, v in by.items() if v} == used and len(used) == 23
+
+
+def r04(s):
+    yes = {p["name"] for p in s["prem"] if p["in the statement"] == "yes"}
+    for t in (s["state"], s["wt"]):
+        t = cut(t, "**Hypotheses, each a claim", "**Joined:**")
+        if set(re.findall(r"\b[A-Z]{3,}\b", t[:t.index("Each is used")])) != yes:
+            return False
+        cells = [l.split(" | ")[2] for l in t.split("\n") if re.match(r"\| \([A-Z]\) ", l)]
+        if len(cells) != 7 or set(re.findall(r"\b[A-Z]{4,}\b|\bLAW\b|\bEND\b", " ".join(cells))) != yes:
+            return False
+    saw = set(re.findall(r"^\| ([A-Z]+) \|.*\| S \|$", s["page"], re.M))
+    return len(yes) == 15 and saw == yes
+
+
+def r05(s):
+    now = cut(s["wt"], "## The register now (item 1018)", "## The theorem as it stands (item 331)")
+    i = now.index(s["print"][0])
+    same = now[i:].split("\n")[:len(s["print"])] == s["print"] and len(s["print"]) == 102
+    page = one(s["page"])
+    return same and all("| %s | " % one(r["plain"]) in page or "| %s |" % one(r["plain"]) in page for r in s["rows"])
+
+
+def r06(s):
+    top = cut(s["wt"], "## The theorem now (item 1018)", "## The theorem as it stands (item 331)")
+    a = lambda t: one(t[t.index("**A thing's README is its geometry"):t.index("in n's own lengths.**") + 21])
+    opening = one("""**Space has more axes than those we walk along. One of them, in and out, is far wider than the
+        README's hole, and empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as
+        one wave, and still reaches far in our sky.**""")
+    under = lambda t: one(cut(t, "**Under it, and not smaller:**", "two million times the energy"))
+    return a(top) == a(s["state"]) == a(s["page"]) and all(opening in one(t) for t in (top, s["state"], s["page"])) \
+        and opening.strip("*") in one(s["rec"]) and under(top) == under(s["state"])
+
+
+def r07(s):
+    h = hashlib.sha256("\n".join("%s|%s|%s" % (c, n, t) for c, n, t, _ in s["old"]).encode()).hexdigest()
+    old = {n.split()[0]: one(n) for _, n, _, _ in s["old"]}
+    ok = all(one(r["the register's words"]).strip("* ") in old[r["row"]] or
+             old[r["row"]].split(" ", 1)[1] in one(r["the register's words"]) for r in s["rows"] if r["row"] != "OURS")
+    return h == OLD_ROWS and len(old) == 99 and ok
+
+
+def r08(s):
+    t = s["wt"][s["wt"].index("## The theorem as it stands (item 331)"):]
+    for n in NOTES:
+        if t.count(n) != 1:
+            return False
+        t = t.replace(n, "")
+    return hashlib.sha256(t.encode()).hexdigest() == OLD_PAGE
+
+
+def r09(s):
+    it = one(cut(s["rec"], "\n1018. ", "\n1019. "))
+    return "and your eight names as the page has them? - yes" in it and "M-ROWS-998-INTO-THE-REGISTER" in it and \
+        "In the register since item 1018" in one(s["page"]) and "register since item 1018" in one(s["state"]) and \
+        "Nothing is in the register yet" not in s["page"] and "waits for M's yes" not in s["state"]
+
+
+def r10(s):
+    t = cut(s["wt"], "### What stands beside it, in words you approved", "### What is being worked on it")
+    q = [x.rstrip(".") for x in re.findall(r'"([^"]{60,})"', one(t))]
+    rec = one(s["rec"]).replace("«", "").replace("»", "")
+    old = one(s["wt"][s["wt"].index("## The theorem as it stands (item 331)"):]).replace("**", "")
+    return len(q) == 6 and all(x in rec or x in old for x in q)
+
+
+def r11(s):
+    need = ("the_statement", "pairs_are_needed", "taker_is_needed", "how_many_pairs", "or_room_for_both")
+    if not all("theorem %s" % x in s["lean"] for x in need) or "sorry" in s["lean"] or "axiom" in s["lean"]:
+        return False
+    if not os.path.exists(LEAN) or s.get("nolean"):
+        return True
+    return subprocess.run([LEAN, os.path.join(HERE, "Statement998.lean")], capture_output=True).returncode == 0
+
+
+CHECKS = [r01, r02, r03, r04, r05, r06, r07, r08, r09, r10, r11]
+
+
+def selftest(s=None):
+    s, ok = s or load(), 0
+    doc = {l.split()[0]: l.strip() for l in __doc__.split("\n") if re.match(r"  r\d\d ", l)}
+    for f in CHECKS:
+        good = f(s)
+        ok += good
+        print("[%s] %s" % ("ok" if good else "FAIL", doc[f.__name__]))
+    print("selftest: %d/%d" % (ok, len(CHECKS)))
+    return ok == len(CHECKS)
+
+
+def mutants():
+    """Broken copies: each has to be caught by the check named."""
+    import copy
+    base = load()
+    base["nolean"] = True
+
+    def sub(key, a, b):
+        def f(s):
+            assert a in s[key], (key, a[:40])
+            s[key] = s[key].replace(a, b, 1)
+        return f
+
+    def row(i, key, v):
+        def f(s):
+            s["rows"][i][key] = v
+        return f
+    at = {r["row"]: i for i, r in enumerate(base["rows"])}
+    M = [("a row's name lost", r01, lambda s: s["rows"].pop(7)),
+         ("the page lacks a row", r01, sub("page", "| **RL** |", "| RL |")),
+         ("one row stands that doesn't", r02, row(at["B7"], "stands", "stands")),
+         ("a law told of one side only", r02, row(at["G1"], "one law with", "–")),
+         ("a count in the text is wrong", r02, sub("wt", "**100 rows: 61 stand", "**100 rows: 62 stand")),
+         ("a premise without a name", r03, row(at["R5"], "premises", "BLANK PAIRS BUILDER")),
+         ("a standing row with a premise", r03, row(at["B2"], "premises", "LAW")),
+         ("a premise's rows counted wrong", r03, lambda s: s["prem"][0].update(rows="21: G1")),
+         ("the statement drops PAIRS", r04, sub("wt", "END, and PAIRS:", "END, and then:")),
+         ("a hypothesis nobody uses", r04, sub("state", "| PAIRS TAKER | R5", "| TAKER | R5")),
+         ("the table in the page is another", r05, sub("wt", "| OURS | Seen from outside", "| OURS | Seen from inside")),
+         ("a row says what M didn't see", r05, row(at["H1"], "plain", "A round hole has room for more.")),
+         ("the statement says more", r06, sub("wt", "under 2 in 1,000 of it gets out", "all of it gets out")),
+         ("the opening isn't 999's", r06, sub("wt", "and\n> empty near it", "and\n> empty")),
+         ("an old row's words changed", r07, lambda s: s["old"].__setitem__(3, (s["old"][3][0], s["old"][3][1] + " x",
+                                                                                 s["old"][3][2], ""))),
+         ("an old row's status changed", r07, lambda s: s["old"].__setitem__(0, (s["old"][0][0], s["old"][0][1], "OPEN",
+                                                                                  ""))),
+         ("the old section was edited", r08, sub("wt", "For an object whose README has N bits, N ≥ 7.12e9",
+                                                 "For an object whose README has N bits, N ≥ 7.12e8")),
+         ("no note on the old section", r08, sub("wt", "What holds now is above.]*", "]*")),
+         ("M's yes isn't there", r09, sub("rec", "as the page has them? - yes", "as the page has them?")),
+         ("the page still waits", r09, sub("page", "In the register since item 1018", "Nothing is in the register yet")),
+         ("a sentence M didn't approve", r10, sub("wt", "nobody will ever see anything reach an end",
+                                                  "everybody will see the end")),
+         ("the proof has a hole", r11, sub("lean", "by omega", "by sorry"))]
+    bad = 0
+    for name, f, hurt in M:
+        s = copy.deepcopy(base)
+        hurt(s)
+        try:
+            caught = not f(s)
+        except (ValueError, KeyError, IndexError):
+            caught = True
+        bad += not caught
+        print("[%s] %s: %s" % ("caught" if caught else "MISSED", f.__name__, name))
+    print("mutants: %d/%d caught" % (len(M) - bad, len(M)))
+    return not bad
+
+
+if __name__ == "__main__":
+    sys.exit(0 if (mutants() if "--mutants" in sys.argv else selftest()) else 1)

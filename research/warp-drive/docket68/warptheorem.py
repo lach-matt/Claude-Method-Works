@@ -5,7 +5,12 @@ M, item 150: "stop piecing together theorems to fit my theory, instead we need t
 the pieces that defines the warp theory as a single statement".  So the board's separate results become lemmas of one
 statement, and what is not yet proved is a named lemma of it -- never a separate theorem fitted to a part.
 
-THE WARP THEOREM, AS IT STANDS (item 331, M-UPDATE-STALE-NOW; corrected at item 489 for the 488 verification's
+[Item 1018: M said yes to the rows, the row OURS, the names and the statement as written anew at 998.  The register is
+now REGISTER_1018, read from ROWS-998.tsv and PREMISES-998.tsv; `--register` prints it.  The statement is
+STATEMENT-998.md and stands in WARPTHEOREM.md, "The theorem now".  What follows here, and LEMMAS and LEMMAS_NOW below,
+are kept as the record of how it stood before.]
+
+THE WARP THEOREM, AS IT STOOD FROM ITEM 331 TO ITEM 1017 (M-UPDATE-STALE-NOW; corrected at item 489 for the 488 verification's
 findings F1-F13, and at 491 where 489's F1 and F3 had gone against M's rulings; the register LEMMAS_NOW below).  For an object whose README -- its one fixed exact encoding, labels
 and values, written in what every universe shares -- has N bits, N >= 7.12e9 (the computed domain, scope C2; below it
 the corridor is Planck-scale and nothing is claimed), there is exactly one static corridor (J = 0, the round delivery's;
@@ -3272,6 +3277,49 @@ SUPERSEDED_NOW = SUPERSEDED + [
 ]
 SUPERSEDED_NOW_BY = dict(SUPERSEDED_BY, O2='O2 (non-extremal)', O1c='O1cs')
 
+# [Item 1018] M: "yes": the rows written anew at 998 (with 1003 and 1004), the row OURS (1017), the eight names and the
+# statement are the register now.  They live in two tables, ROWS-998.tsv and PREMISES-998.tsv; this reads them and adds
+# nothing.  LEMMAS_NOW above is kept word for word as the register as it stood from item 331 to item 1017: many
+# instruments read it and pin what they computed on it.  Checked by lemmas/register_1018.py.
+STANDS_1018 = ("stands", "on named premises", "computed and theorized", "a name")
+
+
+def _table_1018(name):
+    with open(os.path.join(HERE, name), encoding="utf8") as f:
+        rows = [line.rstrip("\n").split("\t") for line in f if line.strip()]
+    return [dict(zip(rows[0], r)) for r in rows[1:]]
+
+
+REGISTER_1018 = _table_1018("ROWS-998.tsv")           # the current register: 100 rows, OURS first
+PREMISES_1018 = _table_1018("PREMISES-998.tsv")       # every premise a row may name
+
+
+def counts_1018():
+    """(rows, by how they stand; laws, by how they stand), OURS counted in the rows and told apart in the laws."""
+    by = {s: [r["row"] for r in REGISTER_1018 if r["stands"] == s] for s in STANDS_1018}
+    how, seen, laws = {r["row"]: r["stands"] for r in REGISTER_1018}, set(), {s: 0 for s in STANDS_1018}
+    for r in REGISTER_1018:
+        if r["row"] not in seen and r["row"] != "OURS":
+            law = {r["row"]} | set(x for x in r["one law with"].split() if x in how)
+            seen |= law
+            laws[r["stands"]] += 1
+    return {s: len(v) for s, v in by.items()}, laws
+
+
+def register_table_1018():
+    """The table of WARPTHEOREM.md, "The register now (item 1018)"."""
+    out = ["| row | what it says | stands | on | where it's shown |", "|---|---|---|---|---|"]
+    for r in REGISTER_1018:
+        out.append("| %s | %s | %s | %s | %s |" % (r["row"], r["plain"], r["stands"], r["premises"], r["ground"]))
+    return out
+
+
+def report_1018():
+    rows, laws = counts_1018()
+    print("the register now (item 1018): %d rows: %s\n   counted by laws, without OURS: %d: %s" % (
+        len(REGISTER_1018), ", ".join("%d %s" % (rows[s], s) for s in STANDS_1018), sum(laws.values()),
+        ", ".join("%d %s" % (laws[s], s) for s in STANDS_1018)))
+
 
 def _load(path, key):
     saved = list(sys.path)
@@ -3575,8 +3623,9 @@ def compute():
 
 
 def report(d):
-    print("warptheorem.py -- the warp theory as one theorem (M-RULINGS item 150); the register as it stands (item "
-          "331)\n")
+    print("warptheorem.py -- the warp theory as one theorem (M-RULINGS item 150)\n")
+    report_1018()
+    print("\nthe register as it stood from item 331 to item 1017, kept as the record:\n")
     for clause in "GHOZBIERN":
         for c, name, status, where in LEMMAS_NOW:
             if c == clause:
@@ -3652,11 +3701,20 @@ def selftest():
         and all(k in names for k in RESTS_ON_NOW) and {"O2", "O1c"} <= {r[1].split()[0] for r in SUPERSEDED_NOW})
     chk("M-BASIS-LINE (item 542): every row carries exactly one current-basis line, and no line names a row that is "
         "not there", sorted(CURRENT_BASIS) == sorted(names) and all(CURRENT_BASIS[k].strip() for k in names))
+    rows, laws = counts_1018()
+    named = {p["name"] for p in PREMISES_1018}
+    chk("the register now (item 1018): the 99 names and OURS, each standing one of four ways, every premise in the table",
+        {r["row"] for r in REGISTER_1018} == set(names) | {"OURS"} and len(REGISTER_1018) == 100
+        and sum(rows.values()) == 100 and sum(laws.values()) == 69
+        and all(x in named for r in REGISTER_1018 for x in r["premises"].split() if x != "\u2013"))
     print("selftest: %d/%d" % (ok, n))
     return ok == n
 
 
 if __name__ == "__main__":
+    if "--register" in sys.argv:                       # item 1018: the current register's table, at once
+        print("\n".join(register_table_1018()))
+        sys.exit(0)
     if "--selftest" in sys.argv:
         sys.exit(0 if selftest() else 1)
     report(compute())
