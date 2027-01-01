@@ -76,6 +76,7 @@ that lets a whole flash out as quickly as it went in, for some two million times
 | no bulk is ever empty (320) | no bulk with a plane in it is |
 | two numbers define our universe (201) | they are names: the plane's push, and the weight of the dark energy |
 | two witnesses (145); n's place is displaced, and the copy stays as the new whole (285) | in no row; the names no longer claim it |
+| the read states each molecule's hand, and which side is which at a stiff bond (828) | the written table of joins says it now, line by line; row ENCODE speaks of any such table |
 | the dark energy never falls below −1 (200) | said of plain fields |
 
 **Two things only you can say.** Nothing in these rows hangs on them today. Are two ways that close into a ring, born
