@@ -6,7 +6,10 @@ M, at 1082: «Please complete all running tasks and prepare a complete handoff t
 will continue there». All running work is finished and seated. **Everything is committed on the branch
 `claude/warp-drive-theory-ditjk4`.** Read this page first for what is where and what waits, then
 **`BOARD-ROLE-2027-01-02.md`** (item 1083) for how the work is done: the board's role to M, how M writes, the
-collaboration, M's own words for each major ruling, and the protocols step by step.
+collaboration, M's own words for each major ruling, and the protocols step by step. **`CYPHER-BRIEF-2027-01-02.md`**
+is the full brief of the cypher program: what it is in M's words, how to run it, how to put a question, what it has
+been used for, and what it can and can't do. M asked for it after 1083, and that message is the new session's to
+record.
 
 ## 1. First actions in the new session
 1. **Get the branch.** A new session checks out the default branch, and this work isn't on it:
