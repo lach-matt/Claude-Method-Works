@@ -1,0 +1,212 @@
+# slowrun_1101: units and words as in SLOWRUN-1101.md; over_wall_rule: energy into the hole over (8 pi/3) r^4 int B'^2 dt/(mu0 c); stretch: over its still value 0.2222288 (broad part); shear: N x room / int((s^2)')^2, in (16 pi G5 u r/c^4)^2; room: share, in 16 pi G5 u r/c^4
+# (Q2) one row renamed (the field of 5.4e19 T only makes up for the push); the last rows, marked Q2, are the second reader's
+#piece	what	-	-	J
+A1	at_once	0	any	0.508311
+#piece	what	N	shape	J	over_wall_rule	joule_small_l	joule_large_l
+A1	taken_by_frequency	1	kink	0.486776	0.486776	93.5112	0.146426
+A1	taken_by_frequency	1	smooth	0.494937	0.412447	95.0789	0.14888
+A1	taken_by_frequency	1	very	0.503002	0.256301	96.6281	0.151306
+A1	taken_by_frequency	3	kink	0.375831	1.12749	72.1982	0.113052
+A1	taken_by_frequency	3	smooth	0.41836	1.0459	80.3682	0.125846
+A1	taken_by_frequency	3	very	0.467582	0.71476	89.8239	0.140652
+A1	taken_by_frequency	10	kink	0.116003	1.16003	22.2845	0.0348944
+A1	taken_by_frequency	10	smooth	0.161709	1.34758	31.0649	0.0486433
+A1	taken_by_frequency	10	very	0.277636	1.41468	53.3347	0.0835149
+A1	taken_by_frequency	30	kink	0.0351901	1.0557	6.76012	0.0105854
+A1	taken_by_frequency	30	smooth	0.0424472	1.06118	8.15423	0.0127684
+A1	taken_by_frequency	30	very	0.0748002	1.14342	14.3693	0.0225004
+A1	taken_by_frequency	100	kink	0.0101707	1.01707	1.95383	0.00305943
+A1	taken_by_frequency	100	smooth	0.012088	1.00733	2.32213	0.00363614
+A1	taken_by_frequency	100	very	0.0199426	1.01616	3.83103	0.00599886
+A1	taken_by_frequency	300	kink	0.00335242	1.00573	0.64401	0.00100843
+A1	taken_by_frequency	300	smooth	0.00400402	1.001	0.769184	0.00120444
+A1	taken_by_frequency	300	very	0.00655624	1.00221	1.25947	0.00197216
+A1	taken_by_frequency	1000	kink	0.00100172	1.00172	0.192434	0.000301325
+A1	taken_by_frequency	1000	smooth	0.00120013	1.00011	0.230549	0.000361008
+A1	taken_by_frequency	1000	very	0.00196302	1.00024	0.377101	0.000590488
+A1	taken_by_frequency	3000	kink	0.000333525	1.00057	0.0640711	0.000100327
+A1	taken_by_frequency	3000	smooth	0.000400006	1.00001	0.0768423	0.000120324
+A1	taken_by_frequency	3000	very	0.000654201	1.00003	0.125674	0.000196788
+#piece	what	N	shape	over_wall_rule_gap0	over_wall_rule_gap2N
+A1	on_and_off	1	kink	0.100515	0.474221
+A1	on_and_off	1	smooth	0.0875635	0.404191
+A1	on_and_off	1	very	0.056237	0.252519
+A1	on_and_off	10	kink	1.23812	1.16048
+A1	on_and_off	10	smooth	1.44805	1.34818
+A1	on_and_off	10	very	1.41137	1.41509
+A1	on_and_off	100	kink	1.02584	1.01708
+A1	on_and_off	100	smooth	1.0078	1.00734
+A1	on_and_off	100	very	1.01627	1.01616
+A1	on_and_off	1000	kink	1.00261	1.00172
+A1	on_and_off	1000	smooth	1.00011	1.00011
+A1	on_and_off	1000	very	1.00024	1.00024
+#piece	what	N	shape	over_wall_rule
+A1	four_directions	10	smooth	5.05582
+A1	four_directions	100	smooth	1.09617
+A1	four_directions	1000	smooth	1.00771
+#piece	what	w_r/c	directions	over_wall_rule
+A1	most	0.536	five	2.09596
+A1	most	0.518	four	17.1198
+#piece	what	N	shape	over_wall_rule
+A2_1	taken_by_clock	1	kink	0.486665
+A2_1	taken_by_clock	1	smooth	0.412352
+A2_1	taken_by_clock	1	very	0.256237
+A2_1	taken_by_clock	3	kink	1.12749
+A2_1	taken_by_clock	3	smooth	1.0459
+A2_1	taken_by_clock	3	very	0.714762
+A2_1	taken_by_clock	10	kink	1.16003
+A2_1	taken_by_clock	10	smooth	1.34758
+A2_1	taken_by_clock	10	very	1.41468
+A2_1	taken_by_clock	30	kink	1.05564
+A2_1	taken_by_clock	30	smooth	1.06118
+A2_1	taken_by_clock	30	very	1.14342
+A2_100	taken_by_clock	100	kink	1.01511
+A2_100	taken_by_clock	100	smooth	1.00732
+A2_100	taken_by_clock	100	very	1.01616
+A2_100	taken_by_clock	300	kink	1.00036
+A2_100	taken_by_clock	300	smooth	1.00099
+A2_100	taken_by_clock	300	very	1.00221
+A2_100	taken_by_clock	1000	kink	0.996792
+A2_100	taken_by_clock	1000	smooth	1.0001
+A2_100	taken_by_clock	1000	very	1.00024
+A2_100	taken_by_clock	3000	kink	0.996057
+A2_100	taken_by_clock	3000	smooth	1
+A2_100	taken_by_clock	3000	very	1.00003
+#piece	what	N	h	points	kink	smooth	very
+A3	finer	10	0.12	164	-1.59595e-05	-2.73848e-06	1.45056e-05
+A3	finer	10	0.09	218	-5.17409e-06	7.76011e-07	6.46965e-06
+A3	finer	10	0.06	326	-4.35856e-07	4.3436e-07	1.56548e-06
+A3	finer	10	0.045	434	4.58964e-07	4.31165e-07	6.25992e-07
+A3	finer	1000	0.12	102	-0.00801211	-6.75259e-05	-2.17678e-05
+A3	finer	1000	0.09	135	-0.00658313	-3.32659e-05	-6.83229e-06
+A3	finer	1000	0.06	202	-0.00492166	-1.2027e-05	-1.3174e-06
+A3	finer	1000	0.045	269	-0.00399464	-5.82497e-06	-3.89612e-07
+#piece	what	N	shape	clock	frequency	field_left
+A3	on_and_off_by_clock	30	kink	1.05536	1.05578	-0.000621708
+A3	on_and_off_by_clock	30	smooth	1.06122	1.06124	-0.000642476
+A3	on_and_off_by_clock	30	very	1.14343	1.14345	-0.000598131
+#piece	what	N	shape	h	points	most	at_end	5_later	10_later	20_later	last	waist_last	waist_most
+B1	stretch	1	smooth	0.08	376	1.91115	0.0474722	1.78823	0.906112	0.995097	0.998015	-0.00018219	0.0340257
+#piece	what	N	shape	h	L2_l0	L2_l2	turning_L3	third_L2
+B1	shear	1	smooth	0.08	0.0786187	0.0448366	0.00532975	0.000270221
+#piece	what	N	shape	h	share	over_wall_rule
+B1	room	1	smooth	0.08	0.210008	0.412349
+B1	stretch	3	smooth	0.08	388	1.84025	0.285904	1.37986	1.00598	0.99177	0.998363	-0.000182272	0.029843
+B1	shear	3	smooth	0.08	0.201695	0.118373	0.0138486	0.000705412
+B1	room	3	smooth	0.08	0.177559	1.04591
+B1b	stretch	10	smooth	0.06	375	1.33189	1.25578	0.94043	1.00599	0.998131	0.998222	-0.000176344	0.00925149
+B1b	shear	10	smooth	0.06	0.166031	0.106625	0.0133347	0.000425594
+B1b	room	10	smooth	0.06	0.0686316	1.34758
+B1b	stretch	10	smooth	0.08	282	1.33191	1.25575	0.940423	1.006	0.998136	0.998228	-0.000175204	0.0092506
+B1b	shear	10	smooth	0.08	0.166037	0.106627	0.0133348	0.000425708
+B1b	room	10	smooth	0.08	0.0686316	1.34758
+B2	stretch	30	smooth	0.06	265	1.04273	1.04181	0.993467	0.999871	0.998603	0.998811	-8.16005e-05	0.00232776
+B2	shear	30	smooth	0.06	0.0856023	0.0490147	0.00788396	3.85044e-05
+B2	room	30	smooth	0.06	0.0180151	1.06118
+B2	stretch	100	smooth	0.06	256	1.00408	1.00408	0.998822	0.99978	0.999121	0.999572	-2.33016e-05	0.000638674
+B2	shear	100	smooth	0.06	0.0814081	0.0424498	0.00727939	3.11153e-06
+B2	room	100	smooth	0.06	0.00513022	1.00732
+B2	stretch	300	smooth	0.06	266	1.00059	1.00044	1.00038	0.999617	0.999455	0.999852	-7.23098e-06	0.000204672
+B2	shear	300	smooth	0.06	0.0817975	0.0414773	0.00721462	3.33875e-07
+B2	room	300	smooth	0.06	0.00169933	1.00099
+B3	stretch	1000	smooth	0.06	284	1.00041	1.00017	1.00036	1.00041	1.00023	0.999956	-1.66753e-06	6.01832e-05
+B3	shear	1000	smooth	0.06	0.0821295	0.0412381	0.00720585	3.01952e-08
+B3	room	1000	smooth	0.06	0.000509345	1.0001
+B3	stretch	100	kink	0.06	256	1.02535	0.997628	1.01271	0.996078	1.00129	0.999572	-2.38209e-05	0.00173419
+B3	shear	100	kink	0.06	0.0842887	0.0456315	0.0073646	3.50797e-05
+B3	room	100	kink	0.06	0.00430825	1.01511
+B3	stretch	100	very	0.06	256	1.00082	0.999088	0.999001	0.998976	0.998986	0.999571	-2.2822e-05	0.000999931
+B3	shear	100	very	0.06	0.0811907	0.0435158	0.00736354	5.2227e-06
+B3	room	100	very	0.06	0.00846388	1.01616
+B3b	stretch	10	kink	0.08	282	1.24208	0.96073	1.02753	1.00386	0.997075	0.998286	-0.000178641	0.00805773
+B3b	shear	10	kink	0.08	0.112246	0.0729367	0.00962002	0.000411772
+B3b	room	10	kink	0.08	0.049233	1.16002
+B3b	stretch	10	very	0.08	282	1.62198	1.61923	0.866617	1.00161	0.999751	0.998137	-0.00017266	0.0194143
+B3b	shear	10	very	0.08	0.247867	0.154074	0.0176239	0.000842836
+B3b	room	10	very	0.08	0.117833	1.41468
+#piece	what	N	L	run_lines_across	run_across_across	run_across_off	run_lines_off	still_x4
+B4	parts_up_to	30	2	0.221965	-8.16005e-05	-0.221965	8.16005e-05	0.222229	-3.4972e-15	-0.222229	5.9952e-15
+B4	parts_up_to	30	4	0.257884	-8.15506e-05	-0.186046	8.16504e-05	0.258137	-3.89966e-15	-0.18632	4.89886e-15
+B4	parts_up_to	30	6	0.273271	-8.15412e-05	-0.201432	8.16411e-05	0.27352	-4.04191e-15	-0.201702	5.45917e-15
+B4	parts_up_to	30	8	0.281966	-8.15387e-05	-0.192737	8.16436e-05	0.282212	-4.11303e-15	-0.19301	5.08968e-15
+#piece	what	h	points	u0_t20	u0_t40	u2_t20	u2_t40
+B5	first_code	0.09	251	-0.334802	-0.278561	0.705469	0.552308
+B5	first_code	0.06	375	-0.334806	-0.278562	0.705498	0.552321
+B5	first_code	0.045	500	-0.334808	-0.278563	0.705506	0.552323
+#piece	what	dx	-	u0_t20	u0_t40	u2_t20	u2_t40	parts_by
+B5	second_code	0.14		-0.334779	-0.278763	0.705442	0.552864	0.000747568
+B5	second_code	0.1		-0.334792	-0.278665	0.705481	0.5526	0.000381769
+B5	second_code	0.07		-0.334799	-0.278613	0.705504	0.55246	0.00018759
+#piece	what	parts	lines_across	across_across	across_off	lines_off
+B6	still_shape	L=2	0.222229	-3.4972e-15	-0.222229	5.9952e-15
+B6	still_shape	all	0.31479	-4.34361e-15	-0.196352	5.23e-15
+#piece	what	L	slopes	turning
+B6	slow_shear_up_to	2	0.123464	0.00720506
+B6	slow_shear_up_to	4	0.128579	0.0102929
+B6	slow_shear_up_to	6	0.129614	0.0120084
+B6	slow_shear_up_to	8	0.129957	0.0131001
+B6	slow_shear_up_to	20	0.130267	0.0156632
+B6	slow_shear_up_to	40	0.130294	0.016756
+B6	slow_shear_up_to	80	0.130297	0.0173455
+#piece	what	shape	int_s1_sq	int_(s^2)1_sq
+B6	quad	kink	1	1.33333
+B6	quad	smooth	1.2	1.50649
+B6	quad	very	1.96254	2.42416
+#piece	what	N	shape	h	points	most	at_end	5_later	10_later	20_later	last	waist_last	waist_most
+B7	stretch_on_and_off	10	smooth	0.08	428	1.33191	1.25575	0.940423	1.006	1.00238	-0.000167105	2.99571e-05	0.0169758
+#piece	what	N	shape	h	L2_l0	L2_l2	turning_L3	third_L2
+B7	shear_on_and_off	10	smooth	0.08	0.334446	0.183805	0.0216929	0.00190077
+#piece	what	N	shape	h	share	over_wall_rule
+B7	room_on_and_off	10	smooth	0.08	0.137324	2.69636
+#piece	what	l_m	B_T	hold	own_push	field_pull	net	beats
+C	rates	1.0607e-05	0	2.75219e-22	4.67759e-19	0	-4.67484e-19	1.46257e+09
+C	rates	1.0607e-05	4e+19	2.75219e-22	4.67759e-19	2.60652e-19	-2.06831e-19	2.19883e+09
+C	rates	1.0607e-05	5e+19	2.75219e-22	4.67759e-19	4.0727e-19	-6.02144e-20	4.07521e+09
+C	rates	1.0607e-05	5.5e+19	2.75219e-22	4.67759e-19	4.92796e-19	2.53122e-20	6.28543e+09
+C	rates	1.0607e-05	6e+19	2.75219e-22	4.67759e-19	5.86468e-19	1.18984e-19	2.89905e+09
+C	rates	1.0607e-05	9.1e+19	2.75219e-22	4.67759e-19	1.34904e-18	8.81556e-19	1.06506e+09
+C	rates	6.67e-10	0	1.10061e-16	1.17243e-17	0	9.8337e-17	1.00842e+08
+C	rates	6.67e-10	1.4e+23	1.10061e-16	1.17243e-17	7.9844e-18	1.06321e-16	9.69817e+07
+C	rates	6.67e-10	2.9e+23	1.10061e-16	1.17243e-17	3.42596e-17	1.32597e-16	8.68428e+07
+#piece	what	l_m	B_T	N	most_z	z_end
+C	drift	1.0607e-05	6e+19	1000	1	0.096961
+C	drift	1.0607e-05	6e+19	1e+06	1	0.0972599
+C	drift	1.0607e-05	6e+19	1e+08	1.00441	0.12681
+C	drift	1.0607e-05	6e+19	1e+09	1.37579	0.39551
+C	drift	1.0607e-05	6e+19	3e+09	3.67933	1.06415
+C	drift	1.0607e-05	6e+19	1e+10	81.9098	-21.8084
+C	drift	1.0607e-05	9.1e+19	1000	1	-0.0247646
+C	drift	1.0607e-05	9.1e+19	1e+06	1	-0.0250264
+C	drift	1.0607e-05	9.1e+19	1e+08	1.00118	-0.0509223
+C	drift	1.0607e-05	9.1e+19	1e+09	1.11595	-0.272253
+C	drift	1.0607e-05	9.1e+19	3e+09	2.01942	-0.364817
+C	drift	1.0607e-05	9.1e+19	1e+10	21.7275	-4.9965
+#piece	what	l_m	T
+C	even_field_that_only_makes_up_for_the_push_T	1.0607e-05	5.35689e+19	(Q2) balance, no hold
+# (Q2) second reader, check_slowrun_1101.py; 1.4e28 bits; largest l unless told; quanta: of the hole's own warmth, a write asks 62
+#piece	what	B_T	depth_in_quanta
+Q2	hollow	5.36e+19	8.6e-05
+Q2	hollow	5.5e+19	0.207
+Q2	hollow	6e+19	4.57
+Q2	hollow	7.45e+19	61.6
+Q2	hollow	9.1e+19	251
+#piece	what	plane_thickness_m	makes_up_for_push_T	holds_through_a_write_T	slip_by_2.7_beats
+Q2	thickness	2.07e-20	5.36e+19	7.45e+19	1.46e+09
+Q2	thickness	4e-20	1.04e+20	1.16e+20	7.57e+08
+#piece	what	l_m	bits	warmth_alone_T	warmth_and_push_T
+Q2	kept_up_field	6.67e-10	1.4e+28	1.64e+23	2.36e+23
+Q2	kept_up_field	6.67e-10	2.5e+28	1.36e+23	1.95e+23
+Q2	kept_up_field	1.0607e-05	1.4e+28	5.18e+19	7.45e+19
+Q2	kept_up_field	1.0607e-05	2.5e+28	4.28e+19	6.15e+19
+#piece	what	circle	change_in_16piG5_u_r/c^4
+Q2	still_shape	along_the_lines_on_our_plane	0.3148
+Q2	still_shape	waist	0
+Q2	still_shape	across_the_lines_off_our_plane	-0.19635 (-pi/16)
+Q2	still_shape	over_the_field's_poles_off_our_plane	0
+#piece	what	N	switching	most_of_the_field_at_the_edge_over_its_end
+Q2	edge_field	3	kink	1.266
+Q2	edge_field	3	smooth	1.282
+Q2	edge_field	10	kink	1.091
+Q2	edge_field	10	smooth	1.122
+Q2	edge_field	100	kink	1.010
+Q2	edge_field	100	smooth	1.002

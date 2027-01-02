@@ -6,7 +6,8 @@ example; 10.607 µm. **Words.** *Room*: the area of a hole's edge, in bits. *r*:
 *Beat*: light's time over r, 2.3e-26; 5.9e-25 s. *E*: its weight, 1.05e19; 4.2e17 J.
 *The record's fields*: 2.9e23; 9.1e19 T. That is what the fewest lines that END in the hole make at its edge; here it is
 taken as an even field far off. Of a field kept up far off the record asks 1.4e23 to 2.0e23; 4e19 to 6e19 T, and that
-stretches the hole 2 to 5 times less (Q2). *b*: a field's strength; b = 1.41 (1.3e28; 8.0e23 T) is the most that our
+stretches the hole 2 to 5 times less (Q2). *[1101: those are for 2.5e28 bits; for this hole 1.6e23 to 2.4e23; 5.2e19
+to 7.5e19 T, and 1.5 to 3.1 times.]* *b*: a field's strength; b = 1.41 (1.3e28; 8.0e23 T) is the most that our
 plane bears, by the record (Q2).
 
 **The answer.** *Yes, M is right: it is one object, and the result for its room holds for OUR hole.*
@@ -16,7 +17,7 @@ plane bears, by the record (Q2).
    nothing in that as long as the hole rests on our plane (exact) (Q2).
 2. **Shape.** Our hole gets longer along the lines, by **2.0e-17; 8.0e-19** of itself (computed; in no print found).
    The strongest field that our plane bears makes it at most 4e-8; 6e-11 (Q2). It doesn't get thin: round the lines
-   its waist stays, and it gets flatter off the plane by the same share.
+   its waist stays, and it gets flatter off the plane by the same share. *[1101: across the lines only, by 0.62 of it.]*
 3. **So no magnetic field that our plane bears opens it** (Q2). Only what falls in gives it more room: 2.0e9; 5.1e10
    bits for each joule.
 4. *M's sentence, exactly:* near the hole our universe and the bulk are, within r/ℓ = 1e-8; 1.7e-11, the empty space in
@@ -80,7 +81,8 @@ brought up at once: 2.7e-8; 4.3e-11 of the room. So no field that our plane bear
 ## 2. The shape
 - Equations of a small still change of the round hole, field's stress on the plane as the source, all parts summed. In
   units of 16πG₅·(the field's energy in a m³)·r/c⁴: circle over the poles, along our plane **+0.31** (the broad part is
-  2/9); circle round the lines 0; circle over the poles off our plane −0.31.
+  2/9); circle round the lines 0; circle over the poles off our plane −0.31. *[1101: off our plane, across the lines
+  −0.196 (−π/16); over the field's poles 0.]*
 - The weight of the field within the hole's width over E is 4.6e-18; 1.8e-19 (the board's 5e-18; 2e-19: right as that).
   The stretch is 4.4 times that: 1.4e-34 m, 4e7; 1e9 times less than a least length of five directions.
 - *The paper's hole* (lines in all directions) is thinner at the waist, and longer in every other direction. So in five
