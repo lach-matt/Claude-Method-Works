@@ -1,0 +1,38 @@
+what	exactly	value (0.667 nm; 10.607 um where two)	unit	how sure	source
+theorem	T1079: patches of two planes out of touch fail the turned-over test at any distance	yes	–	deduced; Lean	1; t01, t03, t04; Ties1079.lean
+full, smooth shape	every linear field, lowest or warm state, a shape that stands still	yes	–	READ	math-ph/0002054, Theorem 4.8, p. 14
+not separable	a state full for one side	yes	–	READ	math-ph/9909013, Proposition 2, p. 7; at all distances, p. 10
+good pairs	a state full for one side is 1-distillable	yes	–	READ	quant-ph/0403089, Theorem 6.2, p. 13; 8.2, p. 22
+good pairs, Gaussian	distillable if and only if the turned-over test fails	yes	–	READ	quant-ph/0104072, Theorem 1, p. 2
+any two regions	relative entropy of entanglement above nought	yes	–	READ	1702.04924, Corollary 1, p. 95
+unshared states	smooth unshared states exist	yes	–	READ, abstract	2304.03120
+in common, flat	for each gap^3 of our sky, one kind	1.314e-3	nats	computed	t06; print 1.31e-3, READ 0905.2562, table 2, p. 35
+at most, flat	log-negativity for each gap^3, one kind	8.7e-4	full pairs	computed, two roads	t06, t07; the mark: READ quant-ph/0102117, p. 7
+at most, flat, five kinds	the same for gravity	4.4e-3	full pairs	computed	t06
+reach d/6, d/4, d/3, 2d/5	planes d apart, one kind, for each d^3	6.1e-5; 2.2e-3; 1.9e-2; 1.1e-1	full pairs, at most	computed	t08
+bulk ends outside our plane	the same four, for each gap^3	5.1e-5; 5.3e-4; 9.2e-4; 9.4e-4	full pairs, at most	computed	t08
+warmth that takes half	kT x gap / (hbar c)	0.23	–	computed	t09; 8e5; 50 K for a gap of ell
+two balls, L/R = 2.1, 2.25, 2.5, 3, 4, 5	flat bulk, one kind	3.8e-2; 4.3e-3; 4.6e-4; 1.4e-5; 4.4e-8; 3.6e-10	full pairs, at most	computed	t10
+fall with gap/width	exponent b in four widths; in three	9.6 to 11.5; 8.3	–	computed	t10; print 2.8, 5.3 for one, two, READ 2008.03647, p. 5
+deep 0.05, 0.3466, 1, 2, 3, 5 ell	even bend, five kinds, for each ell^3 of our sky	34; 6.4e-2; 4.6e-4; 1.8e-6; 1.1e-8; 4.2e-13	full pairs, at most	computed	t12
+long waves' part	waves over 12 ell, at 0.35, 1, 2, 3 ell	0.04; 0.36; 0.98; 1.00	–	computed	t12
+at the least, 0.05 and 0.3466 ell	hashing rule, two kinds, for each ell^3	5.8e-3; 1.0e-6	full pairs	computed	t13; the rule: READ quant-ph/0306078, Theorem 10, p. 7
+bound wave on each side	half at our side; beyond a place s ell deep	0.5; 0.5 e^(-2s)	–	exact	t05
+two bound waves tied	for each lambda^3 of sky, one kind	1.1e-2	full pairs	computed, exact in kind	t14
+body, n at half our gravity	0.07 m^3, at most	1.5e25; 3.8e12	full pairs	computed	t17
+body, gap of one ell	at most	1.1e23; 2.7e10	full pairs	computed	t17
+Earth, n at half our gravity	1.08e21 m^3, at most; at the least	2.3e47; 5.8e34 and 4e36; 9e29	full pairs	computed	t17, t13
+README's hole, gap of its own radius	8.5e-18; 2.1e-16 m, at most	0.018	full pairs	computed	t17
+room for 1.4e28 pairs, half our gravity	no less than	65; 2.6e14	m^3	computed	t17
+room for 1.4e28 pairs, half our gravity	there from, all the bulk on our side with all beyond n's place	4.2e6; 1.7e19	m^3	computed	t17, t13
+a body's room holds 1.4e28	gap no wider than	2.8e-11	m	computed	t17
+kinds of field for 1.4e28	under a body's room at half our gravity; at ell	4.6e3; 1.9e16 and 6.5e5; 2.6e18	–	computed	t17
+sum over arrangements	known to a third; to both sides only	0; log2 of their number, once	bits	exact	t15; Lean third_adds_nothing
+blank	n's side moved by any act on ours	0	–	exact	t16
+fresh pairs, energy	1.4e28 through 1 m^3 in 1 s; over the hole's face in a beat	2.3e7; 1.7e26 and 6.7e24	J, no less	computed	t18
+fresh pairs, room	for each m^3 of sky	2e78; 1e74	bits	computed	t18
+grain	last shared distance over (width in grains)^2	0.75 to 0.94	–	computed	t22; the README's hole: 1e-8; 3e-7 m, estimate
+measured	light's field at rest alike out of touch: 195 fs pulses, 470 fs apart	yes	–	READ	2111.02377, p. 1
+measured	cold cloud: what is in common goes by the border, warm	yes	–	READ	2206.10563, p. 1
+planned	taking ties from light's field at rest	–	–	READ, abstract	2311.04642; 2505.01516
+planes with a layer of 0.4 gaps each	hashing rule, one smooth wave a side, n at half our gravity	none (not above 0)	full pairs	computed	t23 (second reader)

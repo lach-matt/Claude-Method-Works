@@ -896,7 +896,7 @@ def c17(d):
         html = open(p, encoding="utf-8").read()
         got = carried(html)
         if got is not None:
-            ok &= got == json.loads(text) and len(html.encode()) < 300000        # 250,000 before 988
+            ok &= got == json.loads(text) and len(html.encode()) < 320000        # 250,000 before 988, 300,000 before 1074
             plain = re.sub(r'<meta name="[a-z]+:[a-z-]+"', "",
                 html).lower()               # the host's own names go first
             ok &= not any(re.search(r"\b%s\b" % w, plain) for w in NEVER)

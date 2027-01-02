@@ -1,0 +1,48 @@
+kind	what or file	case or old words	value or new words	how sure or why	check
+number	r	radius of the hole	7.0e-18; 1.76e-16 m	computed (record)	r01
+number	T	heat of the hole	4.49; 0.178 GeV	computed (record)	r01
+number	bubble, fewest lines	out to	33 to 40 r; none	computed	r02
+number	ring, fewest lines, plain sum	out to	51 to 62 r; 0.9 to 1.1 r	computed	r02
+number	ring, fewest lines, by numbers	out to	62 to 75 r; 1.1 to 1.3 r	computed; shift 0.68(5) READ 2206.14008 p. 2 by the record	r02
+number	ring, most lines	out to	14,700; 112 r (by numbers 17,800; 136)	computed	r02
+number	no ring under	lines	16; 10,300 (by numbers 11; 7,000, at most 7,600)	computed	r03
+number	depth of the ring, 0.667 nm		0.65 /GeV, 53 widths of a W	computed	r04
+number	hand, lines out	runs in	electron right-handed, positron left-handed: no weak charge	exact; table READ 2004.06084 p. 8	r05; Lean lines_decide
+number	hand, lines in	runs in	electron left-handed, positron right-handed: weak charge	exact	r05; Lean lines_decide
+number	hand at n	lines run into the hole, charge runs out	no weak charge	exact	r26
+number	turning handed over	a charge, at the end	0 (lines out); N/4 = 10,750 (lines in)	exact	r06
+number	lanes a line that get through		8 of 10; 5 of 6	exact count	r07
+number	quark lanes turned back		2 in 7; 1 in 4	exact count	r07
+number	lepton lanes turned back	any pattern	none	exact	r08
+number	right-handed lane pushed aside	even; uneven pattern	0.9 to 1.9e-3; 0.012 to 0.016 of its width (unsettled sums under 0.045)	computed, equal weights of Z and Higgs	r09, r10
+number	right-handed lane stays itself	even; uneven	to 6e-7; 6e-4 on the way, 1e-5 at the end	computed	r11, r25
+number	left-handed lanes	one to one	least overlap a step 0.986; half neutrinos inside; moved 1.6 widths	exact that none is lost; computed	r12
+number	second road	4 lines	4 lanes at nought (to 0.008 mW^2); next step 71 to 89 GeV	computed	r13
+number	strength of light	outside; in the bubble	1/128; 1/99	recalled, rounded	r14
+number	light shaken loose	electrons and muons; electrons alone	8e-7; 5e-6 of the README	computed, first order, flat	r16
+number	charge that comes back	electrons and muons; electrons alone	5e-5; 7e-5	computed, first order, flat	r16
+number	light shut in below	at the rim	15 GeV	computed	r15
+number	the ring's turning is unsure by	0.667 nm	3.4e4 to 1.1e5 units; one charge 6,200 a direction (lines in)	estimate	r17
+number	the crowd	3.1e5 charges	3.5e6 units	computed	r18
+number	what ten whole numbers tell		6e-5 of the README	roof	r18
+number	light as warm as the file	electrons and muons; electrons alone	0.024, 2.4e-5; 0.097, 9.5e-5 of the README	roof, exact for a black rim	r20
+number	odds to set the pattern swinging	lines out; in	9e-9 to 4e-4; 6e-3 to 0.6	estimate	r21
+number	all marks and losses, lines out	0.667 nm, electrons and muons	9e-4, at most 4e-3; 1e25 to 5e25 bits of 1.4e28	estimate	r22; k10, k12 of check_ring_1073.py
+number	lanes differ in time	lines in; out	2e-4; 2e-7 /GeV	estimate	r23
+number	other hand by rest weight	muons; electrons alone	1.4e-3, 4.2e-2; 5e-6, 1.5e-4, slow grains counted	computed	r24; k11
+number	muons at 10.607 um that may leave a mark	lines out	up to 0.042 x 0.6 = 0.025	estimate	r21, r24
+number	README on the half where lines run out	lines only run through	0.94; 0.80 E; 2.8; 2.2 bits glow out for one in	computed	k07
+number	right-handed turning on the way	uneven	2.3 units, at most 7, given back	computed	k09
+number	file on a line over the line there		1e-4	estimate	r24
+number	grains with energy for a loose W		1.9e-4; none	computed	r27
+number	a share e marked	more to send	1 - e for a list, 1 - 2e for pairs	READ quant-ph/9701015 p. 2, (2)	
+number	hollows of the pattern		N - 2	READ 2406.14357 p. 13	
+number	the pattern		a disordered solid or a liquid	READ 2206.14008 p. 1	
+number	desk cousin	mixed lane	lost within 250 to 300 nm at 1.5 T; plain lanes over ten times as far	READ 2210.04842 p. 3	
+words, record	NOTLIGHT-1070.md	some 11,000 units each time.	some 11,000 units each time *[1073: where the lines run into the hole. Where they run out of it, what runs in has no weak charge and hands the belt nothing]*.	part 2	old text stands once
+words, record	NOTLIGHT-1070.md	One quark lane in four⏎  turns there and comes back as another kind (record, 1033).	One quark lane in four *[1073: 2 in 7 at 0.667 nm]*⏎  turns there and comes back as another kind (record, 1033).	part 2	old text stands once
+words, record	CHECK-NOTLIGHT-1070.md	Whether that leaves a mark isn't worked	Whether that leaves a mark isn't worked *[1073: now it is, `RING-1073.md`: nothing is taken up where the lines run out of the hole]*	part 2, 3	old text stands once
+words, record	KEEPER-1042.md	each charge hands it a quarter of its lines in turning,	each charge hands it a quarter of its lines in turning *[1073: if the lines run into the hole, and nothing if they run out]*,	part 2	old text stands once
+words, record	M-RULINGS-2026-10-03.md	*Open:* whether the belt of W's⏎    leaves a mark on what runs through it;	*Open:* whether the belt of W's⏎    leaves a mark on what runs through it *[1073: of electrons and muons some 1 in 1,000, an estimate, where the lines run out of the hole]*;	part 3	old text stands once
+words, record (the device's list)	DEVICE-1072.md	| leave no mark of it here | none | how |	| leave no mark of it here | none. The ring of W's leaves one (estimates, electrons and muons; 1073): some 1 in 1,000; 1 in 100, where the magnetic lines run out of the hole on our plane; up to over half where they run into it. Lines that only run through do both, half and half; the README on the good half alone takes 1.4 times the energy, 0.94; 0.80 E. As much more room or pairs makes up for any mark | how, for the rest |	part 5	old text stands once
+words, map (M's yes)	chainmap.html	(new entry)	Does the README's order come through the ring where W's gather? (1073) Yes, where the hole's magnetic lines on our plane run out of it: electrons, positrons and muons that run in there have next to no weak charge, and the W's can't take hold of them. Some one part in a thousand comes back or leaves a mark (estimate; wider case one in a hundred). More room or pairs makes up for it. Where lines run in, over half could. Lines that only pass through do both; the good half alone costs 1.4 times the energy. Nobody has seen such a ring.	a new entry	

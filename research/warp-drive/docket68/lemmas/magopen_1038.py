@@ -96,7 +96,9 @@ def k03(d):
 
 def k04(d):
     "every quotation stands in its file, word for word"
-    return all(r['quote' + i] and norm(r['quote' + i]) in (text(r['file' + i]) or '') for r in d['rows'] for i in '12')
+    import laterwords                    # a quotation from a map may lie in a passage that the audit of 1074 mended
+    return all(r['quote' + i] and (norm(r['quote' + i]) in (text(r['file' + i]) or '') or (os.path.isfile(os.path.join(REC, r['file' + i])) and (
+        laterwords.stands_plain(r['file' + i], r['quote' + i]) or laterwords.stands(r['file' + i], r['quote' + i])))) for r in d['rows'] for i in '12')
 
 
 def k05(d):
@@ -198,7 +200,8 @@ def k14(d):
     part = d['page'].split('## Words to change (proposals)')[1]
     rows = re.findall(r'(?m)^\| `([^`]+)` \| (.+?) (?<!\\)\| (.+) \|$', part)
     rows = [(f, a.replace('\\|', '|'), b.replace('\\|', '|')) for f, a, b in rows]
-    return len(rows) == 5 and all(raw(f).count(norm(b)) == 1 for f, a, b in rows)   # the new texts, for they are carried
+    import laterwords
+    return len(rows) == 5 and all(raw(f).count(norm(b)) == 1 or laterwords.stands(f, b) for f, a, b in rows)   # the new texts, for they are carried; or carried on
 
 
 def s1(d):

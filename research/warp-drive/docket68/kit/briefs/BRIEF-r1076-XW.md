@@ -1,0 +1,11 @@
+# XW: second reader of AXIS-1078 (S/r1076/W)
+S = /tmp/claude-0/s/274122499401/scratchpad. S/r1076/COMMON1076.md and **S/r1067/CHECK1067.md bind, with the common briefs they name** (own sums on the starred questions, saved with the time, before the page is opened; files; words; rules). The helper's brief: S/r1076/W/BRIEF.md. M's words: item 1078 in docket68/M-RULINGS-2026-10-03.md.
+Files in S/r1076/XW: CHECK-AXIS-1078.md (≤ 110 lines), CHECK-AXIS-1078.tsv (n, file, kind: page / record / register (M's yes) / map / no, old, new, why; each old text stands exactly once *now* in docket68), lemmas/check_axis_1078.py, a short Lean file where something finite carries weight, mended/ (page, .tsv, lemmas as they should be seated).
+1. \* «A step in is one change of size for every clock and ruler (exact)»: for which shapes of bulk exactly, and what is left of it with our plane in, with four fields that cross, in a bulk that is never at rest (908)?
+2. \* The algebra: the fifteen moves, their brackets by your own machine check, which ten are left where our plane lies, and which of gravity's 36 they are (STAND36-1069).
+3. \* The 26: «fourteen carry size, dark energy twice, eleven none»: own count from the paper (research/warp-drive/paper/constants26/PAPER.md). «3π²/8 = 3.70»: own sum; does it fix none of the 26?
+4. \* «Does the hierarchy force it? A line of sizes yes (M's Theorem 1 read backwards); a place no; one given brings it: SIZE»: is the backward reading of Theorem 1 right (state it as a theorem with its proof or a counter-case)? Is SIZE («a change of size is a step through space») the smallest given that does it, and does «just one axis» follow?
+5. Is SIZE more or less than WORLD (the theorem's opening, 999)? The two register proposals word by word: are they proposals only, and fair to M's «I expect so»?
+6. What goes against it, each point: nobody has seen a step; sharp weights; only two or three light neutrinos have a place; the axis can't carry both the whole Higgs hierarchy and a body's README. Right, and strongest first?
+7. M's side: 429, 639, 934 to 937, 979, 1055, 1056, 1078 told fairly; a count is no kinship (983); an identity of names shows no axis, said plainly.
+**For M:** at most five plain sentences, with what goes against it.

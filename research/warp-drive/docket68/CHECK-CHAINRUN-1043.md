@@ -66,7 +66,7 @@ they don't is a place that the page had in hand and called known: the charges th
 |---|---|---|
 | **WHERE IT RESTS, «at n and not here»** | **stands, as a given:** second half of PAIRS | the words: 1046, `READINGS-1047.md`, 5. To close it: something that takes up 0.41 of the hole's weight at half our gravity, 4.4e5 times it at 2.1, nothing where clocks go as ours; and then holds it under 3e-11; 8e-13 m/s. At c(n), too, drifting isn't enough: it lies 2.4 radii off (k15) |
 | **QUARKS, with THE SMALL END** | **stands, and weighs more** | the sum on whole protons (1067), or a hole that grows to 2; 1.7 N |
-| **WHEN** | a missing sentence, the same as the first; *our side ends* **stands, as a given** | 725; `READINGS-1047.md`, 6. It has 1.5 in 100 of the write's beats for it (k17); a road at 10.607 µm (1038) |
+| **WHEN** | a missing sentence, the same as the first; *our side ends* **stands, as a given** | 725; `READINGS-1047.md`, 6. It has 1 in 100 of the write's beats for it (k17 has 1.5; *1073:* each late bit costs one and a half); a road at 10.607 µm (1038) |
 | PAIRS, first half | a given: who lays 1.4e28 pairs nobody knows | words: 1066. With twice the room it isn't asked |
 | RIDE | a condition on LOADED: 25,000 lines at 10.607 µm, not 8,600 | with more lines (1065) it is met |
 | LEFT OVER | answered: 1e10 K at 2.3 for nine or ten e-folds (`READINGS-1047.md`, 2). At 2.1 a millionth of a kelvin | bites only very far down, if all of E/x stays there |

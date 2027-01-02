@@ -86,7 +86,7 @@ ROOM; **[L]** `hole_tells`; whole states, c08).
 | the statement now: own size, our plane's hole | N | 1.34 E | **N,** 1.4e28 | pairs that nothing shows *[1044: with what brings the README in, for a hole made by a flash begins with next to none]* |
 | **keeps its size** | **2 N,** and up to 1 in 6,000 of N for its free waves (c23) | 1.87 E | none | 1.26 times as wide |
 | begins at own size and grows | 1.58 N | **1.54 E** | none | 1.16 times as wide at the end, against 162; a stream √3 times as warm as the hole |
-| grows from next to nothing | 1.33 N | 1.36 E | none | the same, and lines that come in step (940) |
+| grows from next to nothing | 1.33 N | 1.36 E | none | the same, and a stream three times as warm as the hole. *[1073: no line has to come in step; a steady number does, from 1e-7; 6e-6 of N on (`GROWN-1073.md`)]* |
 | **the one hole, both planes in it** | **N** | 1.48 E | none | n's plane at hand, with as many lanes as ours, a hold midway (994), a hole that stirs; no bit to spare. The hole alone tells nothing, so n has to keep its half of the glow, too. *On record since 939* |
 | a flash of free waves (1000) | N^(4/3) | 2.0 million E | none | FLASH, free waves of every known kind, and ASONE in place of LANDS and the hold: 10 names, by my count |
 - **The number isn't 2.41.** That is for a hole that two planes drain, 1.41 bits of glow for one, and takes both halves

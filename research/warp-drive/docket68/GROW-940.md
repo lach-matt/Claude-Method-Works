@@ -25,7 +25,8 @@ too, and owes a first hole, magnetic poles that come in step, and n's plane in o
    That is against 162, and against 163 as M chose it, "not bit by bit, at the fixed size".
 3. **n's plane must be there from the first line on** (4): in ours, depth and all, against 684; or, for c(n) alone, as
    near as a holder may set it, 0.28; 0.014 r at the most (`HOLDER-938.md`), and then the first hole is blank and weighs
-   up to 0.02; 4e-5 E *(Q2)*. With a gap of 1.2 R it comes too late.
+   up to 0.02; 4e-5 E *(Q2)*. With a gap of 1.2 R it comes too late. *[1073: that is for a hole that both planes
+   drain. On our plane alone it needs no other plane while it grows, and no line in step (`GROWN-1073.md`)]*
 4. **The first bits are the hardest:** a stream at 740; 6.9 TeV on one line, full watts at once, spins loose (estimate).
 ## 1. Followed in time
 **The law of it** (exact on the lanes' law and the room; Lean). A hole that glows on two planes stays just full if its

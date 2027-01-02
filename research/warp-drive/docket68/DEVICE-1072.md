@@ -6,7 +6,8 @@ device is built comes later (901), and what the work dictates, it has to fit (90
 is shut out by it (746). Sources: `MAKERS-1051.md`, `CHECK-HOLES-1051.md`, `CHECK-GIVENS-1044.md`,
 `WHOLEPROTONS-1067.md`, `CHECK-INTURN-1067.md`, `GRIP-1068.md`, `CHECK-GRIP-1068.md`, `NOTLIGHT-1070.md`,
 `CHECK-NOTLIGHT-1070.md`. Pairs of numbers: ℓ = 0.667 nm, an example; 10.607 µm, the top of what is measured at 68 in
-100. A body's README, 1.4e28 bits. `lemmas/device_1072.py` (own code) makes every number of part 2 again from the
+100. A body's README, 1.4e28 bits. For a shorter one each demand changes by its own power: `STONE-1080.md`, part 4.
+`lemmas/device_1072.py` (own code) makes every number of part 2 again from the
 sources' own.
 **Words.** *r, E*: radius and weight of the README's hole, 7.0e-18; 1.8e-16 m and 1.05e19; 4.2e17 J. *Beat*: light's
 time over r, 2.3e-26; 5.9e-25 s. Part 1 is read by clocks and rulers that rest relative to the hole, on our plane and
@@ -16,15 +17,20 @@ hole. *End*: the end of a magnetic line, where the line stops. Nobody has seen o
 ## 1. On our side (1052, as the warp map has it, for the first of its three ways)
 | what it must be able to do | amounts | what nobody knows |
 |---|---|---|
-| lay pairs beforehand, one half in what carries the README, the other at position n | 1.4e28 | what ties so many |
+| lay pairs beforehand, one half in what carries the README, the other at position n | 1.4e28 | how many the bulk's common fields hold by themselves; the rest is the device's (1079, 842) |
 | bring the hole's energy to one point of our plane, as light or as anything else that does the same | 1.06e19; 4.2e17 J, within 4.2e-18; 1.1e-16 m, all there within 4.7e-26; 1.2e-24 s, even to 1 in 100; distance times sideways speed under 2.1e-9; 5.3e-8 m² a second | what gathers it |
 | hold the hole till the README is in, and then let go, toward position n's side | 43,000 to 62,000; 8,600 to 12,400 magnetic lines across it, for 10 ms; 2 s | what keeps them there, what ends the hold on time, and what gives the side. *Or in place of the lines:* a bulk that bends within 3 to 6 nm, with our plane's two sides alike |
 | send the README in, as charge that runs along those lines | 3.5e18; 1.4e17 J by every kind of charge; 8.5e18; 2.7e17 J by electrons and muons, and then the hole has to grow to one and a half times its room | how every kind comes |
-| leave no mark of it here | none | how |
+| leave no mark of it here | none. The ring of W's leaves one (estimates, electrons and muons; 1073): some 1 in 1,000; 1 in 100, where the magnetic lines run out of the hole on our plane; up to over half where they run into it. Lines that only run through do both, half and half; the README on the good half alone takes 1.4 times the energy, 0.94; 0.80 E. As much more room or pairs makes up for any mark | how, for the rest |
 
-*The other two ways of 1052:* one flash with twice the room and no pairs, 1.7e19; 6.7e17 J; or two ends of one thing,
-both in our sky, 2.2e19 to 2.4e19; 8.7e17 to 9.6e17 J, its ends pulled apart with 1.6e35; 2.5e32 N or more. *All energy
-together, in weights of the lightest hole:* 1.34, or 1.8; 1.7 with electrons and muons alone; 1.87 or 1.54; 2.4 to 2.6.
+*The other ways:* one flash with twice the room and no pairs, 1.7e19; 6.7e17 J; or a hole that grows on the README
+itself (1073, `GROWN-1073.md`): no pairs asked, a first flash of a hundredth, 1.1e17; 4.2e15 J, but ten times as tight
+and its quanta ten times as hard,
+then the README, 1.4e19; 5.7e17 J by every kind of charge, three times as warm as the hole at each moment, on 48,000 to
+68,000; 9,500 to 30,000 lines for 1.4 to 2 ms; 0.12 to 0.4 s; or two ends of one thing, both in our sky, 2.2e19 to
+2.4e19; 8.7e17 to 9.6e17 J, its ends pulled apart with 1.6e35; 2.5e32 N or more. *All energy
+together, in weights of the lightest hole:* 1.34, or 1.8; 1.7 with electrons and muons alone; 1.87; grown
+from a small first hole 1.36, or 1.9; 1.7 with electrons and muons alone; 2.4 to 2.6.
 *No maker meets three things* (1052): that our side ends as the README is in; that the hole and position n's plane stay
 together (part 2); that it turns, opens white there, and the matter of position n builds.
 
@@ -50,6 +56,14 @@ go at the end.
 **What would do as well:** threads that pull as hard, 6.7e28; 1.7e23 N in all on our slope; a hole with two mouths in
 position n's sky, whose lines need no ends (1008). The theorem names none of them: it asks only that the hole and their
 plane meet and stay together till all is out (1071).
+
+**If the hold came along from our side (1077, a premise: threads; `STICK-1077.md`).** Then no end has to lie ready at
+position n, and no spot or moment has to be met there; its plane has to be of the kind on which such threads break.
+Asked on our side instead: threads from the hole to our plane that lead no charge and pull with 3 weights, 4.7e28;
+1.2e23 N, at a push of n's like ours; 0.59 E of motion toward n, 6.1e18; 2.4e17 J, at half our gravity, for so held the
+hole doesn't leave by itself; that the threads break on n's plane as they run through it, and the new ends slide apart;
+that what the threads have taken up, 0.88 E, goes somewhere harmless; and that they let go at the end. *Against it:*
+nobody has seen a thread, nothing known throws the hole, and how often a thread breaks isn't worked.
 
 ## 3. What goes against part 2, strongest first
 1. **The device is here, and the ends are asked there.** An end of ours counts as none for position n's magnetism. So

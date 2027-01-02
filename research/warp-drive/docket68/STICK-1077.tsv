@@ -1,0 +1,64 @@
+kind	what or file	value (0.667 nm; 10.607 um where two stand) or exact old text, once	unit, or new text	how sure	where
+number	hole: radius; weight	7e-18; 1.8e-16; 1e+19; 4.2e+17	m; J	computed; record the same	stick_1077.py s01
+number	weight on a slope of l	1.6e+28; 3.9e+22	N	computed	stick_1077.py s01
+number	pull of one line; of one electron's charge	4e+19; 2.5e+15; 6.4e+17; 4e+13	N	exact for plain light, push like ours	stick_1077.py s01
+number	one sign more, to bear 1.41 weights on our slope	1e+11; 4.1e+09	charges	exact in form, plain light	stick_1077.py s02
+number	the same, n a top	3.5e+10; 1.4e+09	charges	the same	stick_1077.py s02
+number	the same as a share of the README's charges	2.5e-17; 1e-18	of 4.1e+27	computed	stick_1077.py s02
+number	one in so many	3.9e+16; 9.9e+17	-	computed	stick_1077.py s02
+number	the same in coulombs	1.7e-08; 6.6e-10	C	computed	stick_1077.py s02
+number	lines or ends for it	1.7e+09; 6.6e+07	-	record the same	stick_1077.py s02
+number	pull asked	6.7e+28; 1.7e+23	N	exact; record the same	stick_1077.py s02
+number	first charge on the hole, its field's energy	0.1; 0.0041	GeV	exact; record the same	stick_1077.py s03
+number	surplus at which the next one climbs as high as the hole's heat	22; 22	charges	computed	stick_1077.py s03
+number	the pull's need over that	4.8e+09; 1.9e+08	times	estimate	stick_1077.py s03
+number	climb of the next charge at the surplus needed, over a README charge's own energy	4.9e+09; 1.9e+08	times	computed	stick_1077.py s03
+number	a surplus by chance, if nothing keeps the README even	6.39e+13	charges	exact as a mean	stick_1077.py s04
+number	that over what the pull asks	6.1e+02; 1.5e+04	times	computed	stick_1077.py s04
+number	surplus whose field holds 0.41 E	5.1e+14; 5.1e+14	charges	computed	stick_1077.py s05
+number	the same over the root of the number of bits	4.33	-	exact	stick_1077.py s05
+number	the same over what the pull asks	4.9e+03; 1.2e+05	times	computed	stick_1077.py s05
+number	the same as a share of the README's charges	1.3e-13; 1.3e-13	-	computed	stick_1077.py s05
+number	magnetic ends for the same	7.5e+12; 7.5e+12	ends	exact	stick_1077.py s05
+number	drawn in by a perfect conductor, and given back, over the charge's own field energy	1	-	exact, the same	stick_1077.py s06
+number	most that one crossing keeps, electric, over the charge's own field energy	0.5	-	exact, thin sheet, slow against light	stick_1077.py s06
+number	film that brakes a charge of 1e7 m/s best	5.65e+03	ohm a square	exact, the same	stick_1077.py s06
+number	kept in a film 100 times better or worse, over that	0.0392	-	exact, the same	stick_1077.py s06
+number	most that one crossing keeps, a magnetic end, over the end's own field energy	4	-	exact, thin sheet, slow against light	stick_1077.py s07
+number	pull of a plane of the other sign at half our gravity over that beside it, evenly bent bulk, rulers there	2.83	times	exact	stick_1077.py s08
+number	the hole's radius over light's room across a plane	44; 1.1e+03	-	record: 44; 1,100	stick_1077.py s09
+number	power of e by which the pull is less one radius off a plane	87; 2.2e+03	-	deduced, lines held beside planes	stick_1077.py s09
+number	pull that has to be there over the most that lets go here: still; in passing at half our gravity	2.8; 4	times	exact	stick_1077.py s10
+number	n's push over ours under which a top would hold what lets go here, half our gravity	0.5	times ours	exact; by 959 not our case	stick_1077.py s10
+number	lines; charges that bear the hole once, so that it comes to n at no speed	3.9e+08; 1.5e+07; 2.5e+10; 9.8e+08	-	exact in form	stick_1077.py s11
+number	what n has then to hold, in weights there, for 0; 0.5; 0.9; 1 weight of ours	1.4; 1.2; 1; 1	weights	exact	stick_1077.py s11
+number	bare plane of n within reach while the hole is in it, over the hole's weight	5e-07; 7.9e-10	-	computed	stick_1077.py s12
+number	most that is taken off its speed in one pass	1.8e+02; 0.29	m/s	cap, law of the catch (record)	stick_1077.py s12
+number	short of what stops it	1.2e+06; 7.4e+08	times	computed	stick_1077.py s12
+number	what n's plane weighs for its room over an atom's core	3.1e+27; 1.2e+19	times	estimate	stick_1077.py s12
+number	time in n's plane	6.6e-26; 1.7e-24	s	computed	stick_1077.py s12
+number	copper: its answer over the time of passing	9.2e+08; 3.7e+07	times too slow	estimate	stick_1077.py s13
+number	Sun's middle: its answer over the time of passing	3.5e+07; 1.4e+06	times too slow	estimate	stick_1077.py s13
+number	neutron star: its answer over the time of passing	1.7e+03; 68	times too slow	estimate	stick_1077.py s13
+number	share of a charge's field that copper feels, farther off than its own depth	3.8e-10; 9.7e-09	-	estimate	stick_1077.py s13
+number	copper as thick as light's room: kept of an electric charge's own field	5.08e-09	-	computed, s06's law	stick_1077.py s13
+number	conductance that would brake best, over copper's	3.94e+08	times	computed	stick_1077.py s13
+number	least throw, n's push like ours, gravity 0.9; 0.5; 0.1; 0.01 of ours	0.1; 0.59; 1.4; 1.8	E	exact	stick_1077.py s14
+number	the same at half our gravity	6.1e+18; 2.4e+17	J	computed	stick_1077.py s14
+number	ends or lines on the hole from our side for it	1.2e+09; 4.6e+07	-	exact in form, plain light	stick_1077.py s14
+number	the pull	4.7e+28; 1.2e+23	N	exact	stick_1077.py s14
+number	over GRIP's lines	0.707	-	exact	stick_1077.py s14
+number	least throw for a push at n of 0.01; 0.1; 0.5 of ours, half our gravity	0.0059; 0.059; 0.29	E	exact	stick_1077.py s14
+number	pace at the start	0.776	of light's	exact	stick_1077.py s14
+number	kinds of magnetic count on a round hole in 4; 5; 6; 8 directions	1; 0; 0; 0	-	exact	stick_1077.py s15
+source	0711.3012, p. 2, note 1	«Although if the black-hole carries gauge charge it will be prevented from leaving the brane.»	-	READ	-
+source	0711.3012, p. 18, words under a figure	«black-holes with non-zero standard model gauge charges bounce back from the wall of the mini-bulk»	-	READ	-
+source	hep-ph/0007179, p. 1	«The electric field induced on the brane by escaping charge does not obey four-dimensional Maxwell's equations; this field gradually disappears in a causal way.»	-	READ	-
+source	hep-ph/0007179, p. 8	«will not allow for the electric charge non-conservation in the brane world; an example is the Dvali–Shifman setup»	-	READ; the record has it since 938	-
+source	hep-th/0312067, p. 4 of the pdf	«the fundamental type II string (F-string) can end on any D-brane, and so in any type II model with Dp-branes that fill the noncompact M4 dimensions there will be an amplitude for the string to break»	-	READ	-
+source	hep-th/0312067, p. 5 of the pdf	«When an F- or D-string ends on a D3-brane, the endpoints are electric or magnetic sources on the brane.»	-	READ	-
+words, record	GRIP-1068.md	so no charge of ours leaves our plane without a tie to *us* | short by 1e9; 5e7 times |	so no charge of ours leaves our plane without a tie to *us*. *[1077: by amount it would take next to nothing, one sign more by 1 in 4e16; 1e18 of the README's charges; but no more than some 22 stay on, and what lets go here falls short by 2.8 times or more at an n down our slope: `STICK-1077.md`]* | short by 1e9; 5e7 times; on our slope 5e9; 2e8 |	stands once	s02, s03, s10; [L] lets_go_here_never_holds_there
+words, record	GRIP-1068.md	n's plane draws the hole as hard going in as coming out | – |	n's plane draws the hole as hard going in as coming out *[1077: if loose charge is there it keeps a part, at most half of what the charge's own field holds, and brakes; in one pass, with as much charge as a smooth plane bears, that is short by 1e6; 7e8 times]* | – |	stands once	s06, s07, s12
+words, record	CATCH-1067.md	pull with its weight on the slope, and let go at n. | L135, a premise |	pull with its weight on the slope, and let go at n. *[1077: in print a thread can break on any plane of its kind (READ hep-th/0312067, p. 4): then the lower piece holds the hole to n and the upper one lets it go. That asks 3 weights, a throw of 0.59 E at half our gravity, and that the two new ends don't join again: `STICK-1077.md`]* | L135, a premise |	stands once	s14; READ
+words, device	DEVICE-1072.md	## 3. What goes against part 2, strongest first	**If the hold came along from our side (1077, a premise: threads; `STICK-1077.md`).** Then no end has to lie ready at position n, and no spot or moment has to be met there; its plane has to be of the kind on which such threads break. Asked on our side instead: threads from the hole to our plane that lead no charge and pull with 3 weights, 4.7e28; 1.2e23 N, at a push of n's like ours; 0.59 E of motion toward n, 6.1e18; 2.4e17 J, at half our gravity, for so held the hole doesn't leave by itself; that the threads break on n's plane as they run through it, and the new ends slide apart; that what the threads have taken up, 0.88 E, goes somewhere harmless; and that they let go at the end. *Against it:* nobody has seen a thread, nothing known throws the hole, and how often a thread breaks isn't worked.⏎⏎## 3. What goes against part 2, strongest first	stands once	s14
+words, map (M's yes)	chainmap.html	<b>Against it:</b> nobody has seen either, and such lines don&#x27;t leave the hole by themselves at its end.</li>	You asked whether a README of inverse charge might stick there by itself (1077). It would take next to no charge, no more than on a rubbed balloon, and a plane with loose charge brakes the hole as well. But a charge sticks where its own lines are, and ours are on our plane; what is weak enough to let go here is too weak to hold there. Threads that come along with the hole and catch on their plane would do it on paper, and their plane may then be bare and neutral. <b>Against it:</b> nobody has seen such ends or such threads, the hole would have to be thrown, and such lines don&#x27;t leave the hole by themselves at its end.</li>	stands once	s02, s07, s10, s14

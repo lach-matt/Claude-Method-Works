@@ -63,7 +63,7 @@ width the bulk's motion shifts a sum by one part in N.
 *Waves are alike* (q03): in the shape's least motion two of them share, as the square of their tie to it, and it never
 grows. Let the shape really swing, and it grows. *That gravity answers bodies so is 902's step, and owed. With many
 numbers of a field between two places it can be nought: in a row of springs the next but one shares nothing (computed,
-Q2) (Q2).*
+Q2) (Q2).* *[1079: single springs; patches of a field without grain share at any distance.]*
 
 | between | the least motion has in common | *(Q2)* the bulk's own swinging adds, at best | our sky's growth adds |
 |---|---|---|---|

@@ -63,7 +63,8 @@ at all aren't covered either. By your 212 there is one bulk, and our universe is
 
 *[Item 729 (`BOND-729.md`, `LITERATURE-729.md`): for a plain field a published theorem covers a bulk with our plane in
 it, since our plane has a thickness (math-ph/0202003, READ). For gravity's own waves it is argued now, with one step
-to write out. None of it reaches position n.]*
+to write out. None of it reaches position n.]* *[1079: written out in five directions; it reaches n's plane where n lies
+in one stretch of bulk with us.]*
 
 **A caution on "no horizons".** Position n, with a gravity of its own, lies beyond a horizon of the bulk (684, 685). So
 there is a horizon between us and it. The row says that the *join* has none, and that is right: the sharing doesn't

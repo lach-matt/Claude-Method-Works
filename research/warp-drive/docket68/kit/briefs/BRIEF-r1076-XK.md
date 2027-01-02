@@ -1,0 +1,10 @@
+# XK: second reader of STICK-1077 (S/r1076/K)
+S = /tmp/claude-0/s/274122499401/scratchpad. S/r1076/COMMON1076.md and **S/r1067/CHECK1067.md bind, with the common briefs they name** (own sums on the starred questions, saved with the time, before the page is opened; files; words; rules). The helper's brief: S/r1076/K/BRIEF.md. M's words: item 1077 in docket68/M-RULINGS-2026-10-03.md.
+Files in S/r1076/XK: CHECK-STICK-1077.md (≤ 110 lines), CHECK-STICK-1077.tsv (n, file, kind: page / record / register (M's yes) / map / no, old, new, why; each old text stands exactly once *now* in docket68), lemmas/check_stick_1077.py, a short Lean file where something finite carries weight, mended/ (page, .tsv, lemmas as they should be seated).
+1. \* The surplus that pulls hard enough (1 in 4e16; 1e18 of the README's charges): own sum, from the pull asked (GRIP-1068, DEVICE-1072) and the law of force, for plain light on a plane and for light of the bulk.
+2. \* «Our plane draws the hole first»: with light kept to each plane a hole that has let go has no surplus (exact?); with light of the bulk what lets go here falls short at n by 2.8 times or more. Try to break both: n's plane with opposite charge that can move to the spot; n's gravity weaker or stronger; a surplus put on after letting go.
+3. \* Braking: short by 1e6; 7e8 in one pass: own sum by Lenz's law on a thin sheet; what if the hole passes many times (it swings, GRIP-1068)?
+4. \* The mend, threads that ride along and break on n's plane: does it hold, is «nothing need wait at n» right, is the price (3 weights of pull, a throw of 0.59 E) right, and is it a demand on *our* side (DEVICE-1072, part 1) or still on n's? Is it a design (901)? Amounts only.
+5. Print's «prevented from leaving the brane»: read it at the source; what exactly does it say, and for which hole.
+6. M's side: is M's thought told fairly (1077: «might naturally stick to a positive or neutral position n»)? 764, 877, 894, 1068, 1070, 1072 met? No door closed (746).
+**For M:** at most five plain sentences, with what goes against it.

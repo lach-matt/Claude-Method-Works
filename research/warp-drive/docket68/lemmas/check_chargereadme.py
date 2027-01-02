@@ -141,6 +141,7 @@ def selftest(quiet=False, only=None, text=True):
         bare = [x for x in ("1.9 to 4.0", "4.0") if x in rd(os.path.join(D68, "rows998/CHECK-ROWS-998.md"))]
         t("k12", v == dict(stands=16, changes=56 if first else 55, falls=44, open=4) and len([1 for r in Z if r[0] == "rest"]) == (157 if first else 158) and not bare, "the list: %s; the page CHECK-ROWS-998 has no 1.9 to 4.0" % v)
     if text and on("k13"):
+        import laterwords
         W = table(find("CHECK-CHARGEREADME-1033.tsv")); off = []
         txt = {}
         for r in W:
@@ -148,6 +149,7 @@ def selftest(quiet=False, only=None, text=True):
             p = os.path.join(D68, r[1]); flat = lambda s: " ".join(s.replace("\n> ", "\n").split()); txt.setdefault(p, flat(rd(p))); o, n_ = flat(un(r[2])), flat(un(r[3]))
             if txt[p].count(n_) == 1 and n_ not in (o,): continue
             if r[0] == "11" and "with muons two thirds or a little less (1067)" in txt[p]: continue          # said anew at 1067
+            if txt[p].count(o) != 1 and laterwords.stands(r[1], un(r[3])): continue                          # carried, and mended again since (1074)
             if txt[p].count(o) != 1: off.append(r[0])
             txt[p] = txt[p].replace(o, n_, 1)
         t("k13", not off and all(len(r) == 6 for r in W) and len([1 for r in W if r[4] != "in the page"]) >= 18, "%d rows of words; old text not just once, put in one after another: %s" % (len(W), off))

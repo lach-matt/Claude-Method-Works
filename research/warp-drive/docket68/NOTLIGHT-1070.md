@@ -84,8 +84,11 @@ Traits: 1 no weight that counts, 2 pace, 3 one way, 4 waves cross, 5 twist of tw
 - **A charge that runs from edge, bubble and belt out isn't sent home for it,** if it's an electron: N lanes outside,
   two
   halves of N/2 within; «able to traverse the corona with no impediment» (READ 2004.06084, p. 8). One quark lane in four
+  *[1073: 2 in 7 at 0.667 nm]*
   turns there and comes back as another kind (record, 1033). *New, and open:* on its lane a charge turns with N/2
-  outside and N/4 within. The belt takes up the rest, some 11,000 units each time. Whether that leaves a mark of who
+  outside and N/4 within. The belt takes up the rest, some 11,000 units each time *[1073: where the lines run into the
+  hole. Where they run out of it, what runs in has no weak charge and hands the belt nothing]*. Whether that leaves a
+  mark of who
   went
   by isn't worked.
 - **The file: no.** Sent from afar W's are gone within 2e-16 m; and even if they lasted, 0.943 becomes 0.942 and 0.668

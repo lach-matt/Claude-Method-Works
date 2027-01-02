@@ -1,0 +1,254 @@
+# numbers
+what	number (0.667 nm; 10.607 um where two)	unit	label
+ions in 1 mg of salt; molecules in 30 ug of ice; SiO2 in 1 kg; metal atoms in 1 kg of steel	2.06e+19; 1e+18; 1e+25; 1.08e+25	-	exact on the 2021 weights
+kinds of core told (they are out by 438): salt, 1 mg	8.23e+18	bits	computed from tables/ciaaw
+kinds of core told (they are out by 438): ice, 30 ug	3.03e+16	bits	computed from tables/ciaaw
+kinds of core told (they are out by 438): quartz, 1 kg	5.22e+24	bits	computed from tables/ciaaw
+kinds of core told (they are out by 438): steel, 1 kg	5.33e+24	bits	computed from tables/ciaaw
+bits an atom for its kind of core: Cl, Si, Fe, O, H	0.798; 0.468; 0.495; 0.0261; 0.00206	bits	computed
+ice: bits a molecule, by heat; by the rule	0.591; 0.585	bits	READ in the record; exact as a bound
+silica glass: bits a SiO2, the net alone	1.4	bits	READ cond-mat/0204128, abstract: 0.97 k
+the table's own string for 48 ions of salt	1.86e+03	bits	computed with table_998.py
+strings that one piece gets, shaken, with an ion missing right under one on the face	6	-	computed: a slip in line h1
+a whole salt crystal, 1 mg, by the record's coder	150	bits	computed on code_939.py, carried on
+one foreign ion, 12 in 1,728, its place	8.75	bits	computed on code_939.py
+1 mg of salt with 1e-6; 1e-4; 1e-3 foreign ions	4.41e+14; 3.04e+16; 2.35e+17	bits	exact as a count
+1 mg of salt has 1e17 bits from so many foreign ions on	0.000379	share	exact as a count
+a snow crystal of 30 ug	5.93e+17	bits	computed
+1 kg of silica glass	1.4e+25	bits	computed
+1 kg of steel, carbon in plates; at random	1.14e+24; 2.9e+24	bits	estimate
+1 kg of granite, sorted; at random	5.51e+23; 6.02e+24	bits	estimate
+1e17; 1e21; 4e21 bits as ice	5.06e-09; 5.06e-05; 0.000202	kg	computed
+1e17; 1e21; 4e21 bits as silica glass	7.13e-09; 7.13e-05; 0.000285	kg	computed
+salt: share of missing ions by warmth at 300; 1,000 K	4.29e-19; 9.54e-05	-	estimate on recalled amounts
+the same in 1 mg at 300 K	4.43	pairs	estimate
+iron at 300; 1,800 K	4.27e-30; 6.74e-05	-	estimate on recalled amounts
+ice at 263 K: joins with no hydrogen or two	3.05e-07; 8.97e-12	-	estimate; the second READ
+N = 1e+17: weight; width; beat; warmth	3.88e+11; 1.54e+10 | 1.35e-21; 3.39e-20 | 4.5e-30; 1.13e-28 | 2.33e+04; 927	J | m | s | GeV	computed on ROOM and LAW
+N = 1e+21: weight; width; beat; warmth	1.8e+14; 7.17e+12 | 2.9e-20; 7.3e-19 | 9.68e-29; 2.44e-27 | 1.08e+03; 43	J | m | s | GeV	computed on ROOM and LAW
+N = 4e+21: weight; width; beat; warmth	4.54e+14; 1.81e+13 | 4.61e-20; 1.16e-18 | 1.54e-28; 3.87e-27 | 681; 27.1	J | m | s | GeV	computed on ROOM and LAW
+N = 1e+24: weight; width; beat; warmth	1.8e+16; 7.17e+14 | 2.9e-19; 7.3e-18 | 9.68e-28; 2.44e-26 | 108; 4.3	J | m | s | GeV	computed on ROOM and LAW
+N = 1.4e+28: weight; width; beat; warmth	1.05e+19; 4.16e+17 | 7e-18; 1.76e-16 | 2.33e-26; 5.87e-25 | 4.49; 0.178	J | m | s | GeV	computed on ROOM and LAW
+N = 1e+17: few	8; 2	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: most	86; 3	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: heavy	1.22e+04; 267	TeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: write	4.1e-14; 2.83e-12	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: write_most	4.7e-15; 2.16e-12	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: glow	0.107; 0.412	bits beyond each that comes in, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: glow_most	0.00948; 0.283	the same, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: file	1.64e+11; 9.51e+09	J	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: charges	2.92e+16; 2.92e+16	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: out	4.86e-14; 2.29e-12	s, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: out_most	6.86e-15; 2e-12	s, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: white	39.3; 39.3	beats	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: leak	0.000322; 0.000322	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: pull	2.47e+21; 6.17e+15	N	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: ends	61.2; 2.44	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: push	6.93; 1.35	its weight	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: spot	3.23e-21; 8.13e-20	m	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: shut	5.89e-30; 1.48e-28	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: quantum	5.23e+05; 2.08e+04	GeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: side	4.04e-13; 1.02e-11	m2/s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+17: how long the hold at n has to stay, along that many ends	9.32e-15; 2e-12	s	computed; chainrun_1043.py
+N = 1e+17: a charge of the README's comes with	3.5e+04; 2.03e+03	GeV	computed; the same
+N = 1e+17: weight in kilotons of blast	0.0928; 0.00369	kt	exact
+N = 1e+17: weight over all joins of an ice bead with N bits	2.7e+13; 1.07e+12	-	computed
+N = 1e+21: few	165; 33	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: most	4.04e+04; 1.57e+03	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: heavy	2.71e+03; 59.1	TeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: write	5.99e-10; 1.09e-07	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: write_most	2.49e-12; 2.58e-09	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: glow	0.00552; 0.0459	bits beyond each that comes in, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: glow_most	2.24e-05; 0.000927	the same, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: file	6.1e+13; 2.68e+12	J	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: charges	2.92e+20; 2.92e+20	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: out	8.84e-10; 1.46e-07	s, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: out_most	3.74e-12; 3.86e-09	s, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: white	48.5; 48.5	beats	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: leak	3.39e-05; 3.39e-05	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: pull	1.15e+24; 2.87e+18	N	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: ends	2.84e+04; 1.13e+03	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: push	149; 29	its weight	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: spot	6.97e-20; 1.75e-18	m	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: shut	1.27e-28; 3.19e-27	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: quantum	2.43e+04; 965	GeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: side	8.71e-12; 2.2e-10	m2/s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+21: how long the hold at n has to stay, along that many ends	5.31e-12; 5.33e-09	s	computed; chainrun_1043.py
+N = 1e+21: a charge of the README's comes with	1.3e+03; 57.4	GeV	computed; the same
+N = 1e+21: weight in kilotons of blast	43.1; 1.71	kt	exact
+N = 1e+21: weight over all joins of an ice bead with N bits	1.25e+12; 4.99e+10	-	computed
+N = 4e+21: few	265; 52.8	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: most	1.02e+05; 3.95e+03	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: heavy	2.16e+03; 47.1	TeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: write	2.39e-09; 4.52e-07	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: write_most	6.29e-12; 6.51e-09	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: glow	0.00344; 0.0283	bits beyond each that comes in, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: glow_most	8.9e-06; 0.000367	the same, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: file	1.53e+14; 6.5e+12	J	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: charges	1.17e+21; 1.17e+21	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: out	3.55e-09; 6.28e-07	s, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: out_most	9.43e-12; 9.76e-09	s, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: white	49.9; 49.9	beats	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: leak	2.42e-05; 2.42e-05	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: pull	2.89e+24; 7.22e+18	N	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: ends	7.16e+04; 2.85e+03	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: push	237; 46.1	its weight	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: spot	1.11e-19; 2.78e-18	m	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: shut	2.02e-28; 5.07e-27	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: quantum	1.53e+04; 608	GeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: side	1.38e-11; 3.49e-10	m2/s	computed; the lines, write and leaving by chainrun_1043.py
+N = 4e+21: how long the hold at n has to stay, along that many ends	1.34e-11; 1.35e-08	s	computed; chainrun_1043.py
+N = 4e+21: a charge of the README's comes with	817; 34.7	GeV	computed; the same
+N = 4e+21: weight in kilotons of blast	109; 4.32	kt	exact
+N = 4e+21: weight over all joins of an ice bead with N bits	7.9e+11; 3.14e+10	-	computed
+N = 1e+24: few	1.71e+03; 342	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: most	4.04e+06; 1.57e+05	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: heavy	871; 19	TeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: write	5.86e-07; 0.000117	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: write_most	2.5e-10; 2.59e-07	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: glow	0.000529; 0.00426	bits beyond each that comes in, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: glow_most	2.24e-07; 9.25e-06	the same, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: file	6.02e+15; 2.42e+14	J	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: charges	2.92e+23; 2.92e+23	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: out	8.78e-07; 0.000173	s, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: out_most	3.74e-10; 3.88e-07	s, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: white	55.4; 55.4	beats	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: leak	6.24e-06; 6.24e-06	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: pull	1.15e+26; 2.87e+20	N	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: ends	2.84e+06; 1.13e+05	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: push	1.49e+03; 290	its weight	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: spot	6.97e-19; 1.75e-17	m	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: shut	1.27e-27; 3.19e-26	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: quantum	2.43e+03; 96.5	GeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: side	8.71e-11; 2.2e-09	m2/s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1e+24: how long the hold at n has to stay, along that many ends	5.31e-10; 5.38e-07	s	computed; chainrun_1043.py
+N = 1e+24: a charge of the README's comes with	129; 5.17	GeV	computed; the same
+N = 1e+24: weight in kilotons of blast	4.31e+03; 171	kt	exact
+N = 1e+24: weight over all joins of an ice bead with N bits	1.25e+11; 4.99e+09	-	computed
+N = 1.4e+28: few	4.31e+04; 8.59e+03	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: most	2.34e+09; 9.09e+07	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: heavy	181; 3.96	TeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: write	0.00788; 0.548	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: write_most	1.45e-07; 0.00015	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: glow	2.1e-05; 5.81e-05	bits beyond each that comes in, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: glow_most	3.86e-10; 1.59e-08	the same, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: file	3.49e+18; 1.39e+17	J	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: charges	4.09e+27; 4.09e+27	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: out	0.0118; 0.822	s, fewest lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: out_most	2.17e-07; 0.000225	s, most lines	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: white	65; 65	beats	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: leak	5.97e-07; 5.97e-07	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: pull	6.66e+28; 1.66e+23	N	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: ends	1.65e+09; 6.57e+07	-	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: push	3.6e+04; 7e+03	its weight	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: spot	1.68e-17; 4.22e-16	m	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: shut	3.06e-26; 7.7e-25	s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: quantum	101; 4	GeV	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: side	2.1e-09; 5.3e-08	m2/s	computed; the lines, write and leaving by chainrun_1043.py
+N = 1.4e+28: how long the hold at n has to stay, along that many ends	3.09e-07; 0.000312	s	computed; chainrun_1043.py
+N = 1.4e+28: a charge of the README's comes with	5.33; 0.212	GeV	computed; the same
+N = 1.4e+28: weight in kilotons of blast	2.5e+06; 9.95e+04	kt	exact
+N = 1.4e+28: weight over all joins of an ice bead with N bits	5.21e+09; 2.07e+08	-	computed
+demands that get lighter with a shorter README; heavier	9; 11	-	computed
+powers of ten, N = 1e+17: pairs beforehand	-11.1; -11.1	+ harder	computed
+powers of ten, N = 1e+17: energy on one point	-7.4; -7.4	+ harder	computed
+powers of ten, N = 1e+17: how narrow	+3.7; +3.7	+ harder	computed
+powers of ten, N = 1e+17: how short	+3.7; +3.7	+ harder	computed
+powers of ten, N = 1e+17: how quiet sideways	+3.7; +3.7	+ harder	computed
+powers of ten, N = 1e+17: least energy of a quantum	+3.7; +3.7	+ harder	computed
+powers of ten, N = 1e+17: lines across the hole, fewest	-3.7; -3.6	+ harder	computed
+powers of ten, N = 1e+17: field of the lines	+3.7; +3.8	+ harder	computed
+powers of ten, N = 1e+17: how heavy an end has to be	+1.8; +1.8	+ harder	computed
+powers of ten, N = 1e+17: how long they have to stay	-11.3; -11.3	+ harder	computed
+powers of ten, N = 1e+17: charges that bring the README	-11.1; -11.1	+ harder	computed
+powers of ten, N = 1e+17: bits that glow out beyond those that come in	+3.7; +3.9	+ harder	computed
+powers of ten, N = 1e+17: what leaks by the white face	+2.7; +2.7	+ harder	computed
+powers of ten, N = 1e+17: pull of the hold at n	-7.4; -7.4	+ harder	computed
+powers of ten, N = 1e+17: ends at n	-7.4; -7.4	+ harder	computed
+powers of ten, N = 1e+17: how near the spot	+3.7; +3.7	+ harder	computed
+powers of ten, N = 1e+17: in time	+3.7; +3.7	+ harder	computed
+powers of ten, N = 1e+17: push of the last end	-3.7; -3.7	+ harder	computed
+powers of ten, N = 1e+17: how long the hold stays	-7.5; -8.2	+ harder	computed
+powers of ten, N = 1e+17: the energy over what the thing's joins bear	+3.7; +3.7	+ harder	computed
+powers of ten, N = 1e+21: pairs beforehand	-7.1; -7.1	+ harder	computed
+powers of ten, N = 1e+21: energy on one point	-4.8; -4.8	+ harder	computed
+powers of ten, N = 1e+21: how narrow	+2.4; +2.4	+ harder	computed
+powers of ten, N = 1e+21: how short	+2.4; +2.4	+ harder	computed
+powers of ten, N = 1e+21: how quiet sideways	+2.4; +2.4	+ harder	computed
+powers of ten, N = 1e+21: least energy of a quantum	+2.4; +2.4	+ harder	computed
+powers of ten, N = 1e+21: lines across the hole, fewest	-2.4; -2.4	+ harder	computed
+powers of ten, N = 1e+21: field of the lines	+2.3; +2.3	+ harder	computed
+powers of ten, N = 1e+21: how heavy an end has to be	+1.2; +1.2	+ harder	computed
+powers of ten, N = 1e+21: how long they have to stay	-7.1; -6.7	+ harder	computed
+powers of ten, N = 1e+21: charges that bring the README	-7.1; -7.1	+ harder	computed
+powers of ten, N = 1e+21: bits that glow out beyond those that come in	+2.4; +2.9	+ harder	computed
+powers of ten, N = 1e+21: what leaks by the white face	+1.8; +1.8	+ harder	computed
+powers of ten, N = 1e+21: pull of the hold at n	-4.8; -4.8	+ harder	computed
+powers of ten, N = 1e+21: ends at n	-4.8; -4.8	+ harder	computed
+powers of ten, N = 1e+21: how near the spot	+2.4; +2.4	+ harder	computed
+powers of ten, N = 1e+21: in time	+2.4; +2.4	+ harder	computed
+powers of ten, N = 1e+21: push of the last end	-2.4; -2.4	+ harder	computed
+powers of ten, N = 1e+21: how long the hold stays	-4.8; -4.8	+ harder	computed
+powers of ten, N = 1e+21: the energy over what the thing's joins bear	+2.4; +2.4	+ harder	computed
+powers of ten, N = 1e+24: pairs beforehand	-4.1; -4.1	+ harder	computed
+powers of ten, N = 1e+24: energy on one point	-2.8; -2.8	+ harder	computed
+powers of ten, N = 1e+24: how narrow	+1.4; +1.4	+ harder	computed
+powers of ten, N = 1e+24: how short	+1.4; +1.4	+ harder	computed
+powers of ten, N = 1e+24: how quiet sideways	+1.4; +1.4	+ harder	computed
+powers of ten, N = 1e+24: least energy of a quantum	+1.4; +1.4	+ harder	computed
+powers of ten, N = 1e+24: lines across the hole, fewest	-1.4; -1.4	+ harder	computed
+powers of ten, N = 1e+24: field of the lines	+1.4; +1.4	+ harder	computed
+powers of ten, N = 1e+24: how heavy an end has to be	+0.7; +0.7	+ harder	computed
+powers of ten, N = 1e+24: how long they have to stay	-4.1; -3.7	+ harder	computed
+powers of ten, N = 1e+24: charges that bring the README	-4.1; -4.1	+ harder	computed
+powers of ten, N = 1e+24: bits that glow out beyond those that come in	+1.4; +1.9	+ harder	computed
+powers of ten, N = 1e+24: what leaks by the white face	+1.0; +1.0	+ harder	computed
+powers of ten, N = 1e+24: pull of the hold at n	-2.8; -2.8	+ harder	computed
+powers of ten, N = 1e+24: ends at n	-2.8; -2.8	+ harder	computed
+powers of ten, N = 1e+24: how near the spot	+1.4; +1.4	+ harder	computed
+powers of ten, N = 1e+24: in time	+1.4; +1.4	+ harder	computed
+powers of ten, N = 1e+24: push of the last end	-1.4; -1.4	+ harder	computed
+powers of ten, N = 1e+24: how long the hold stays	-2.8; -2.8	+ harder	computed
+powers of ten, N = 1e+24: the energy over what the thing's joins bear	+1.4; +1.4	+ harder	computed
+least N with a hole wider than our plane is measured thin, 4e-20 m	2.62e+21; 1.64e+17	bits	computed
+all three from	2.62e+21; 3.42e+21	bits	computed
+weight of its hole	3.42e+14; 1.63e+13	J	computed
+the same in kilotons of blast	81.7; 3.89	kt	exact
+so much silica glass; so much ice	0.000186; 0.000132; 0.000244; 0.000173	kg (0.667 nm: glass; ice; 10.607 um: glass; ice)	computed
+least N with the hole under 1 TeV	1.27e+21; 7.96e+16	bits	computed
+least N with under 3 in 100 more out than in, fewest lines	7.32e+18; 3.42e+21	bits	computed on GLOW
+1e17 bits over the longest list set atom by atom	1.23e+13	-	exact
+1e17 places at the two paces	2.97e+10; 9.39e+04	years	computed
+toy, mean of three: told	0.193	share right among the untold	computed, a flat toy
+toy, mean of three: border_grown	1	share right among the untold	computed, a flat toy
+toy, mean of three: border_quenched	0.465	share right among the untold	computed, a flat toy
+toy, mean of three: lot_quenched	0.889	share right among the untold	computed, a flat toy
+toy, mean of three: seeds_grown	0.908	share right among the untold	computed, a flat toy
+toy, mean of three: none_quenched	0.185	share right among the untold	computed, a flat toy
+toy, mean of three: glass	0.175	share right among the untold	computed, a flat toy
+of 24 positions, flat noes: 1 mm of quartz; 1 cm of iron	0; 1	-	record, counted
+of 24,000 drawn places, those that share quartz, look and behaviour: near; far	12195; 1543	-	record
+# words to change (proposals)
+file	kind	old (stands once)	new	why
+PREMISES-998.tsv	record	something at n that builds from a list; two worlds (1006)	something at n that builds from a list; two worlds (1006). For an inorganic body law lays all but the settings that its shortest list tells: 150 for a whole grain of salt, 1.4e25 for 1 kg of silica glass; here makers have laid 8,128 atom by atom (1080)	TAKER's last column: what the given comes to for crystals, glass, metal and stone
+STATEMENT-998.md	record	(half a microgram; under some 2e14; 2e16 bits no lines can hold the hole, an	(half a microgram at two bits an atom, 5 µg of ice, 7 µg of silica glass; under some 2e14; 2e16 bits no lines can hold the hole, an	half a microgram is for two bits an atom; a whole crystal has far fewer, whatever it weighs
+WARPTHEOREM.md	register, proposal only	(half a microgram; under some 2e14; 2e16 bits no lines can hold the hole, an	(half a microgram at two bits an atom, 5 µg of ice, 7 µg of silica glass; under some 2e14; 2e16 bits no lines can hold the hole, an	the same line; waits for M
+WARPTHEOREM.md	register, proposal only	–	LAYS (an inorganic body alone; it follows from TAKER). Where position n shares the README of an inorganic body, and the stuff that it names lies loose at the spot, in the right shares, and can lose its heat down to what the list tells: if what is then at n tells the README, each atom for which law leaves a choice takes the one that the README tells, to the last one at its edge.	a name on a second road; TAKER keeps its words, and no row moves; waits for M
+JOINS-998.tsv	record, the table's next edition	they never lie in one plane (second reader, 998)	they never lie in one plane (second reader, 998); but those of an atom on a crystal's face right over a missing one do, and so do niobium oxide's: there no hand is to be told (1080)	computed: 48 ions of salt with one missing at (1,1,1) stop the program, and get six strings when shaken (stone_1080.py, s05). The program wants the same, in hand_word, sort 4, line 430
+DEVICE-1072.md	record	A body's README, 1.4e28 bits.	A body's README, 1.4e28 bits. For a shorter one the demands change each by its own power: `STONE-1080.md`, part 4.	nine get lighter, eleven heavier
+chainmap.html	warp map	done so far with lists of some 1,300 bits, against 1.4 × 10²⁸	done so far with lists of some 1,300 bits, against 1.4 × 10²⁸. <b>For an inorganic body alone (1080)</b> position n&#x27;s law does most: it makes the crystal, if the stuff lies loose and can cool. What is left is as many settings as the shortest list has bits: 150 for a whole grain of salt, some 3 × 10²¹ for a glass bead of a quarter of a gram. Here makers have laid 8,128 atom by atom. Nobody knows what could take the list from what comes out of a hole and not be burnt	TAKER's row
+M-RULINGS-2026-10-03.md	record, a note in 1080, first thought (c)	cost ten million to ten thousand times less energy than	cost ten million to ten thousand (*[2027-01-02, worked:] 27 million to 58,000*) times less energy than	(c) of the board's first thoughts at 1080: the old words stay, the note goes in. (N/1.4e28)^(2/3); the root law would give 370,000 to 3,700
+# sources opened (READ)
+id	what	where
+cond-mat/0204128	configurational entropy of vitreous silica 0.97 k for each silicon	abstract
+1910.06389	1e18 molecules in a small snow crystal; outline by its path; pairs grown side by side; faces to 1 um/s; needles under high voltage 100 to 150 um/s	printed p. 43, 44, 357, 263, 279
+1312.0822	ice: least seed 600 molecules at 35 K, 8,000 at 15 K under melting (simulated)	abstract
+0906.5274	salt from its melt: least seed 120; 150 ions at 800; 825 K (simulated)	p. 5
+cond-mat/0512401	a pair of turned hydrogens 1.153 +- 0.04 eV (computed); ice to vapour 0.61 eV measured	p. 2
+1604.02265	8,128 settings; a block of 64 in the order of 10 minutes; 44 h at 77.5 K; 502 Tb a square inch	p. 1 to 3
+2412.14647	2,024 atoms, 60 ms	p. 2, 7
+1712.02727	72 atoms in three directions	abstract
+2203.06975	42 silver atoms, set by a program	p. 3
+2311.05752	arsenic in silicon within four places, 97 +- 2 in 100	abstract
+cond-mat/0208355	phosphorus under grown silicon strays 5 nm	abstract
+cond-mat/0407479	sodium chlorate: both hands end as one, no first crystal	abstract

@@ -40,7 +40,8 @@ foretelling. If law foretold all it can, 0.5 to 1.4e28 would be left.
 5. **(b) leans on WORLD, STATE, QUANT and NPLANE,** and on BEND for which gap belongs to which gravity: that the bulk is
    near its least motion (half the pairs are gone in one warmer than 2e6; 120 K), that gravity is a quantum thing, that
    n's plane lies in our arrangement. With an n in another one this law shares nothing (deduced; 903).
-6. **All counts of pairs here are tops.** That there are some is recalled and row B7's; how many at least isn't worked.
+6. **All counts of pairs here are tops.** That there are some is recalled and row B7's; how many at least:
+`TIES-1079.md`, 3.
 ## 1. M's sentence, as exactly as it can be said
 | sense | exactly | in common about this README; pairs |
 |---|---|---|

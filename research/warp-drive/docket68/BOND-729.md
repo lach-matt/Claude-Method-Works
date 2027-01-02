@@ -148,7 +148,8 @@ length there. With a mirror for a plane, some are wholly silent.
 - At first order in the wave. Beyond it see 0.1.
 - *[Second reading: one step is still to be written out, that what is measured doesn't depend on the choice of
   coordinates. Curvature built from slopes along the plane obeys the same equation and edge rule, so the steps can be run
-  on it.]*
+  on it.]* *[1079: written out, `TIES-1079.md`, 1 (c), for flat planes in a bulk of five directions with nothing else in
+  it; not for the three walls.]*
 
 ## 4. Across a horizon: the rate decides
 

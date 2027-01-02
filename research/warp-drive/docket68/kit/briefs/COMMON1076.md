@@ -1,0 +1,6 @@
+# Items 1076 to 1079: common part
+S = /tmp/claude-0/s/274122499401/scratchpad; docket68 = /home/user/Claude-Method-Works/research/warp-drive/docket68 (read only). **S/r1073/COMMON1073.md binds, with the common briefs it names** (rules, form, what is closed, don'ts). Read items 1073 to 1079 at the end of docket68/M-RULINGS-2026-10-03.md first. M answered the board's four «missing physics» in one message; each helper here works one answer.
+- 1079 binds everybody: what ties the pairs is **entanglement through the fields of the bulk that are common to both** (686, 689, 729, 833, 842, 843). Never list it as open. Amounts may be asked.
+- 1076, 1077, 1078 are M's: a question, a thought, a conjecture («I expect so»). Work them in M's direction first, as far as the sums carry, then say what goes against them. A count is no kinship (983). M's model isn't made smaller (610).
+- Own half page first, saved with the time, before you open the record's pages on your question.
+Each helper: a page (≤ 120 lines of ≤ 121 characters, tables apart), a .tsv, lemmas/*.py with --selftest and --mutants, a short Lean file where something finite carries weight; «What goes against it», a forecast that could fail, words to change (record; map; register only as a proposal, in full), «**For M, in plain words.**» (≤ 120 words, no formula, no question). Last message at most 200 words.

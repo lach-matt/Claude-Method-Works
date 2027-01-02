@@ -110,7 +110,8 @@ list of demands, the lines of 1033 and 1024, and 58 words for the bulk map, all 
 
 *Least sure:* item 4; how many bound things the glow's quarks make; that a real hole stirs evenly. *Not asked, and worth
 a page:* 1.54 E with no pairs, if the README feeds its hole. It goes against 162, and asks a file 1.7 times as warm as
-the hole.
+the hole. *[1073, `GROWN-1073.md`: from a small beginning 1.36 E, room 1.33 N, three times as warm; and any mix of
+charge does without pairs, for more]*
 
 **For M, in plain words.** *What sends the README in:* whole protons don't help, by a rough sum. The hole's own glow
 comes out along the same lines and knocks them to pieces. Electrons and muons do it for two thirds of the hole's energy,

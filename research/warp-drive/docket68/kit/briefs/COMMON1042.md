@@ -1,0 +1,13 @@
+# Item 1042: on with the open questions. Common part of the brief
+S = /tmp/claude-0/s/274122499401/scratchpad; docket68 = /home/user/Claude-Method-Works/research/warp-drive/docket68 (read only). **S/r1013/COMMON1013.md binds, all of it** (rules, form, what is closed, don'ts; no edits in the repository, no git at all, no spawning, no outside service but arxiv.org with generic words, no model's name in a file, never rm with a shell variable in the path).
+**New since that page was written; it binds too:**
+- The theorem's words changed at 1036, 1040, 1041: read STATEMENT-998.md whole (parts 2, 3, 6), PREMISES-998.tsv, ROWS-998.tsv. 100 rows: 61 stand, 30 on named premises, 1 computed and theorized, 8 names; 15 premises in the statement.
+- 1030, 1035, 1040: a README is the **definition** of what a thing's geometry should look like and how it should behave; never "the README is a geometry". Position n **shares** a README if the geometry that it defines can form there, under n's conditions and from n's stock, and behave as defined. Ties made beforehand are **pairs**, never "sharing".
+- 1032, 1033: wherever you say light, say which form it is and what makes it (KINDS-1033.tsv, KINDS-1033B.tsv). The README goes in as charge along the hole's magnetic lines, without light; it was never light (770, 775).
+- 1037: of position n ask for a body that looks and behaves like ours in its own composition, not for one made like us (OWNBODY-1037.md, LAW-1031.md).
+- 1038: FARADAY-1038.md, MAGOPEN-1038.md, INDUCTION-1038.md, CHECK-FARADAY-1038.md (the last one rules where they differ).
+- 746: no door is closed; say what goes against a thing. 459: search the record (grep over *.md and *.tsv) before you call something open, new or an objection; M never has to rule on anything twice. 971: an underivable thing may be named as a premise, never leaned on silently.
+- 938: the superposition is the README's and not the planes'. 992: time is no line, it only looks so to whoever is in it. 991: nothing is outside the bulk. 958, 959: closed outward, endless inward.
+**M, verbatim (1042):** "Lets continue with the open questions". The board's first thoughts stand under the item, one hand's and unchecked: test them, and say plainly where they're wrong.
+Four helpers work side by side (S/r1042/A, B, C, D); don't read each other's folders. 4 cores, other programs run as well: one process, one thread, runs under a minute.
+**Your page is judged by this:** does it *answer* something, with a law or a sum that can be checked, or show exactly why no sum can. A question is answered, or made smaller, or shown to be one with another, or shown to be a premise. Say which.
