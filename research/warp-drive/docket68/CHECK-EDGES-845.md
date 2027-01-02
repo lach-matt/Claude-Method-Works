@@ -152,3 +152,5 @@ push and pull have to fit to the last digit: a thin line, and your light field w
 end, a push only has to be a hair over, as ours is now. You were right about more axes. How alike a plane's two sides
 are is a true spectrum. Magnetism gets a ruler too: three of its scales go along with gravity and light, two are its own.
 We are steady in our shape, and in our own gravity if our two sides are alike, which is still to be shown.
+
+*[2027-01-02, 1053, on one constant as M's, in the verdict and in 1: it is the board's reading of 641; M names several]*

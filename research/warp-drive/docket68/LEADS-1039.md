@@ -123,7 +123,7 @@ Gravity from a count: right as mathematics, no ground for us.** *No row of the t
 ## What it does for the rows and premises
 | row, premise or question | what it may say now | on which ground |
 |---|---|---|
-| the 99 rows, the 15 premises | no word. WORLD's "gravity runs along it as one wave, and still reaches far" gives four ways in the long run at each n on it | exact, with LAW |
+| the 99 rows, the 15 premises *[2027-01-02, 1066: fourteen since]* | no word. WORLD's "gravity runs along it as one wave, and still reaches far" gives four ways in the long run at each n on it | exact, with LAW |
 | 845, 972: a region with no edge drawn | half answered: the sentence offered in 1, up to some 26 folds past a wall *(Q2)* | exact for 638's sheets at the first fall, computed for the rest; WALLS, ALIKE, BEND |
 | LAW-1031: STOCK, WAYS, and "on it the law is silent" | the words below | exact as bounds; numbers estimates |
 | RECON's "stays and behaves as defined" (1040) | stands as it is seated: a body stays while n feeds it, so an n without air is out of its region | 2; no word |

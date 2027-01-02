@@ -72,7 +72,7 @@ that is about what is done at n. Take it out. Neither page has 792 yet.
 entanglement". 693: "whatever we chose to entangle to". 126: it "will always entangle ... using the shortest distance
 needed", and the other place is realized where ours is. 127, 275: the planes coincide, "everywhere". 689 agrees; 230
 and 785 (3) don't settle it. By 459 it isn't to be asked again. *A law is missing:* sharing alone draws nothing near
-(775).
+(775). *[2027-01-02, 1100: 275 is conjecture about the entanglement of two positions, not about places]*
 ## 4. Words to change (NEIGHBOURS-788, FIELD-742, INTACT-788)
 - *0.5.* New, for all of it: "*To add* at `GAPS-8D-727.md`, 2 (d): 'exact if our plane thins along the walls by a
   ruler. Ours is 5e3 to 1e7 a thick and does so near us, so 4/3 a³ is right to 2 in 100 or better (`CHECK-NEAR-788.md`,

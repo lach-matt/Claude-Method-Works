@@ -39,7 +39,7 @@ bulk's constant the same on both sides. The rest follows, and any slant from the
 | 660 | our plane is made by the heavy field | an exact solution exists; that it must be this one is not shown |
 | 664 | the fourth field is weak and light | a law is found that allows it (665, 667-670) |
 | 675, 676 | the bulk is filled with a magnetic field (suggested at 675, ruled at 676) | something has to keep light on our plane, and it has to be magnetic if a flat-space argument carries over; that it fills our bulk is not shown (`BORN-675.md`). With it a small hole stays (`ROWS-676.md`) |
-| 670 | the other side of our plane is position 2's bulk | fits 213, 275 and row B6; the six copies then need gravity to pass through. *Item 684: taken back by M for position 2* |
+| 670 | the other side of our plane is position 2's bulk | fits 213, 275 and row B6; the six copies then need gravity to pass through. *Item 684: taken back by M for position 2* *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]* |
 
 ## Position 2
 
@@ -51,7 +51,7 @@ bulk's constant the same on both sides. The rest follows, and any slant from the
 | 215 | both exist within the everything bulk index | a statement |
 | 226, 387 | each position 2 carries its own universe's values, and its own σ | answers |
 | 240, 285 | the copy is built under position 2's laws, and obeys them | statements |
-| 275 | the two planes coincide everywhere | an answer; one of several cases computed. *Item 684: M doesn't take position 2 to share our surface, so this gives way as a statement about whole planes* |
+| 275 | the two planes coincide everywhere | an answer; one of several cases computed. *Item 684: M doesn't take position 2 to share our surface, so this gives way as a statement about whole planes* *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]* |
 | 270, 276 | the README's passage is one-way, in all aspects | statements; since 671 not said of gravity |
 | 671 | gravity passes through our plane; the corridor itself can be two-way | general relativity gives the first where two bulks share one plane; a small hole then does not stay (`SHARED-671.md`). *Item 684: stands. On the board's reading what passes stays in our own bulk, and nothing then pulls a small hole off* |
 | 684 | position 2, or at least position n, need not share our surface or our gravity | derived in part: no still bulk holds two universes that each keep their own gravity (`alike_sides` A9). What is then on the other side of our plane is the board's reading, and M's to rule |

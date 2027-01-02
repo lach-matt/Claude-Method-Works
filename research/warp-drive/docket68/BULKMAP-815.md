@@ -23,7 +23,7 @@ side, on it, that side", make **81 regions, in 8 kinds by what holds them, 12 by
 cells; H), all meeting at one place. We are that place:** the only region that all four hold, the one with the strongest
 gravity, and the only one that touches all the others. *(H) With one constant for the whole bulk, sheets that run
 through and all push outward allow no more than 81. By M's 123 there should be no last number. Position n's plane is the
-first step: 135.*
+first step: 135.* *[2027-01-02, 1053: one constant is one case of many]*
 ## 0. What goes against it, first
 1. **The shape as adopted has one universe in it: ours** (exact, `NEIGHBOURS-788.md`). Every other place on this map
    needs a further sheet, and nothing we know makes or holds one.
@@ -85,7 +85,7 @@ every way from there.
   parts.*
 - **As an index** (M's own way): four coordinates, three values each, all 81 filled, none missing. *The index of regions
   is closed.* *(H)* With dark energy all 80 end on one closed foot round our place, in 80 pieces, one a region; without
-  it they have no end.
+  it they have no end. *[2027-01-02, 965, 994: the foot is the edge of what can ever reach us, no end of the bulk]*
 ## 3. How many should there be?
 **The rule (exact, m13): with n₁ planes and n₂, n₃, n₄ walls at right angles there are (2n₁ + 1)(2n₂ + 1)(2n₃ + 1)(2n₄ +
 1) regions, and n₁n₂n₃n₄ places for a universe.**

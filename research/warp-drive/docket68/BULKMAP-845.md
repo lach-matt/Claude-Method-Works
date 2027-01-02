@@ -103,7 +103,7 @@ words.
 
 - **The jumps, as a switch, with their true direction** (computed, `CHECK-EDGES-845.md`, k7: one constant for the whole
   bulk, a wall at half our least): the exponent is 0.81 of ours at half our gravity, 1.5 at 1.5, 4 at twice, and from
-  2.4 times on there is no jump. *So jumps don't carry M's map; the fit does.*
+  2.4 times on there is no jump. *So jumps don't carry M's map; the fit does.* *[2027-01-02, 1053: one case of many]*
 - **Edge 1, existence ends** (exact law for four sheets at right angles; *a* is our own choice): g = 1.1e16 to 4.5e16;
   7e18 to 2.8e19, G = (15/32) G8 κ⁴. A universe there is 2 to 4 grains wide. Push far off: gone in some 10 to 70 beats.
   If it fits, how long isn't known, and under ten grains gravity's own unrest moves the fit far more than a hair (READ).
@@ -157,7 +157,7 @@ words.
   (856), no result (441). In one grain here 3e-18 to 1e-17; 4e-21 to 2e-20.
 - **c(n)** beside us shares the top, if as strong as we are; then neither has it alone (t is 0 for both). **d(n)** by
   depth is a potential place. **The foot** is an edge, all round us: the chance is nought there, if the bulk is cold
-  (READ).
+  (READ). *[2027-01-02, 965, 994: the edge of what can ever reach us, and no end of the bulk]*
 - *852:* both edges are where nothing can be. At the weak one the chance fades to nought, at the strong one it stops
   short, at its greatest. *No chance of a universe is given.* *For 856:* a toy bulk in published work has just such a
   chance. *Against it:* by every other chance worked the best is the strongest, the weakest or the fit, never us
@@ -220,7 +220,7 @@ not whether it is one.*
 What makes a sheet; what makes a push fit or a wall push less; like sides (705), three walls, right angles, flat skies;
 whether there is a light wall; how much the magnetic filling is; the life of a fitting universe at the strong edge; a
 whole universe's chance; how the bulk carries z(n)'s heavy neutrinos (869: `REGION-869.md` and its check); how 649's
-field leaks along the walls; how a corridor begins (841); what is past the foot (484).
+field leaks along the walls; how a corridor begins (841); what is past the foot (484). *[2027-01-02, 982: 484 no bar]*
 ## 9. How the page was tested, and how sure
 - *Chromium,* 1100 and 390 wide, light and dark, every setting of the controls: no console errors, no sideways scrolling
   of the page, no words under 12 px in a picture, no two labels on one another, no select box that cuts its text.

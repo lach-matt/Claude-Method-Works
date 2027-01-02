@@ -33,13 +33,13 @@ strength. The *breath* is light that comes back the other way while the README g
 4. **What steadies the throat also keeps it from shutting.** A coin with lines doesn't fall in by itself. If we fill
    ours up, a face comes. On claim C's coin the throat sits at that face and has no place of rest after. On the coin of
    Q = 2.8 it goes on standing behind it, inside an inner edge, against your 484 (deduced). From here we can end only
-   our own lines. Theirs stay, with a bare end (exact, E12).
+   our own lines. Theirs stay, with a bare end (exact, E12). *[2027-01-02, 982: no bar any more; `CAUCHY-982.md`, F8]*
 5. **Claim C's coin turns the first light back** (computed, E7): 86 in 100 of light's easiest wave at the README's
    colour, 29 in 100 half way, 2 at the end. The coin of 758, 1.41 wide, has 16 at first and 1.5 at the end.
 6. **Claim C holds only for a soft holder** (computed, E9): up to a stiffness of 0.47 through the whole README, 0.63 at
    the start. The range from 0 to 1 of claim B isn't this coin's.
 7. **The coin without lines ends in a bare pinch at theirs,** against 484 as well (deduced). A last flash of plain light
-   from their sky, some 2e-9 E, hides it.
+   from their sky, some 2e-9 E, hides it. *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F9]*
 
 ## 1. What 760 can use
 **(a) What makes E stand over there: E of theirs that fell in and rests in the throat** (exact, E3).

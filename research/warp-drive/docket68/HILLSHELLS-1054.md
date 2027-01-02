@@ -118,7 +118,7 @@ r⁴/2**, and with pairs of mirrors only, **F₁F₂F₃F₄** as well.
 | shell | what speaks of it | known |
 |---|---|---|
 | s | ℓ and t: gravity close up; how deep light and matter reach | ℓ < 14.6 µm; t < 1e-19 m (record) |
-| p | sides unlike; a set of waves feels it only squared (h14) | nought as far as SIDES is given; gravity sees only its square (1049) |
+| p | sides unlike; a set of waves feels it only squared (h14) | nought as far as SIDES is given; gravity sees only its square (1049) *[2027-01-02, 1066: SIDES is no given any more]* |
 | d | fields unlike: one wide way or several; cuts a set of four partners 1 + 3 | asked for by point 3 and by WORLD |
 | f | as p, by three fields at once | no more than p |
 | g | rooms behind two sheets; weight of crossings; leaves a four whole, cuts a nine 3 + 6. F₁F₂F₃F₄: neighbours unlike, by hand | nothing measured |

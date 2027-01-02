@@ -15,7 +15,7 @@ factor falls off a sheet; one over it is the sheet's *reach* (ℓ our plane's, *
 own choice, 637). *Fit*: the push that a plane needs to keep its sky flat. *Beat*: Planck's time, one for all (814).
 *Grain*: the bulk's least length, l8. κ²: one constant for the whole bulk (the board's reading of 641), 1/ℓ² + 3/a².
 *n*: how many of its own Planck lengths a universe's reach holds; ours 4e25; 7e29. *t*: the lightest wall over 729's
-least.
+least. *[2027-01-02, 1053: one constant is one case of many]*
 
 **The answer** *(E2: rewritten)*. *M's map holds, and the fit carries it.* A push that misses by a like part ends a
 universe in a time that goes as 1/g; with our own push every stronger one falls in at once and no weaker one does.

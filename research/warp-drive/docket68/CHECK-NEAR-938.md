@@ -17,7 +17,7 @@ took back; no page says so. And one plane has one light by the record's own law,
 **New, a lead, one hand: a holder lies in the record.** 769 laid it aside because it puts the planes too near for a tube.
 For the one hole of 834 it is just right: 0.28; 0.016 r. *It serves c(n) alone.* **M's 940: the board is right, by the
 weight,** and the weight is there gap or no gap. *The lead of STATE falls in the leaving, as NEAR says; (C) keeps 12 of
-M's 18, not 14.*
+M's 18, not 14.* *[2027-01-02, 1100: M didn't take 275 back; it is conjecture about the entanglement of two positions]*
 ## 0. What goes against it, first
 1. **Whatever lets the README go puts their whole sky into our arrangement** (exact, Lean `trip_weighs`, on STATE's own
    premises), so it weighs on us, all the time. That holds for a small gap, for none, and for STATE's (C). *It is the
@@ -40,7 +40,7 @@ M's 18, not 14.*
 - **Whose is it? M's, but not 127's.** 126 and 127 speak of the place "while the corridor exists". *All along* is 275,
   given up at 684. 684 bars no n that shares our plane ("shouldn't have to"); it bars that every n must. *Against one
   plane:* 809, a metre of one's own "even if" the value is ours; 650 and 843, each its own leak. *For it:* 127, 851, 865,
-  162.
+  162. *[2027-01-02, 1100: M didn't take 275 back; it is conjecture about the entanglement of two positions]*
 - **Does STATE's proof still hold in one plane? Yes, read "sky" for "plane"** (exact, Lean). The push and the bill go
   with the gap; the weight stays. *The bill can come back otherwise:* two sets of leaks, turned to each other, leave no
   dark energy at all.
@@ -97,7 +97,7 @@ M's 18, not 14.*
 if its leaks turn with its sign. **Owed:** what holds them while the README runs out; for c(n) one known field could, if
 its law has a second, very faint wave, and in one plane nothing has to, but that asks a second kind of light, and in both
 their colder, emptier sky weighs on ours all the time. **Next:** work that one field through with plane, leaks, light and
-hole in one law, and see whether it stands.
+hole in one law, and see whether it stands. *[2027-01-02, 1100, on "one plane" and the last part: 275 not taken back]*
 ## 7. How sure
 *The main sums (push, times, bill, kinds) by hand first; part of NEAR's script I had read before my own code was
 written.* *Surest:* 0.1, 0.3, section 4, 940. *Least sure:* section 3 as a whole; 675's light on 889's circle; the lower

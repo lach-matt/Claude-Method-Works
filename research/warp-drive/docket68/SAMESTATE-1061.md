@@ -96,7 +96,7 @@ from one premise. A premise it stays.
 ## 4. What comes in from the depth
 No law stops it, one with a mirror neither: a law fixes constants, not what comes up. Beside an even plane a wave from
 one side alone is as lawful as one from both (exact, a19). Only a plane that is the bulk's end would mirror it, and that
-isn't ours (670).
+isn't ours (670). *[2027-01-02, 1100: 670 (1) is conjecture; by 694 another cell lies across our plane]*
 
 | what | what it needs | have we got it? |
 |---|---|---|

@@ -24,7 +24,7 @@ changed.**
   worded with it, B5a and B6.
 - **What is on the other side then? On the board's reading, more of our own bulk.** It is the shape you adopted at
   638, endless on both sides, and it is the first of the three choices listed at 667. It is a reading, and yours to
-  rule.
+  rule. *[2027-01-02: by 694 another cell, the leaks' sign turned; 1100: the bulk's definition decides]*
 - **The pull that took small holes off our plane is then gone,** exactly. It came only from the two sides being unlike.
 - **A little magnetism now does what took a lot.** A body's hole needs about 25,000 magnetic charges instead of 150
   million, and possibly none.
@@ -37,8 +37,8 @@ changed.**
 
 | Item | What it said | Now |
 |---|---|---|
-| 670 | the other side of our plane is position 2's bulk | taken back for position 2 |
-| 275 | the two planes are "Coincident everywhere" | taken back, as one shared surface. Your 126, "while the corridor exists", still stands at the hole |
+| 670 | the other side of our plane is position 2's bulk | taken back for position 2 *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]* |
+| 275 | the two planes are "Coincident everywhere" | taken back, as one shared surface. Your 126, "while the corridor exists", still stands at the hole *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]* |
 | 671 | gravity passes through our plane | stands. What it passes into is our own bulk |
 | 671 | gravity breathes, in on one copy and out on another | stands, exactly. The six copies are all ours |
 | 139 (1) | position 2's plane counts as minus a quarter of ours | can't describe a position 2 with its own gravity. Such a plane has to push outward, as ours does |
@@ -69,10 +69,10 @@ is held where the bulk stretches space the most, and there is only one such plac
 *[Item 685 (`STILL-685.md`): M confirms this. The bulk only appears still, and the result doesn't need it to be. In a
 moving bulk too, light meets a horizon or an end of the bulk before it reaches another universe that keeps its own
 gravity. It holds for universes that are flat or expanding. Two that fall back on themselves can be in one bulk, and
-then share one gravity.]*
+then share one gravity.]* *[2027-01-02, 785: n needs no gravity apart, so it may lie in our stretch; 1079 takes it so]*
 
 That changes how 641 reads. It found that a second cell can stand at any distance from ours, and that is still right.
-But such a cell would share our gravity. It isn't position n.
+But such a cell would share our gravity. It isn't position n. *[2027-01-02, 785, 1079: it may be position n]*
 
 **The record had the answer already.** At 274 it found two homes for a universe with its own gravity: beyond a horizon
 of the bulk, or in a bulk of its own. You were offered those at 275 and chose the coincidence instead. With the

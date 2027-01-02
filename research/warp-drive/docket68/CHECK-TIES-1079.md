@@ -55,7 +55,7 @@ beyond n's place, not between two planes; (3) its givens stood in the register's
 | at the least, half our gravity, two kinds, for each ℓ³ | 1.0e-6 | 1.7e-6 |
 | the same, planes with a layer each | not told | none by this rule |
 | gap within which a body's room holds 1.4e28, at most | 2.8e-11 m | 2.8e-11 m; 1e-11 m in my first sum (one kind, a smaller room) |
-| kinds of field for 1.4e28 under a body's room at ℓ | 7e5; 3e18 | 3e5; 1e18 (bulk ending just outside our plane) |
+| kinds of field for 1.4e28 under a body's room at ℓ | 7e5; 3e18 | 3e5; 1e18 (bulk ending just outside our plane) *[2027-01-02: a made-up case; 959 says no such end]* |
 | a body's room at 40 ℓ | – | none |
 | the README's hole, gap of its own radius | 0.02 | far under one |
 

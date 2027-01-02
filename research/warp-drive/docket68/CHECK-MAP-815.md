@@ -6,7 +6,7 @@ and "without end" don't.* The map's m10, m12 test nothing (they take out what th
 ## 0. What goes against the map, first
 1. **"81 is the least that a universe like ours can have." is the wrong way round** (exact, D5, D7). With one constant
    for the whole bulk (641) whole sheets cross only at right angles, and only one a direction can push outward. *So 81
-   is the most.* The least is 31, if sheets may end where they cross.
+   is the most.* The least is 31, if sheets may end where they cross. *[2027-01-02, 1053: one case of many]*
 2. **By 687 and 694 there are 12 kinds, not 8** (section 2).
 3. **With position n's plane section 1's law fails** (exact, D12). Two like planes stand still only if the depth doesn't
    bend the strip between. There "off our plane" adds nought, not 1/ℓ², and our plane's two faces are unlike. It takes a
@@ -69,3 +69,4 @@ are of 12 kinds, for our plane's two sides are two cells. With one bend for the 
 endless planes ask for more, with no last number. The first step is position n's plane: 135. Its price: the strip
 between mustn't bend, and that plane must be almost exactly like ours but for the sign, or our dark energy is upset. How
 near it lies has four answers, none chosen. With dark energy the bulk ends close by, all round us.
+*[2027-01-02, 965, 994: the edge of what can ever reach us, and no end of the bulk]*

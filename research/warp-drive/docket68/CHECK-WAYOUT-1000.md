@@ -46,7 +46,7 @@ no proof. **One gets stronger:** on one wave no strength of n's helps at all, an
    in 100 are shut in, by where the light turns back; 15 is for two radii.
 10. *Small:* in four directions a row slips out from 8 beats on, not 18 (k14). 2.5 and 9.9 e-folds are a grain's share
    of what is left; itself it gains 1.4 and 6.9. One letter g stands for the README's light (2) and the face's kinds
-   (106.75). A turning face in four directions has an inner edge, and 471 rules that out.
+   (106.75). A turning face in four directions has an inner edge, and 471 rules that out. *[2027-01-02, 982: no bar now]*
 11. *Left out:* print says of its own rule for the time that it "does not yield black-hole-like objects with their
    observed properties" (READ, gr-qc/0507017, p. 33), and that the time "can take any real value" (p. 5).
 ## What stands

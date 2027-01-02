@@ -13,7 +13,7 @@ M, 727: "Yes, AND lets view/build the corridor in 8D instead of just the 5D and 
 
 The "Yes" was to new words for row H2, and to working out whether the 8D bulk's own pull, or a spinning hole, could hold
 the early one-surface corridor. The shape is the one you adopted at 638: our plane and three walls crossing at our
-place, all four outside directions endless.
+place, all four outside directions endless. *[2027-01-02, 959: endless inward only; outward every way ends at the top]*
 
 Pages behind this one: `SHAPE-8D-727.md`, `BOUNCE-8D-727.md`, `HOLD-8D-727.md`, `GAPS-8D-727.md`,
 `LITERATURE-8D-727.md`. Scripts: `lemmas/corridor_exact8.py`, `corridor_8d.py`, `bounce_8d.py`, `hold_8d.py`,

@@ -83,7 +83,7 @@ place"*.
   0.002. *Against "count alike":* endlessly many can't have like shares (READ, `EDGE-806.md`, 4). *For M* leaves out the
   page's own condition: only if universes sit in steps.
 - **5 (2) lacks a line of the record:** with walls that step, which is M's one constant, a wall at half the least gives
-  an exponent of 8 to 1e4, not 1e49 (READ, `EDGES-845.md`, 0.4). **Add it.**
+  an exponent of 8 to 1e4, not 1e49 (READ, `EDGES-845.md`, 0.4). **Add it.** *[2027-01-02, 1053: the board's, not M's]*
 - **"e^(−1e28)" may stand as an estimate:** energy × size gives 4e27, the hole's room 1.7e28. But that is for a neck
   *from nothing.* **Put:** *"from nothing, some e^(−4e27) to e^(−2e28) (estimate); M's corridor is given its E (432), so
   this isn't its chance"*. *Its table 6, "at most 7e-6":* by the newer limit, 0.17 kinds, 3e-6.
@@ -99,7 +99,7 @@ place"*.
 - *`QUESTIONS-828.md`.* **3: one gain, unsaid** (exact): with the layer midway a second plane as strong as ours can stand
   near us with M's one constant to the letter; `BULKMAP-815.md`, 0.5, asked for a second one. But any distance will do,
   so it rests nothing, and the dark energy stays spoiled. **4: no,** it is the same everywhere and always. **9: no,** it
-  is its own mirror, half to each.
+  is its own mirror, half to each. *[2027-01-02, 1053: one constant is the board's; M names several]*
 - **`FIELD-855.md`'s lock** holds *planes,* not holes. A locked plane has a low place of its own anywhere on the slope.
   The lock's field makes domes, no valley, and a small hole hardly feels it. With it the foot in table 2 goes: the depth
   ends in a bare spot one ℓ down (READ). For 3 it is the better lead.

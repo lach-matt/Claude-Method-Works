@@ -74,7 +74,7 @@ it, where it can be. Two more parts of rulings are N but are not used by any row
    - Before the opening, the warped Vaidya bulk (settle_arrival A4) is the vacuum, and its horizon-free character is
      computable outright.
    - The positions are joined at zero separation by 275. That is an S ruling, proved by the coincident planes being
-     an exact solution.
+     an exact solution. *[2027-01-02, 1100: 275 is conjecture about how two positions are entangled, not about places]*
    - 86, 100, 122 and 140 drop out.
 6. **O1b and O1c by computing the large-end core** (approved). The plan, to discuss before it runs (414):
    - **Model.** Use the exact warped black string near our plane, ds² = e^{−2|y|/ℓ}(Schwarzschild) + dy². It

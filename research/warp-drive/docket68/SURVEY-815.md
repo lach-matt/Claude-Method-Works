@@ -62,3 +62,5 @@ where all four sheets cross, in no room. It is no point: our plane is 5e3 to 1e7
 **For M, in plain words.** We know much of what lies straight down from our plane, and little of what lies along the
 walls. We sit where all four cross. How near the next universe lies has four answers, and any near one upsets our dark
 energy unless it is almost exactly like us. Your shape has no neighbour in it yet, and its sixteen rooms stand empty.
+
+*[2027-01-02, 965, 994, on 5 above: no end of the bulk, but the edge of what can ever reach us]*

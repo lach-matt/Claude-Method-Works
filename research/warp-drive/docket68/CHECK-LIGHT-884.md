@@ -28,7 +28,7 @@ M's to say.
 3. **The closed bulk isn't given.** The shape M adopted has "all four outside directions endless" (rec, 638; 641:
    "endless - its the multiverse"). The infinite index "is not closed and never can be" (rec, 247), yet M views the bulk
    "as a closed index even though its contents are infinite" (rec, 686). *In an endless one even a whole light asks for
-   no half.*
+   no half.* *[2027-01-02, 959: endless inward only; outward every way ends at the top]*
 4. **"No half" needs only a hair** (exact, k5). In a closed net any weight of the light's own, or one way out at one far
    place, lets any sum stand. *So no balance can ever prove that a half is missing.*
 5. **The program's pass isn't about fields** (computed, k13). It finds 97 in 100 of the hidden boxes. In 60 made-up
@@ -123,4 +123,4 @@ the bulk, unless that light is very heavy. Both want the neutrino's other hand, 
 Your program asks for this light, but it does as well in made-up worlds. The old claim that the count breaks was tested
 and fell. That nobody sees it break doesn't show that it's kept. One question only you can answer: you see the bulk as a
 closed index, though it has no end. Must the counts of all universes together come to nought? If yes, the missing half is
-somewhere, and c(n) fits.
+somewhere, and c(n) fits. *[2027-01-02, 959: the shape has no end inward; outward every way ends at the top]*

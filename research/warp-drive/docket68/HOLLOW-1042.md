@@ -22,7 +22,7 @@ out for two planes that lie apart. It does for a small gap at the hole between t
 **(4)** *None of the 100 rows and 15 premises asks that n's plane lie near ours.* **So question three is asked by the
 drawing with both planes on one hole alone;** there it is a premise, NEAR. **What the trip needs is that the hole and
 n's plane stay together till all is out** *(M's 1046 asks relative to what: to each other, for nothing rests in the
-bulk, 908). That is half of question nine, and PAIRS' second half takes it as given (Q2).*
+bulk, 908). That is half of question nine, and PAIRS' second half takes it as given (Q2).* *[2027-01-02, 1066: fourteen]*
 ## What goes against it, strongest first
 1. **M's 126, 127 and 739 want them near:** "realized in the same place the position 1 occupies while the corridor
    exists", and "yes" to the two planes coinciding, depth and all (127, Q2). That no row asks it doesn't show that it
@@ -91,11 +91,11 @@ also unstable», if all are of one kind (READ 0911.5364, abstract; it leaves mag
   do just that:* 3e-8; 5e-11 to 8e-8; 1e-10 E of them, as dense as b = 0.6 to 1.0, like the one hole's own (h13). Take
   them away and the gap shuts (READ there: «Inward it shuts»). That is 126 to the letter. *Against it:* 684 took back
   that n's plane lies in ours; the light is a premise; something has to keep the lines there, as with LOADED; and with
-  no gap at all there is nothing to hold in that picture.
+  no gap at all there is nothing to hold in that picture. *[2027-01-02, 1100: not taken back; for the last part as well]*
 ## 4. What has to be near, for how long?
 | road | how near | how long | who holds |
 |---|---|---|---|
-| **the theorem as it stands** | nowhere asked: 100 rows, 15 premises (h12) | – | nobody |
+| **the theorem as it stands** | nowhere asked: 100 rows, 15 premises (h12) *[2027-01-02, 1066: fourteen since]* | – | nobody |
 | the flash road (N^(4/3) bits of room, 2e6 times the energy) with both planes on its hole | 2.5 of *its* radii | out in 2.1 to 6.6 beats (READ, `WAYOUT-1000.md`) | **nobody: unheld they stay 190; 4,800 to 230; 5,900 of its beats** (h10). That they are near just then is owed |
 | «one hole that our plane and n's both drain alike» | 0.5 to 2, at most 2.5 r (READ, `MIDHOLD-994.md`) | the write, 0.15 µs; ms at the least on this hole (READ, `CHAIN-1024.md`, 2, Q2); *then ours has to come off first* (READ, `CHECK-CANSHARE-1030.md`) | **NEAR,** a premise |
 
@@ -105,7 +105,7 @@ also unstable», if all are of one kind (READ 0911.5364, abstract; it leaves mag
 ## What it does for the rows and premises
 | row or premise | what it may say now, exact words | on which ground |
 |---|---|---|
-| all 100 rows, the 15 premises | as they stand; none moves | h12 |
+| all 100 rows, the 15 premises *[2027-01-02, 1066: fourteen since]* | as they stand; none moves | h12 |
 | NEAR, one name for page B's NEAR and this page's BESIDE (Q2); beside the statement and not in it | «Something keeps our plane, the hole and position n's plane together, within some two of the hole's radii, till our side lets go.» | a premise, for that one road; n's gravity is then ours. *That ours lets go first is no part of it: that is the first half of PAIRS' second claim* |
 | PAIRS, its count | «… and none in one hole that both planes drain alike, if something keeps them near each other that long.» | 971: the aside leans on it silently |
 | question three | the text in `CHECK-QUESTIONS-1042.md`. *«Answered for c(n) (938)» falls: that holder, L158, was dropped at 971 (Q2)* | sections 1 to 4 |

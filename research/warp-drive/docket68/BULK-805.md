@@ -19,7 +19,7 @@ in a face that is black ahead and white behind, exactly cold, without weight, mi
 same spot. **But it is a Cauchy horizon: by 484 nothing may be summed through it. *(B1)* Heat there from the start makes
 it a flat hole, black and white, whose halves meet; heat that falls in makes a black edge that starts in one spot of the
 white half.** *(B5)* A universe with a gravity held apart wouldn't look down on it; by 785 none of M's universes has
-one.
+one. *[2027-01-02, 982: 484 bars nothing any more; what stands: all white lies before all black]*
 ## 0. What goes against us, first
 1. **484 bites** (exact, B8; the record: `GAPS-8D-727.md`, 2; READ, Q1 to Q3). Nothing we have settles what lies beyond.
    *No sum here goes there;* the outside is sound without it. **Dark energy doesn't cure it** (exact, plain five

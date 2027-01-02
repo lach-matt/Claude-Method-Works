@@ -370,5 +370,6 @@ keeps 328.
   since "released" and "nothing contained within the corridor" take for granted that the README leaves. I kept
   "strains".
 - 126 looked taken back, since 127 and 275 were, at 684. It wasn't: `OTHERSIDE-684.md` keeps it "at the hole".
+  *[2027-01-02, 1100: M didn't take 275 back; it is conjecture about the entanglement of two positions]*
 - 285's question, "Does the room stay once the corridor closes?", is the board's. M's part is "yes, as the new whole
   of position 2".

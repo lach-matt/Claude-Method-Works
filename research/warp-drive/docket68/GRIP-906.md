@@ -86,6 +86,7 @@ don't show in the pull, so our limits on ℓ stand.
 - **M's words of 874: met, as far as the entry tells.** Four endless directions, closed shapes as comparison only, Φ as
   extra, 0.667 nm as an example. It is silent on the smoothed Ω and the bulk's fields. I haven't seen the paper. *[952:
   seen since. It takes 638's thin shape as its bulk, and the smoothed one as a comparison.]*
+  *[2027-01-02, 959: endless inward only; outward every way ends at the top]*
 ## 4. Slips
 *Ours,* `GRIP-869.md`, entry 8158629298: the stiff spring was from outside, and we didn't say what bears it; the
 electrons' weight was left out (q up by 0.0003, 0.0002). *Theirs:* none found; "tensor excess" wants the word "force".

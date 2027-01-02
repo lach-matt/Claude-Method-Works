@@ -59,7 +59,7 @@ horizon (484). It lifts to eight dimensions, as every empty shape does (READ, 72
   the same still bulk"). The shape is still, and obeys that. What is over there pulls on us as our own matter does.
   Position n can have its own ℓ and push, with a light wall between (761, fields, 2); near the throat that changes the
   shape by a/ℓ. So this joins us to *a cell in our own stretch of bulk* (641). *For a bulk of its own:* the ring,
-  section 3.
+  section 3. *[2027-01-02, 785: one gravity, the bulk's; each universe draws its own strength of it]*
 - **(2) The distance.** The gap is L√(1 − a/r): half of L at r = 1.33 a, and nearly L from a few a on (exact). No empty
   still shape has the planes near only at the throat (deduced: the gap can only level off as 1/r).
 - *Measured:* a strip so thin makes gravity 6e6 or 4e9 times too strong with the record's G₅ (exact). That goes against
@@ -160,3 +160,5 @@ pull at their centre is nought by itself. We don't have a field whose lines do t
 one gravity, against your 684. If position n must have its own, a ring at the bulk's limit has to stand there too, below
 nought. Its number is a natural one, one full turn, for every README. That ring is where quantum gravity would have to
 do the work, and nobody knows yet that it does. *For you to rule:* may position n share our gravity, or not?
+
+*[2027-01-02, 785: yes: all gravity is the bulk's, and each universe draws its own strength of it]*

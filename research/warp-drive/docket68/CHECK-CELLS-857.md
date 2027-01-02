@@ -120,7 +120,7 @@ differ is how fast that scale falls, 1/ℓ along the depth, 1/a along the walls;
 (729), or tied to the depth's by M's one constant (845). **So the depth's is left. It is M's leak, "our universe's own
 number" (650), and so G (656).** With a slope on each side it carries how alike the sides are too (847): two of the four
 free axes of `EDGES-845.md`. The fit of the push shows in how our own ten grow. *Not among the 36 at all:* light's
-strength, matter, magnetism, the light field's angle.
+strength, matter, magnetism, the light field's angle. *[2027-01-02, 1053: one constant is the board's; M names several]*
 ### (d) Is the ground now "apparent or derivable"?
 - **Derivable:** *gravity has cells, empty at rest, that are the passages between our directions and the outside ones.*
   Sixteen of 36. Even M's "because" holds: they show a crossing just because they are otherwise empty.

@@ -352,7 +352,7 @@ ell; so on both sides of our plane, ell the same on each (684, 694)
 Note:
 
 > No two planes coincide since 684. F2's other radii for position 2's side, 2 ell and ell/6 to ell/3, and 166 under 275
-drop out; F3 holds at every ell, so nothing in the row leans on like sides
+drop out; F3 holds at every ell, so nothing in the row leans on like sides *[2027-01-02, 1100: a conjecture, not gone]*
 
 ### FAR (PROVED)
 
@@ -482,7 +482,7 @@ both its sides shrink away, as they do for a plane that holds its own gravity (6
 Note:
 
 > The side total sigma/2 (tau_share T4) came from 275, 276 and 139 (1), which position n no longer has (684); its own
-push takes that place
+push takes that place *[2027-01-02, 1100: 275 not taken back; it is conjecture about entanglement]*
 
 ### O1a (PROVED on QB)
 

@@ -81,7 +81,7 @@ at a kept size of ours. At a kept Planck mass, as good a still wave of the same 
 j10). *Put:* "0.65 to 0.81, against 0.29 to 0.43". At d(n) a place is 1.4 times as unsharp (by its f10, by hand).
 
 **6. Section 7.** The costs hold (j4). **Unsaid: every row takes a constant that steps at the sheet,** to three times our
-bend. With M's one constant there is no push, no cost and no sheet (exact).
+bend. With M's one constant there is no push, no cost and no sheet (exact). *[2027-01-02, 1053: the board's, not M's]*
 - *Of corridors it says* only that, by the plus sign, a bulk with n's plane weighs less than the same bulk without. *Not*
   that none is there (123, 820). *Put under the table:* **"This is no chance that a corridor finds a position n."**
 
@@ -122,7 +122,7 @@ none. *By the minus sign* the best is off the fit, with a neighbour right beside
 
 | 856, read by gravity's chance | |
 |---|---|
-| **us** | a universe, if t isn't under 0: like sides are still to derive (705), and a slope (839) wouldn't do |
+| **us** | a universe, if t isn't under 0: like sides are still to derive (705), and a slope (839) wouldn't do *[2027-01-02, 839, 847: a top asks that both our sides fall away, and no likeness]* |
 | **c(n)** beside us | a universe too: it shares our top (then t is 0 for both, READ) |
 | **d(n)** by depth; the other 80 places | potential (851): universes only in an arrangement where they are the top |
 
@@ -142,5 +142,6 @@ You say a universe is where the chance is best. For gravity's chance that comes 
 a summit of its own. In our bulk that is one place out of eighty-one: ours, if our two sides are alike. An equal right
 beside us, like c(n), shares it. All other places are potential ones. Each arrangement has only one such top, so other
 universes need arrangements of their own. And it is the plane that makes the top, so this can't tell us where planes are.
+*[2027-01-02, 839, 847: a top asks that both our sides fall away, and no likeness]*
 
 For the chance of a whole universe print has two rules, and they disagree. Nothing we have chooses between them.

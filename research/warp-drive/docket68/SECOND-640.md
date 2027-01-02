@@ -67,7 +67,7 @@ One step then gives the measured offset for **k between 1.77 and 1.91**, at each
 holder. The share itself is still not set.]*
 
 - **The adopted shape has none.** Its outside is endless, so a step is spread over endless space and is worth nothing.
-  A share needs neighbours.
+  A share needs neighbours. *[2027-01-02, 959: endless inward only; outward every way ends at the top]*
 - **A neighbour has to be held, or be far away in the depth.** One that is free to move changes gravity (Garriga and
   Tanaka, READ). Light bending past the Sun allows that only if it is more than 5.1 ℓ away. If the share is as deep as it
   is wide, the neighbour is at 2.2 ℓ in section 3 and 0.65 ℓ in section 4, both too close. A share that is long in the

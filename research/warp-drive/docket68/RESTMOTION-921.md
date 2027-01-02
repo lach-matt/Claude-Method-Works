@@ -104,7 +104,7 @@ the held hand's nought. The shares and the next line I didn't find in the record
   can't rest; below nought, as our bulk's, it can (exact, m28; 916), but only with a far end that light reaches in
   finite time: 484 shuts that (exact, Q2). *Enough is* what moves or weighs all through our flat sky (916's terms), or a
   closed bulk of moving things, or, by 484, a pull that thins out nowhere, in any shape (in print, 1995;
-  `RESTPRINT-921.md`, 3; Q2).
+  `RESTPRINT-921.md`, 3; Q2). *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F15]*
 - *If "rest" means that all is settled,* the least motion forbids it for fields in every patch (909, floor 3). That is
   908's "never". **It says what the bulk is, not that its shape must change.**
 ## 6. A body at rest: motion against pull

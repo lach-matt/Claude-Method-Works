@@ -117,7 +117,7 @@ Six cautions:
    and the left-over S⁴ gives the 2 back (T5). The answer is the same.
 3. **One piece serves both counts:** a left-over S⁴ cut by our plane leaves an S³ on the plane (by us).
 4. **"Allowed" is only the count.** The loops in time stay (Geroch), and for two universes 0.3 holds in any case, in
-   Borde's class. That runs into 484.
+   Borde's class. That runs into 484. *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F4]*
 5. If both planes bound *one* bulk, the bulk's change is another one. Not counted here.
 6. The rules bind smooth histories only. A single bad point, an unbounded region, or a quantum leap gets round them.
 - **With one bad point allowed** (Dowker 2002, gr-qc/0206020, READ (18 of 19 pages)): points where one piece of space

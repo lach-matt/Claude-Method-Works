@@ -31,7 +31,7 @@ theorem that fits 922.
    only there passes that test as well as light does* (exact, k02; Lean `sum_cant_tell`). Print says it right: "motion
    and field together". *By M's 686 it may still count as motion, for gluons are weightless here; that is a reading.*
 3. **Motion lets a star rest in a constant below nought** "as our bulk's". There light is at the far end in finite
-   time (k14), so 484 shuts it. Law and Print have it right.
+   time (k14), so 484 shuts it. Law and Print have it right. *[2027-01-02, 982: no bar any more; `CAUCHY-982.md`, F15]*
 4. **Print has the sky of 1917 "tunnel to nothing (2011)".** *It has nothing to tunnel through:* it sits on a peak
    (exact, k19; Lean). What tunnels in 2011 is the round room with a net of walls, which Print's table leaves out.
 5. **The theorem of 1995 is no proof of M's sentence.** *Its authors' own two examples, the sky of 1917 and Melvin's,

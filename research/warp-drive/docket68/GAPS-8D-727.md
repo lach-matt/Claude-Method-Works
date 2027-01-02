@@ -47,7 +47,7 @@ bulk than at ours.
 
 | Place in the 8D shape | How far | Can it be position n? |
 |---|---|---|
-| another crossing of walls in our still bulk | any distance (641) | no: it shares our gravity (684, exact) |
+| another crossing of walls in our still bulk | any distance (641) | no: it shares our gravity (684, exact) *[2027-01-02, 785: n needs no gravity apart, so it may]* |
 | across our plane | none | no: it is a cell of its own, by M's 694 |
 | beyond the still bulk's own horizon | by its own clock 3 × 10⁻³⁵ to 6 × 10⁻¹⁴ s | a picture: the edge is no mark against it (982), nobody works it, and with heat an end comes first |
 | behind a hole's horizon, or in a bulk of its own | no distance at all | **yes: this is what is left** |
@@ -61,7 +61,7 @@ bulk than at ours.
 - **Beyond the bulk's horizon** (D2). In the shape as it stands that horizon is a Cauchy horizon (exact): a ray from
   beyond it, followed back, never meets any moment of ours. So nothing we have says what is there. By 484 a
   calculation through it has failed. With the dark energy in, the first horizon is an ordinary one, some 70 a off.
-  Behind it lies more of our own bulk, until a Cauchy horizon again (deduced).
+  Behind it lies more of our own bulk, until a Cauchy horizon again (deduced). *[2027-01-02, 982: no bar any more (F5)]*
 - **So the corridor's own hole is the only way there.** M's 684 and 685 named both homes, so this is M's to confirm.
 
 ### (b) Whether every cell has the same G₅

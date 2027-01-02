@@ -580,3 +580,5 @@ rows (hold_small's emission, passage_est, source_spec). Items 6 to 8 need only w
 
 *[Item 734: M gave those for 2 and 3 at 702 (`OPEN-702.md`).]* *[Item 861: what waits for a sum, a measurement or for M
 is said question by question in `QUESTIONS-828.md`.]*
+
+*[2027-01-02, 1100, on item 670 above: 670 (1) is conjecture about entanglement, no ruling on where things lie]*

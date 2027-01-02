@@ -34,7 +34,7 @@ round, no spin. Nothing is ruled out (746). The pages touch nothing that is CLOS
    throat's place of rest moves to the face itself (1.0138 against c^(1/4) = 1.0139). After that it has no place of
    rest. Theirs is then at −1.03 E, not −0.91 (exact: √c (2 − s²); the page stopped a step early). It is true for the
    coin of Q = 2.8, till 0.06 E more has gone in. There the inner edge is a Cauchy horizon for what goes outward from
-   the throat (deduced). By 484 nothing behind it is ours to compute.
+   the throat (deduced). By 484 nothing behind it is ours to compute. *[2027-01-02, 982: no bar any more (F8, F9)]*
 7. **"own ≥ 2.8 √D E (exact)" is wrong** (K5). From like gates it is 4 √D. At the very least it is 2 √D: the record's
    own coin at a = 1 takes all of E over with 2 E. So "No return: 2.8 E" is 2 E, and quantum by quantum it is 6e-14 E.
 8. **The two pages disagree on the books** (K6). "Exact for any grain" holds if the holder is back in step for each

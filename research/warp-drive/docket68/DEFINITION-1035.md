@@ -117,7 +117,7 @@ those that the README's list tells.*
 
 *Count:* 15 premises. *Proof:* `the_statement` runs as it is; `stands` is read with both parts, and TAKER is then asked
 for fewer n (**[L]** `taker_claims_less`) and, by its six words, for more at each. Its last clause has the name alone.
-The same changes fit the statement offered at 1030.
+The same changes fit the statement offered at 1030. *[2027-01-02, 1066: fourteen since, SIDES not among them]*
 ## Words to change
 All stand in `CHECK-DEFINITION-1035.tsv`, each old text just once in its file; 25 wait for M's yes. *Least sure:*
 whether a body lives at e(n); the walls for life, each worked by itself; how finely zinc and split waters tell.

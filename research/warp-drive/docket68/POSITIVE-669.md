@@ -13,7 +13,7 @@ Carried as M-POSITIVE-GEOMETRY, a question and a direction. The work is our inde
 
 *[Item 684 (`OTHERSIDE-684.md`): M takes position 2 back from the other side of our plane, so the first column of
 section 5's table is the one now in use. Row B6 and 275 are what give way. The leaks' second way of moving, which
-section 3 finds unsafe, comes back with it.]*
+section 3 finds unsafe, comes back with it.]* *[2027-01-02, 1100: 275 not taken back; a conjecture]*
 
 **In short.**
 - **It opens a way through the question I left with you at 667,** and it corrects me. I read your 214 wrongly.
@@ -135,7 +135,7 @@ At 550 I told you the index was of no use to the theorem. For the rows that stil
 
 *[Item 670 (`INSIDE-670.md`): M ruled that the other side is position 2's bulk, and the inside is worked out. The height
 is 0.32 × the swing cubed, above zero. The lopsided part feared in section 5 is exactly zero if the leak follows the
-bend. ℓ is at most 6.1 μm if gravity passes, which the six copies need.]*
+bend. ℓ is at most 6.1 μm if gravity passes, which the six copies need.]* *[2027-01-02, 1100: a conjecture, no ruling]*
 
 - **What holds the swing,** and the angles between the walls (668).
 - **A direct push on the light field,** as at 667 and 668.

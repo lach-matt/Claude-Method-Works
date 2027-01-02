@@ -68,7 +68,7 @@ shape function, and that "precludes the description of wormholes" (2608.02771).
   (abstract)).
 - Di Filippo, Nov 2026, 2611.02190, READ (whole, 5): in the known laws of the class, 4D and up, a trapped sphere and
   ordinary matter falling in mean light rays that end. All whole holes found there have a Cauchy edge (*against* 471,
-  484). The way out is a law with two branches, which 2608.02908's is.
+  484). The way out is a law with two branches, which 2608.02908's is. *[2027-01-02, 982: 484 is no bar any more (F10)]*
 - **One cone for light and gravity: in general no.** Reall, Tanahashi, Way 2014, 1406.3379, READ (abstract): "gravity can
   travel faster or slower than light". But a still face stops all of gravity's waves too. Izumi 2014, 1406.0677, READ
   (abstract), five and up: where the vacuum's push is below nought, gravity waves can leave a hole that light can't.

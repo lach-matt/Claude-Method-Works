@@ -102,6 +102,7 @@ What is let go falls to it in 3.5e-18; 5.6e-14 s of its own time down the depth,
 (exact, e2); by our clock never. *Rec* (`BULK-805.md`, 0): cold, it is an edge of the kind 484 forbids, and dark energy
 doesn't cure it; heat does, with a plain face and an end behind. *Nothing is summed through it here.* **Owed: what is
 there in our own bulk.** A capped one has no edge at all (the draft's Lemma B16), so the edge is the price of "endless".
+*[2027-01-02, 982: 484 forbids nothing any more; what is there stays open (`CAUCHY-982.md`, F13)]*
 ## 6. Closed, finite, and without a last one (958)
 - **Exact:** a sheet has no width in the hidden ways, so any stretch has places without number. Down the depth gravity is
   halved each 0.35 ℓ, then faster; *all* its halvings, without a last, lie above the foot, within 82; 73 ℓ (a6).

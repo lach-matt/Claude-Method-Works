@@ -47,7 +47,7 @@ price it can't pay today.**
 | edge | on M's map | strength, clocks, wave | what goes through |
 |---|---|---|---|
 | **a sheet** (our plane, another, a wall), or a bend that changes | the cuts of 815, 872: "open", "borrowed", "own" | no jump; the slope breaks by the push there, outward only steeper | all but a share thrown back |
-| **the foot, 845's edges; a cap** (769) | chance nought; the bulk ends | run to nought; at a cap clocks run on | nothing: all turns back. The foot takes under 2e-63 of our gravity (g17) |
+| **the foot, 845's edges; a cap** (769) | chance nought; the bulk ends *[2027-01-02, 965, 994: the edge of what can ever reach us, and no end of the bulk]* | run to nought; at a cap clocks run on | nothing: all turns back. The foot takes under 2e-63 of our gravity (g17) |
 | **a hole's face** | a free floor (857) | clocks stop | all falls in, none comes back |
 | **a floor with clocks running** | none on our map | strength is least there | all, slowly; owes below nought (READ, 857) |
 - *Share:* γ²/(4q² + γ²), γ = 3/2 of the jump in bend, q the wave's number (g15): at our plane half of one 4 ℓ long.

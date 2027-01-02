@@ -44,7 +44,7 @@ there the constant is 1/(2ℓ)² + 3/a². So the two sides of our plane do not s
 
 The 8D bulk bends inward everywhere at one constant, K₈ = 1/ℓ² + 3/a². Every cell shares it *[968: exactly if no sheet
 carries a charge that shifts the pull; 676's filling, alike everywhere, doesn't break it]*. Each wall pushes against it,
-and each push takes away part of the pull:
+and each push takes away part of the pull: *[2027-01-02, 1053: one constant is one case of many]*
 
 | Where | Pull left |
 |---|---|

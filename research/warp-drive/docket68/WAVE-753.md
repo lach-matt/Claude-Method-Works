@@ -24,7 +24,7 @@ deduced. No row is changed, and nothing is ruled out (746).
 **Words.** The *shape* is the bulk you adopted at 638: our plane, three walls that cross at our place, four endless
 outside directions. *ℓ* is how far the depth reaches, *a* how far each wall does. *Bend* is curvature. A *source* is what
 stirs a field. *G₈* is gravity's strength in all eight dimensions. A wall *pulls* along itself, as a drum skin does. The
-record calls the same thing its push, for what it does to space beside it.
+record calls the same thing its push, for what it does to space beside it. *[2027-01-02, 959: endless inward only]*
 
 ## 0. In short
 1. **Yes.** Einstein's equations in eight dimensions can be written, exactly, as the equation of a wave that acts on

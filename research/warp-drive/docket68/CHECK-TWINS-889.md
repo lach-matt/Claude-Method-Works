@@ -113,6 +113,7 @@ find is right as print, but its step to c(n) fails in that paper's own example.
 | **In `OTHERHALF-881.md`:** | «mirror pairs with turned charge always attract (READ, `ATTRACTION-694.md`, 3).» → «*not* the pull of mirror pairs, that is x(n)'s (889).» |
 
 *In both pages of 889:* the last part → the one below. **Surest:** k3, k6 to k10. **Least sure:** the unrest in 4.
+*[2027-01-02, 982, on "by 471 and 484" in 5: they bar nothing any more; `CAUCHY-982.md`, F12]*
 
 **For M, in plain words.** Most of your sentence holds. A universe moves out into the bulk as it grows; its size is its
 place. Two like universes can be born in one hole of the bulk and run apart, each with its own gravity. That hole is put

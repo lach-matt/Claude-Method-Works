@@ -64,10 +64,10 @@ nothing on it. *Straight moment*: the "now" of one who drifts evenly. *Run on*: 
 | what could spin | exact shape in print? | what turning does to the slope | second top, ring? |
 |---|---|---|---|
 | **a bare plane** | – | nothing: its push is alike for all who drift along it, so its turning has no meaning (exact, s01) | no |
-| **holes on our plane** *(Q2: a body's own matter is no empty sky)* | yes: any empty sky goes under the same W, "any metric … which is Ricci flat" (READ, hep-th/0104122, p. 3; in eight, u03) | nothing: the same W to the letter *(Q2: outside the hole; a turning one's inner face falls under 471)* | no |
+| **holes on our plane** *(Q2: a body's own matter is no empty sky)* | yes: any empty sky goes under the same W, "any metric … which is Ricci flat" (READ, hep-th/0104122, p. 3; in eight, u03) *[2027-01-02, 982: 471 is no bar any more; `CAUCHY-982.md`, F16]* | nothing: the same W to the letter *(Q2: outside the hole; a turning one's inner face falls under 471)* | no |
 | **our whole sky** | slow turning only; it "decay[s] due to the expansion" (READ, hep-th/0201012, abstract) | under 7.6e-10 of its growth (READ, 1502.01593, abstract): one turn in 1e20 years; its rim is 1e9 times our sky's reach off. In the depth's own bend that is 4e-90; 1e-81 | no |
 | **a plane, or all four, in the hidden ways** | for planes of another theory: cooled to the end they lie spread over "a two dimensional disk" (READ, hep-th/9811120, p. 3) | **it can't turn steadily:** from the crossing it would have to be straight, and past c over the turning outrun light (exact by the sheet's own law, its gravity left out; s05). A twist swings back when light has crossed it (small tilts, s06) | none that lasts |
-| **a hole of the bulk** | yes | light's mean metre bends inward all the more (exact in five ways, s07); its inner face is shut out by 471 | no |
+| **a hole of the bulk** *[2027-01-02, 982: 471 is no bar any more; `CAUCHY-982.md`, F16]* | yes | light's mean metre bends inward all the more (exact in five ways, s07); its inner face is shut out by 471 | no |
 - **Light doesn't care** (exact, s01). A front that leaves squarely has no twist, and at a sheet it closes in by half of
   8πG₈ × the weight there, less the growth of the cut, for anybody's moment. No turning stands in either.
 - **Clocks that don't turn count drag as weight** (exact, s02): what turns sits in a hollow, the slope just past it is

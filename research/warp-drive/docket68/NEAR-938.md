@@ -22,7 +22,7 @@ The one hole can't hold them. *And to the letter (A) can't be had:* a plane that
 684 (READ, `OTHERSIDE-684.md`, 1) *(Q2)*. It has nothing to hold, our dark energy as it is, and older troubles smaller
 or gone (3). *Its price:* two skies in one plane, against 684 and 809; a second kind of light; their sky's weight on
 ours, all the time. *So near it, for c(n) alone, a known field could hold a gap (`CHECK-NEAR-938.md`, 3) (Q2).* **The
-flip-only lead (4) spares the hold at the flip, not in the leaving.**
+flip-only lead (4) spares the hold at the flip, not in the leaving.** *[2027-01-02, 1100: 275 stands, as conjecture]*
 ## 0. What goes against it, first
 1. **Against no gap:** 684. M, on sharing our surface and our gravity: "i don't think so, or at least position n
    shouldn't have to share either". At our own place in our plane n has our gravity's strength (exact): that fits x(n)
@@ -128,4 +128,4 @@ hole can't hold them. At 127 you said they lie in the same place, the depth incl
 share one plane all along, nothing has to hold them, and our dark energy stays as it is. But that was your 275, and at
 684 you took it back. It also asks for a second kind of light, and their sky would weigh on ours all the time. So it
 would have to be much colder and emptier than ours, for at our own place in our plane its gravity is as strong as ours
-*(943)*. *(Q2)*
+*(943)*. *(Q2)* *[2027-01-02, 1100: not taken back by M]*

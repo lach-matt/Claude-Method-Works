@@ -177,7 +177,7 @@ caught). *Mirror planes* = two walls whose field turns opposite ways. *Alike* = 
   gap r_h² − a² then falls no faster than t^(−2/3). It creeps up and never arrives. And with a least sphere of 4 × 10⁻⁵
   the hole must shrink to that size first. *So it isn't a way to the one face at the README's size.*
 - A like end by another road: 2611.31399 [rec], Nov 2026, READ (abstract): under one law of glow "an extremal black hole
-  extending into a new asymptotic region", with Cauchy horizons. *Against* 471 and 484.
+  extending into a new asymptotic region", with Cauchy horizons. *Against* 471 and 484. *[2027-01-02, 982: 484 no bar]*
 - **For the bounce, from a law and not by hand:** Del Porro, Platania, Silveravalle, Nov 2026, 2611.21712 [rec, was
   unread], READ (most): plain gravity with its first correction gives "black holes with an interior wormhole throat that
   is crossable in one direction". No inner horizon. *But* it "leads to a cosmological spacetime", a swelling world and
@@ -222,7 +222,7 @@ caught). *Mirror planes* = two walls whose field turns opposite ways. *Alike* = 
   length would change the holes in the sky as much as ours.
   *[Item 743 (`LAW-743.md`, 1): corrected. Behind that small round space there is a second outside, past an edge that
   471 and 484 bar (exact, as a shape). A relative of the law in five dimensions has a plain way through, and it
-  doesn't help (`LAW-743.md`, 0 and 2).]*
+  doesn't help (`LAW-743.md`, 0 and 2).]* *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F3]*
 - **Cold faces with an inside.** Faces where the curve of time crosses flat, a triple nought, are in print as *inner*
   faces (the same paper; 2404.07058 [rec]). A bounce with such faces on the *outside*, our cold bounce, we didn't find.
   That was a short search, two queries. 2502.00502, READ (17 pages), has bounces with many faces and speaks of no cold

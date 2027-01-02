@@ -106,14 +106,14 @@ faces come, all at once (exact, O9). Nothing in it goes bad.
 | 741, full sharing, then full size at once | **yes** | for the faces only |
 | 276, one way for the README; 104, position n isn't seen until the horizon is crossed | **yes** | no: open both ways before. Your 671 may allow it for gravity |
 | 386, 491, 680, nothing with rest mass crosses | nothing in the shape stops it | the same, and both ways |
-| 471, 484, no Cauchy horizon | **no**, in smooth space: position n sees the bad sphere. A quantum law might mend it | yes, if the faces end again |
+| 471, 484, no Cauchy horizon | **no**, in smooth space: position n sees the bad sphere. A quantum law might mend it *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F4]* | yes, if the faces end again |
 | 432 (1), the energy is there at the opening | only at the edge | allowed |
 | 432 (2), held whole and released at the end | no inside | no inside |
 | 130, 133, no added matter; one exact energy | light bent outward; more than E | the same |
 | 273, a quantum bounce to position 2 | a leap, and no bounce | neither |
 
 - **We found no picture that fits all your rulings.** The leap fits the most of them. It breaks 484 where nobody has the
-  law, and it has no inside for 432 (2).
+  law, and it has no inside for 432 (2). *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F4]*
 - **With the weight on:** if the README's weight comes on while the throat is narrower than its mouth, there are two
   faces with a glow (exact, O9). So the weight must never outrun the width. That is what is exact in "full first, then
   open".

@@ -26,7 +26,7 @@ It carries nothing over.
 ## 0. What goes against us, first
 1. **The deep edge is no way over, for one exact reason and one ruling** *(G3)*. Its black and its white half lie π ℓ/c
    of a faller's own time apart, and all white lies before all black (G2): what goes down comes up at no plane of that
-   bulk. What lies beyond is barred by 484.
+   bulk. What lies beyond is barred by 484. *[2027-01-02, 982: no bar any more; the exact reason (G2) stands alone]*
 2. **Along any face only light runs, one way, never sideways** (exact, G1). *It can't be a net of roads to all.*
 3. **"Told on the edge" is of no use for our corridor** *(G4)*: at our hole's size its first term is off by 1e8 or 8e10
    (computed, G8).

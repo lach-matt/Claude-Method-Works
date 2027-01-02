@@ -8,7 +8,7 @@ id	claim	number	how sure	rests on; whose premise	check
 1b	bare sheets that push outward, any number, lean, drift, through one another or ending at seams: one top at every straight moment, for everybody who drifts	1	exact	hidden ways that run on (638, 959: M's)	a02; Lean `flat_piece`, `larger_of_two`, `any_number`, `one_top`
 1c	sheets whose seams have weight of their own (a wedge taken out): the same	1	deduced; the shape READ, hep-th/9909001, p. 4	straight lines miss the seam	
 1d	on a wavy moment two drifting sheets show several rises	3	computed	two sheets at 0.6 of light's pace; a moment as steep as 0.9	a03
-1e	with one constant whole planes that run through one another lean by cos = product of their speeds; somebody sees all four at rest and square	n1.n2 = v1 v2	exact	one constant (641: M's), bare planes	a04; Lean `square_by_one_constant`
+1e	with one constant whole planes that run through one another lean by cos = product of their speeds; somebody sees all four at rest and square	n1.n2 = v1 v2	exact	one constant (641: M's), bare planes *[2027-01-02, 1053: the board's reading of 641, not M's]*	a04; Lean `square_by_one_constant`
 1f	from the top no straight way inward comes up again	never	exact	bare planes, hidden ways that run on	v09; Lean `never_comes_up`
 1g	with one constant every way inward is endless by the ruler	at least l ln(1 + r/l)	exact	641, 959: M's; one straight moment	v09
 1h	no light, and nothing slower, goes from one full summit to another	none	exact, by hand; one hand's	nothing below nought along light; no edge of 484's kind; a sky closed or alike on the whole; at the second summit light that lands opens (Q2)	a06; Lean `no_light_from_summit_to_summit`
@@ -23,7 +23,7 @@ id	claim	number	how sure	rests on; whose premise	check
 2e	no sheet can turn steadily about a crossing in the hidden ways	none	exact	the sheet's own law, its gravity left out; any fall-off of its weight	s05; Lean `no_arm_from_the_middle`
 2f	a stretch given a twist swings back once light has crossed it	L/c	exact for small tilts	flat bulk	s06
 2g	planes of another theory that turn in hidden ways, cooled to the end, lie spread over a disk		READ, hep-th/9811120, p. 3	theirs	
-2h	round a turning hole of the bulk light's mean metre bends inward all the more	-8 q^2/(9 r^6 (r^4 + q))	exact	five ways, both spins alike, outside the face; 471 shuts its inner face	s07
+2h	round a turning hole of the bulk light's mean metre bends inward all the more	-8 q^2/(9 r^6 (r^4 + q))	exact	five ways, both spins alike, outside the face; 471 shuts its inner face *[2027-01-02, 982: 471 is no bar any more; `CAUCHY-982.md`, F16]*	s07
 2i	for clocks that don't turn drag counts as weight and makes no top	drag squared	exact	a cut that doesn't grow	s02; Lean `a_top_takes_a_push`
 2j	for clocks that turn along spin counts as a push	-2 x turning squared	exact	steady turning	s03
 2k	their one level ring is a pass; the Earth's	42,164 km	computed		s04

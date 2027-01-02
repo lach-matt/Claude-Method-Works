@@ -111,6 +111,7 @@ best by clocks, not by a ruler.
 - **What could decide?** *The sign:* a second bend in gravity close up, down the depth; along a wall nothing in reach.
   *Whose light:* measured. *One constant for all the bulk* (641): M's to say. *The names' guard:* a law, owed. **The
   maps:** the three sentences, and a place along a wall as open on paper, asked for by nothing.
+  *[2027-01-02, 1053: M has said: the bulk has several constants, and one is the board's reading of 641]*
 ## 5. What must change *(¦ stands for |; new words marked (Q2) or 961; each old text stands once)*
 | page | old → new |
 |---|---|

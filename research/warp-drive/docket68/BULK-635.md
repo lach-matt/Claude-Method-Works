@@ -93,6 +93,6 @@ into every universe of the stack at once.
 - **Not gained:** the dark energy, or ℓ. Option 1 removes 633's cure, and option 3 does not bear on σ.
 - **The new open question:** what holds the three directions thin. It cannot be gravity alone.
   *[Item 637 (`PERSPECTIVE-637.md`): three crossing walls can. The three directions are then endless and only appear
-  small to us, and section 2's "zero or about 10⁹ GeV" does not apply to them.]*
+  small to us, and section 2's "zero or about 10⁹ GeV" does not apply to them.]* *[2027-01-02, 959: endless inward only]*
 - **Named, not proved:** M-MASS-IS-MOTION; one loop; the thin directions flat or round; two families of 8D solution, not
   all of them.

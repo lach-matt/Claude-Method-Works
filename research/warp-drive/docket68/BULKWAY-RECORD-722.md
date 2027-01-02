@@ -56,8 +56,8 @@ Every quote was checked against the file by program .
 | More than one mouth, or a wide one | 94 W, 162 W | ruled out | firm. So a mouth for each part is out, in the bulk as well |
 | New space at position n | 284 O, 280 Y | ruled out | firm |
 | A distance through the bulk | 101 (7) W, 139 (4) W; 155 (2) O: the length is "in bits" | ruled out as a question for the crossing | firm |
-| The planes lie on one another | 127 (1), 275 O | **taken back** at 684 W; the register's words since 701 Y | firm for whole planes. 126 W, "in the same place the position 1 occupies while the corridor exists", was never taken back |
-| The other side of our plane is position 2's bulk | 670 W | **taken back** at 684. It is another cell that shares our plane and our gravity (694), and no place to go to (B) | firm |
+| The planes lie on one another | 127 (1), 275 O | **taken back** at 684 W; the register's words since 701 Y *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]* | firm for whole planes. 126 W, "in the same place the position 1 occupies while the corridor exists", was never taken back |
+| The other side of our plane is position 2's bulk | 670 W | **taken back** at 684. It is another cell that shares our plane and our gravity (694), and no place to go to (B) *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]* | firm |
 | Position n's plane is negative, a quarter of ours | 139 (1) W | **replaced**: its own σ (387 W), its own gravity (684) | firm |
 | One way | 276 W | the README's passage. *Later:* 671 W, "about the README's passage only", and the corridor "can be two-way" | firm. Gravity may pass both ways |
 | One light cone in the bulk too | 328 Y, 654 Y | nothing in the bulk outruns it | firm as a ruling; row B8 is computed · theorized |
@@ -79,7 +79,7 @@ mouth at all.
 | 126 W, 127 (1) W | position 2 "in the same place", the outside direction included | the place stands "at the hole" (B, `OTHERSIDE-684.md`); the shared plane doesn't |
 | 152 W | "two separate positions connected by/reached through a dimension" | stands. It is M's own reading of 127 |
 | 172 (2), 174 (3) | the planes only ever come near, down the throat | nothing rests on it since the hole took that corridor's place (251) and 684 (B) |
-| 275 O | "Coincident everywhere" | taken back at 684 |
+| 275 O | "Coincident everywhere" | taken back at 684 *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]* |
 | 454 (1) O | position 2's mouth in a second universe | stands. The trip within ours comes later (683) |
 | 684 W | "position n shouldn't have to share either" our surface or our gravity | in force |
 | 687 | the two faces needn't be one size | in force (240, 338). For a small hole they are alike again, since the bulk has one gravity (702, C) |
@@ -136,11 +136,11 @@ within about an atom's width (`BULKSCAN-708.md`, 2).
 | 2 | A bulk warped unevenly for time and space | `bulk/PAIRING.md`, `bulk/CFGRAVITY.md` | needs a bulk that breaks the null condition, and a fluid that isn't stable | closed for us by 117, 183, 328 |
 | 3 | Our plane bent by its own matter | `bulk/PAIRING.md` | next to nothing for anything of today's density | closed in practice |
 | 4 | A folded plane | `bulk/PAIRING.md` | the near place would be felt by its gravity; the fold tends to collapse | one case ruled out, the shape not |
-| 5 | The planes lying on one another | 127, 275, 671 | with unlike bulks a small hole slides off our plane; M took it back at 684 | closed for whole planes |
+| 5 | The planes lying on one another | 127, 275, 671 | with unlike bulks a small hole slides off our plane; M took it back at 684 *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]* | closed for whole planes |
 | 6 | A slab of bulk between two planes | 274 to 277 | both can't be positive and growing, and it runs both ways | closed |
 | 7 | A two-sided bridge in the bulk | 182 G, 232 (2) O | M: "No: the index" | closed |
 | 8 | A corridor held open and still in the bulk | `lemmas/B4.md`, 250 | singular above the throat after some 13 to 18 clocks; the string kind falls apart | closed; the hole replaced it (251) |
-| 9 | Through an inner horizon | 464 to 484 | there is none. 484 W: whoever calculates with one, "you have already failed" | closed for good |
+| 9 | Through an inner horizon | 464 to 484 | there is none. 484 W: whoever calculates with one, "you have already failed" | closed for good *[2027-01-02, 982: not by 484; what stands is computed: its inside ends first]* |
 | 10 | A wormhole held by a field in the bulk | 445, 446, 494, 683, 684 | both mouths in one universe; needs a field that runs free in the bulk, the opposite of 676's; and it is a longer way, not a shorter one | set aside by M |
 | 11 | Gravity's waves as the carrier, sent by a machine | `copy/CARRIER.md` | 200,000 years for a small README | closed |
 | 12 | The bulk's own gravity waves out of position n's mouth | `BUILD-720.md`, `HANDOVER-721.md` | 2 in a million of the bits. A free bulk gas of a hole's energy holds N to the power ⅘ | closed by count, for known kinds |
@@ -151,7 +151,7 @@ within about an atom's width (`BULKSCAN-708.md`, 2).
 | 17 | Light through the bulk | row MB; `ROWS-720.md` | light doesn't enter the bulk | closed, on 676 |
 | 18 | A scanner made of the bulk's fields | 708 to 712 | gravity too weak; magnetism too stiff, or only averages | closed as a reader of atoms |
 | 19 | A bulk that moves | `STILL-685.md` | a horizon or an end always lies between | closed for flat or growing universes |
-| 20 | Neighbour universes that share our gravity | `BULK-635.md`, `PULL-641.md` | they would be dark matter to us, and they aren't position n (684) | no way to the copy |
+| 20 | Neighbour universes that share our gravity | `BULK-635.md`, `PULL-641.md` | they would be dark matter to us, and they aren't position n (684) *[2027-01-02, 785, 1079: one of them may be]* | no way to the copy |
 
 **Two ways in the bulk that the record does use, both for energy.**
 - *Our end.* What forms our hole comes in through the bulk, as a round shell, with 180 given as the reason

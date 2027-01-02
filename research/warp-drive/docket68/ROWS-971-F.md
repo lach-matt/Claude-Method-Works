@@ -47,7 +47,7 @@ isn't near for ever where nothing damps the error: in a small example a law off 
 c19). And our plane has no closed law of its own: the bulk's waves count too (READ, gr-qc/9910076, p. 4). **M1P2xs'**
 page still works with 139 (1) and 275, taken back at 387 and 684; its present ground is only that the shape runs alike
 backward. *And one gain:* what our plane reads in M1 is all outside, and needs no QB. The clause on the corridor does,
-in M1 as in M1s.
+in M1 as in M1s. *[2027-01-02, 1100: M didn't take 275 back; it is conjecture about the entanglement of two positions]*
 
 **The premises by short names.** PLANE: we live on a thin plane in a wider room. LAW: L001's three. SIDES: L004's, one
 bend on both sides of our plane. EDGE: a hole's edge looks empty to one who falls in (L013). NOLOSS: nothing is lost in

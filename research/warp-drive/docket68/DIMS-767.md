@@ -17,7 +17,7 @@ one. A *clock* is the throat's radius over c. *S²*, *S³*: round in our three d
    as having no rest mass (635). It holds for round, empty throats with sliding directions and no twist of time.
 2. **With two hidden directions and a pole, light with hidden motion does pass.** The price is time's order: there are
    tracks that meet their own past (exact). That is 484 *as the board reads it; its letter bars only a throat that
-   opens, not one that has always stood (`CHECK-TIME-918.md`, 3).*
+   opens, not one that has always stood (`CHECK-TIME-918.md`, 3).* *[2027-01-02, 982: no bar; 386, 680 stand (F7)]*
 3. **They aren't steady.** What print called steady in 1993 rested on a flaw (READ, below). By my sums the simplest goes
    e-fold in 1 to 2 clocks, and faster ways to fall have no end.
 4. **A field that only changes gravity's strength can't do it** unless that strength turns over on the way (exact, five
@@ -80,7 +80,7 @@ had "a flaw" (p. 2); now they "conjecture" the opposite (p. 18).
 - *Our plane laid across, the leak's sign turned (694):* it has to carry 0.85 E each clock, one way, below nought for
   one of light's two families (exact, G11): 10²⁵ E and more for a write.
 - *O103, may one hidden direction close?* The charge kind needs none; a pole does. Either way our light doesn't pass.
-  **But section 2 needs it, or a wall on either side. That is the reason to ask you.**
+  **But section 2 needs it, or a wall on either side. That is the reason to ask you.** *[2027-01-02, 959: none closes]*
 - *Twist of time (NUT), READ, 1509.07854:* light passes, with ordinary lines, but time closes round the axis (p. 24).
 
 ## 2. The one that is open and steady: a bubble with lines
@@ -158,3 +158,4 @@ doesn't hold yet. What does work is close to things you have said: gravity and m
 through the throat, and the bulk simply ends there, with our plane on one side and theirs on the other. Then light goes
 through, both sides draw, it stands still, and nothing below nought is needed. Two things are yours to say: may a hidden
 direction close, or lie between our plane and theirs? And may both planes look into one bulk?
+*[2027-01-02: answered since: no hidden direction closes (959); both planes may look into one bulk (785)]*

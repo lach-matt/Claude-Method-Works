@@ -80,7 +80,7 @@ speak of a shape and of a law, not of ours. B9 is stronger than it says: its wal
 | (B) n's plane | **leans** | n's plane | L088; L026 has fallen | Two planes that each keep a gravity of their own don't lie on one another. |
 | (B) energy | **leans** | as B5a | L088, L057 | As B5a and B5pu. |
 | (B) bend, scale | **leans** | as B6 | L088 | As B6 and B6'. |
-| (B) n's offset | **leans** | – | M's 275, taken back at 684 | Nothing. |
+| (B) n's offset | **leans** | – | M's 275, taken back at 684 *[2027-01-02, 1100, for point 6 above as well: 275 not taken back by M; conjecture about the entanglement of two positions]* | Nothing. |
 | (I) N bits | **leans** | as I1 | L058 | As I1. |
 | (I) the write | **leans** | L013 | L034 | [EDGE] A bath of all the kinds that a hole glows in, as warm as the hole, holds it at one size and brings in as many bits as glow out. Light alone brings in one for every 1.9 to 4.0. |
 | (I) whole | **leans** | room's two; L013, L174 | L186; part of 163 | The README is held as one whole; by the laws we know it runs out in pieces; and whatever part of it ends up elsewhere, position n lacks. |

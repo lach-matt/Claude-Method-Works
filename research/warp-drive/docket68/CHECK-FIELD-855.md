@@ -150,3 +150,5 @@ field beside gravity set gravity's strength, much as you said at 649, and let ou
 curvature alone weighs and bends light as dark matter does, and your four walls and one constant fit it exactly. By our
 sums, though, it makes no halos: it falls together, or runs too fast. A held field that swings does all that is asked,
 and we lack what holds it. Nothing measured picks one. The smallest dark lumps will tell most.
+
+*[2027-01-02, 1053, here, in 3 and in the verdict: one constant is the board's reading of 641, not M's; M names several]*

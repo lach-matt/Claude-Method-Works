@@ -82,7 +82,7 @@ nothing in the record picks its masses. The constant part of c4 is uncertain by 
 cure is lost. Gravity alone does not hold the three directions thin; what does is open.]*
 
 *[Item 637 (`PERSPECTIVE-637.md`): three crossing walls do. The directions are endless and appear small to us. Bulk
-masses are then continuous, and σ would have to be recomputed.]*
+masses are then continuous, and σ would have to be recomputed.]* *[2027-01-02, 959: endless inward only]*
 
 *[Item 638 (`SIGMA-638.md`): that shape adopted and σ recomputed. Still the wrong sign, c4 from −37 to −50, and the
 walls' reach a is a second length the record does not fix. At one loop, no route tried from 629 to 638 gives ℓ inside
@@ -187,7 +187,7 @@ height then comes mostly from inside our plane, which is not worked out.]*
 *[Item 670 (`INSIDE-670.md`): the other side is position 2's bulk, by M's ruling, and our plane's inside is worked out.
 The light field's height is 0.32 × the swing cubed if the leak follows the bend, so ℓ now hangs mostly on the swing. If
 gravity passes through our plane, as the six copies need, ℓ is at most 6.1 μm. That goes against 276 as the record
-carries it, and waits on M.]*
+carries it, and waits on M.]* *[2027-01-02, 1100: 670 (1) is conjecture about entanglement, no ruling on places]*
 
 *[Item 671 (`SHARED-671.md`): M ruled that 276 is about the README's passage only, so gravity passes. G₅ = 1.5 Gℓ, and ℓ
 runs from 0.445 nm to 6.12 μm. Casimir's tie at 7.4 μm is now above the top. The rows were rechecked (`ROWS-671.md`): a

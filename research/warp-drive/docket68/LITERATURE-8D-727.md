@@ -171,7 +171,7 @@ directions. That is eight dimensions, and three is odd.
 
 - **2408.15821 (new)** READ (extract). Loop rules, any dimension, a ball of dust: "quantum bounces always occur in the
   collapse" [2408.15821]. The outside then has two horizons, and "the inner horizon r- is a Cauchy horizon"
-  [2408.15821]. *Mixed:* a bounce, and what M's 484 rules out.
+  [2408.15821]. *Mixed:* a bounce, and what M's 484 rules out. *[2027-01-02, 982: no bar any more; `CAUCHY-982.md`, F1]*
 - **2608.16369, Aug 2026 (new)** READ (abstract), the same up to seven dimensions: "the temperature vanishes and
   evaporation stops, leaving a remnant" [2608.16369].
 - **2508.07962 (new)** READ (abstract). A five-dimensional universe with a small closed direction, by loop rules: it

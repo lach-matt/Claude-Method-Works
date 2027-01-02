@@ -95,7 +95,7 @@ With these, no row is left marked "does not hold as worded". Some fifteen would 
 
 - About fifteen rows stand with a word or a figure to add, listed in `ROWS-684.md` and the pages after it. I haven't
   drafted those. Among them, FARs and FAR say "the coincident pair's two-sided bulk", where only our own plane's bulk
-  is meant, and B5c's ground is still your 275, which gave way at 684.
+  is meant, and B5c's ground is still your 275, which gave way at 684. *[2027-01-02, 1100: 275 stands, as conjecture]*
 - **B7's status would need a look.** It is proved in the register, on your 282. Its new phrase would rest on your 686 and
   689 as well, and by your 441 a ruling isn't a proof. B4a, B5a and B6 are proved in the register, and what their drafts
   claim is computed here.

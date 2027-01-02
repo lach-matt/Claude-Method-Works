@@ -31,6 +31,7 @@ Instruments: `lemmas/three_rows.py` (7 checks, 3 mutants) and `lemmas/b7_join.py
 **In the statement** three clauses follow: the join before the opening, where the energy is positive, and the bend. One
 more had to change with them. It said "our plane and position 2's coincide everywhere (275)", which you took back at
 684. It now says that position n's plane is its own and need not lie on ours.
+*[2027-01-02, 1100: M didn't take 275 back; it is conjecture about the entanglement of two positions]*
 
 ## 3. B7, first half: within one universe
 
@@ -68,7 +69,7 @@ in one stretch of bulk with us.]*
 
 **A caution on "no horizons".** Position n, with a gravity of its own, lies beyond a horizon of the bulk (684, 685). So
 there is a horizon between us and it. The row says that the *join* has none, and that is right: the sharing doesn't
-pass through anything.
+pass through anything. *[2027-01-02, 785: n needs no gravity apart, so it may lie in our stretch; 1079 takes it so]*
 
 ## 5. The status
 

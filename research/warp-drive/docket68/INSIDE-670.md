@@ -15,7 +15,7 @@ They are corrected here. No register row changes.
 
 *[Item 684 (`OTHERSIDE-684.md`): M takes position 2 back from the other side of our plane. On the board's reading that
 side is more of our own bulk, and this page's numbers, which are for a bulk of twice our ℓ there, have to be worked
-again for like sides.]*
+again for like sides.]* *[2027-01-02, 1100: not taken back; 670 (1) is conjecture about how two positions are entangled]*
 
 *[Item 702 (`INSIDE-702.md`): done. For like sides the inside adds nothing to the light field's height.]*
 

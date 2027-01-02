@@ -176,7 +176,7 @@ or your word, *the coin*.
 **O100, where position n is: RULED (693, 684, 685, 454, 771).** *Another crossing in our own still bulk* (641): allowed,
 with a way back, and it shares our gravity; 684 says that n *need not*. *Past a horizon of our bulk:* past the first is
 our own bulk again, past the last nothing settles it (484). *A bulk of its own:* what is left (727). There is no way
-back, and its G₅ and even gravity's sign are free.
+back, and its G₅ and even gravity's sign are free. *[2027-01-02, 785: n may lie in our stretch; 982: 484 is no bar]*
 
 **O109, five readings: RULED (746: all stay on the table; 760).** On the coin (deduced): *Empty round the mouth* (130):
 kept without lines, gone with them. *As wide as the mouth* (131, 162): since 760 open if the math asks. *Never below
@@ -215,3 +215,4 @@ the corridor is slower than light outside, works over a thousandth of a millimet
 together. So for position n the energy below nought has to come from something else. Your rule of one corridor at a time
 comes out of the math for one README. For any two positions it is still your ruling. What we need from you: where
 position n is, what a universe is when two cells share one gravity, and the words of QB and B8.
+*[2027-01-02: answered since: n may lie in our stretch (785, 1079); a universe is what its amounts are (872)]*

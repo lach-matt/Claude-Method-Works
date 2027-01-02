@@ -19,7 +19,7 @@ Tested in the 8D bulk adopted at 638. No register row rests on it, and none chan
 
 The adopted shape has an exact version with any positive offset. Our place is then a universe expanding at a steady
 rate. The bulk's one constant, 1/ℓ² + 3/a², is the same whatever that rate is. The three walls do not change either.
-Only our plane's tension does, as √(1/ℓ² + H²).
+Only our plane's tension does, as √(1/ℓ² + H²). *[2027-01-02, 1053: one constant is one case of many]*
 
 So one bulk allows every offset. If the offset is set by a constant, it is a second one, beside the bulk's curvature.
 That is what "its own" asks for.

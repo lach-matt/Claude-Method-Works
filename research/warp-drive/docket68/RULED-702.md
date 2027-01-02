@@ -181,6 +181,7 @@ proved rows rest on those 16 and kept their plain "proved". I used the same rule
   plane grows. The draft's "is not part of this row" cures it. Then eight rows are on the field, and 55 stay proved.
 - **E1us and E1xs go on it.** Our energy doesn't return from a hole that has left our plane. **B3s, B4ds and B4d lean.**
 - **B5c, M1P2xs and FARs** still name 275, which you took back at 684. Their present arguments don't use it.
+  *[2027-01-02, 1100: M didn't take 275 back; it is conjecture about the entanglement of two positions]*
 
 ## 8. How far to trust this
 

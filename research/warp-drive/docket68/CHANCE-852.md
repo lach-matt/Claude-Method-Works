@@ -12,7 +12,7 @@ smallest; largest ℓ. 441, 484, 746 hold; nothing is summed past the bulk's fac
 own. *How one side picks or reads a share: closed here.* **Words.** *g*: own gravity over ours. *Grain*: the bulk's
 least length. *Fit*: the push that keeps a sky flat; *misfit* h: how far a push is over it. *Sheet*: a plane or wall.
 *Bend*: how fast the depth factor falls off a sheet. *κ*: the bulk's one constant. *S*: a sky's own horizon, its area
-over four Planck areas; ours 3.3e122. *READ*: opened by me, or in the record.
+over four Planck areas; ours 3.3e122. *READ*: opened by me, or in the record. *[2027-01-02, 1053: one case of many]*
 
 **The answer** *(C2: rewritten after the check and M's 856)*. **M's sentence holds at both edges: each is where nothing
 can be any more.** At the weak one, and at the foot, gravity's chance fades to nought. At the strong one it stops short,
@@ -104,7 +104,7 @@ we can't give is the chance of a *universe:* print has two rules of opposite sig
 ## 5. New, on an even ruler: gravity is the lowest wave of what one constant allows
 - One constant means that the four bends, squared, add up to κ² (READ `EDGES-845.md`). So all flat universes of the bulk
   are points on a round patch, all four bends above nought. *On its rim one sheet has no push: no sheet, nothing holds
-  there.*
+  there.* *[2027-01-02, 1053: one constant is one case of many, and the board's reading of 641]*
 - **Let the wave be nought on that rim, M's sentence taken as a law. Then the lowest wave is the product of the four
   bends, and that is gravity itself; the chance is gravity squared** (exact, f11).
 - *It has the one top that EDGES has,* all four alike, and no other nought. **Per amount of gravity the chance is nought
@@ -196,6 +196,6 @@ a summit of its own. In our bulk that is one place out of eighty-one: ours, if o
 beside us, like c(n), shares it. All other places are potential ones. Each arrangement has only one such top, so other
 universes need arrangements of their own. And it is the plane that makes the top, so this can't tell us where planes are.
 *[881: this asks for c(n)'s push, gravity and sign, and not how full it is. As full as we are, it can't have been
-beside us since the start (`CHECK-881.md`, 2).]*
+beside us since the start (`CHECK-881.md`, 2).]* *[2027-01-02, 847: for a top both sides have to fall away; no likeness]*
 
 For the chance of a whole universe print has two rules, and they disagree. Nothing we have chooses between them.

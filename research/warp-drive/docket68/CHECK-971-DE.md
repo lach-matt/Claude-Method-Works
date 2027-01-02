@@ -125,7 +125,7 @@ offset: it has no ground, and M has said yes to striking it.**
 | (B) n's plane | open premises | **leans** | first half | L088; L026 fell (T) | yes: NPLANE | [M] Two planes that each keep a gravity of their own don't lie on one another. |
 | (B) energy | leans | leans | with the bend | L088 | yes: as B5a and B5pu | As B5a and B5pu. |
 | (B) bend, scale | leans | leans | with the bend | L088 | yes: as B6 | As B6 and B6'. |
-| (B) n's offset | leans | leans | with the bend | M's 275 and 276's old reading, both taken back | no | Nothing. |
+| (B) n's offset | leans | leans | with the bend | M's 275 and 276's old reading, both taken back *[2027-01-02, 1100: 275 wasn't; it is conjecture about the entanglement of two positions]* | no | Nothing. |
 | (I) N bits | leans | leans | no | L058 | no: as I1 | As I1. |
 | (I) the write | leans | leans | no | L034 | no: L034 | [EDGE] A bath of all the kinds that a hole glows in, as warm as the hole, holds it at one size and brings in as many bits as glow out. Light alone brings in one for every 1.9 to 4.0. |
 | (I) whole | leans | leans | no | L186; part of 163 | no: L186 | [TURN, EDGE] The README is held as one whole; by the laws we know it runs out in pieces; and whatever part of it ends up elsewhere, position n lacks. |

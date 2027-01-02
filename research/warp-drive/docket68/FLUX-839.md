@@ -14,7 +14,7 @@ worked again here (x17). Pairs: smallest; largest ℓ. 441, 484, 746 hold. **Kep
 (G8, or G5 where the walls stay) and one constant for it. Our plane's two sides are taken alike. **Words.** *Lines*:
 magnetic lines. *g*: their gravity over ours. *Reach*: ℓ of our plane, *a* of a wall (1.5 to 6 l5, both ends our own
 choice, `PERSPECTIVE-637.md`). *Grain*: the bulk's smallest length. *Push*: a plane's tension; it *keeps step* if it
-still fits the bulk's bend, so that the sky stays flat. *Least wall*: 729's.
+still fits the bulk's bend, so that the sky stays flat. *Least wall*: 729's. *[2027-01-02, 1053: one constant isn't M's]*
 
 **The answer.** *Yes, magnetism steers the leak, by a short rule (exact): what pushes across the depth holds gravity
 closer to the plane, and more leaks in; what pulls along the depth lets it spread, and less does.* **Of M's "stronger or

@@ -52,7 +52,7 @@ face. Shut, it owes nothing; its own lines hold it in the middle, not the depth;
 - **The first three are one number, so they always agree in a cold bulk** (exact, v9). *The fourth agrees only for a
   plane that pushes too much.* One that fits finds the depth level, one that pushes too little climbs to the top (exact,
   v9; READ `DEPTH-823.md`). *With one constant for the whole bulk every loose plane pushes too much, and sinks* (exact,
-  flat skies).
+  flat skies). *[2027-01-02, 1053: one constant is one case of many]*
 - **Where they part:** at a *warm* face clocks stop and loose things fall in, but gravity's wave piles up without end
   (exact, v12); held by nobody, it falls in. And for gravity's own wave the plane is a *pit* between two hills (v15).
 - **What makes them** (exact, v5): the clocks can have a top only where something pushes, a plane or an offset above

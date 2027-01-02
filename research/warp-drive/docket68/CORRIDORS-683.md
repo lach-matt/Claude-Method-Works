@@ -129,7 +129,7 @@ plane.
 
 - **What "a second universe" is now.** Since 670 and 671 position 2 shares our surface and our gravity, with its own
   fields and its own bulk behind. Rows M1P2xs and M1P2x still need it to have an outside of its own. The record hasn't
-  joined the two.
+  joined the two. *[2027-01-02, 684, 1100: n needn't share either; 670 (1) is conjecture about entanglement]*
 - **Where you arrive, within our universe.** This needs your definition when we come to it.
 - **Your word on the magnetic charges** (680).
 - The readings in section 2 take our plane to cut the hole through its middle, and leave out the plane's own weight.

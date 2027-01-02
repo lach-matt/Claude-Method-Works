@@ -84,7 +84,7 @@ brief one alike.
 |---|---|---|
 | 328, one light cone | P2 | kept. It closes way 4 |
 | 484, no Cauchy horizon | P2 | kept. It closes way 3 |
-| 684, 685, position n has its own gravity | P3 | kept. It closes way 5. In a bulk of its own there is no curve at all |
+| 684, 685, position n has its own gravity | P3 | kept. It closes way 5. In a bulk of its own there is no curve at all *[2027-01-02, 785: n needs no gravity apart, so way 5 isn't closed by it; 982: nor is way 3, above, by 484 (`CAUCHY-982.md`, F2)]* |
 | 676, the bulk is filled with the magnetic field | P1 | kept. A Maxwell field reads (i_k F)^2, never below nothing |
 | 694, a turned sign makes another cell | P1 | kept. The signs are the fields', and a field's null energy is a square |
 | 117, 120, null energy is never broken | P1 | kept, but for 273 |

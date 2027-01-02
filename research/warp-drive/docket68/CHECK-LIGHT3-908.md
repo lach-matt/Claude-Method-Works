@@ -93,3 +93,4 @@ trembling stays nearer. Three hopes for it fall. It can't fill the bulk: however
 endless outside to an end. It can't make the three walls: they can't hold its charge. And it can't do your magnetism's
 work, which stays as it is. It may still be a second light of the bulk. Its lines round sheets and mouths are sound in
 print, and that is the next sum. No measurement speaks for it, and none shuts it out.
+*[2027-01-02, 959: endless inward; outward every way ends at the top]*

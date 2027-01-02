@@ -82,7 +82,7 @@ stream is 1 + √3 = 2.73 times as warm as it. The size drops out: **the feed is
 - **"One place" fits, or a plane as near as the holder's** *(Q2)*. *The price of one place:* it is M's 275, given up at
   684, and asks a second kind of light. *Of both:* their sky weighs on ours for good, so it must be much colder (940),
   and 0.1 to 0.4 as full at the most (READ, `CHECK-NEAR-938.md`, 2). *The fixed way can do with a gap, if something
-  holds it.*
+  holds it.* *[2027-01-02, 1100: M didn't take 275 back; it is conjecture about the entanglement of two positions]*
 ## 5. (i) again: every way of fixed size
 | way | what stops it | a law? |
 |---|---|---|

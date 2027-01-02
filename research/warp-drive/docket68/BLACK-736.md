@@ -89,7 +89,7 @@ bridge, only a tube without end. In empty space nothing can cross this bridge: i
 | what lies inside | rows | white part |
 |---|---|---|
 | **an end** (R falls to nothing) | T01, T08, T10 to T12, T14, **T21, T22, T25**, T33 (q < 0), T39, T41, T42, T47, T48, T50, T78, T83, T85, T86 | in the past only |
-| **an inner horizon** | T02, T13, T23, T32, T46, T49, T52 to T58, T65, T66, T68, T71, T80, T81; spinning ones too | in the past, and after it. **Set aside by your 484** |
+| **an inner horizon** | T02, T13, T23, T32, T46, T49, T52 to T58, T65, T66, T68, T71, T80, T81; spinning ones too | in the past, and after it. **Set aside by your 484** *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F10, and F1 for T66]* |
 | **a bounce** (R turns, no inner horizon) | **T34, T51, T59, T61, T62, T63, T64, T69** | in the past, and **after the bounce**; in T51 and T69 a growing universe instead |
 | **a double horizon** (cold) | T03, T24, **T60** | yes, but no bridge. T60 is black from one side and white from the other |
 | no horizon, or nothing to go on to | T35 and the look-alikes; T09, T70, T76, T77 are special | see the row |

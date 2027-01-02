@@ -15,7 +15,7 @@ there is that the field has unlike signs on the two sides; the nought follows fr
 home can hold matter with a hand,* if matter feels half of its angle, and the bulk's law reads alike in a mirror. **(5)**
 *The key to everything it isn't.* Signs say «never» and count places; they give no size, strength or time. They speak to
 two of the theorem's fifteen premises: SIDES, and the half of WORLD that has our matter keep to one place (second
-reader).
+reader). *[2027-01-02, 1066: fourteen since, and SIDES is none of them; signs speak to WORLD alone]*
 ## What goes against it, strongest first
 1. **For two alike things in the four hidden ways the g is the wrong kind.** Their swap turns all four ways at once, four
    minuses make a plus ([L] `g_is_even`), and exclusion *forbids* them that wave, if their spins are alike. It leaves
@@ -156,4 +156,4 @@ nought wherever that move changes nothing. Exclusion is a theorem today; it was 
 the name stayed. You were right about the plane, too. Matter sits thickest just where the field is nought, because the
 field has unlike signs on the two sides. So the nought is no flaw, it is our address. But the g isn't the key to
 everything. It can say never, and it can count places. It can't say how big, how strong or how long. Of the theorem's
-fifteen givens, signs touch two.
+fifteen givens, signs touch two. *[2027-01-02, 1066: fourteen since, SIDES not among them]*

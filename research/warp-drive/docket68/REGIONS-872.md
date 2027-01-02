@@ -142,3 +142,5 @@ and the bulk can tell those just so finely, it's a one with some 550 to 3,700 ze
 for atoms, stars or our README. The eleven that we studied sit close together, in seven regions, and nearly all of the
 map we haven't looked at. There's nothing to ask you: by your own words every place counts, and two universes alike in
 every amount are still two.
+
+*[2027-01-02, 1053, on 1: the bulk has several constants; one is one case of many]*

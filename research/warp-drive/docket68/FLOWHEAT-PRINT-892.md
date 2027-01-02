@@ -29,7 +29,7 @@ ties the parts of an eight-directional metric to it.**
 5. **A fluid of a bulk with a taut plane in it** is worked in the smallest case only (READ, 2507.15250, 5 and 6).
 6. **That a whole has just one state is argued for closed ones,** and disputed there *(x: 2507.10649: it tells what an
    outsider can know)*. *Our four outside directions are endless (637): for them it isn't shown. By 686 the 8D is viewed
-   as a closed index, though its contents have no end (Q2).*
+   as a closed index, though its contents have no end (Q2).* *[2027-01-02, 959: endless inward only]*
 7. **The table's newest group (2026) has 28 moves;** four of its eight directions are like time (READ, 2607.08105).
 ## 1. Gravity's law from heat's law
 | road | put in | comes out | directions | how |

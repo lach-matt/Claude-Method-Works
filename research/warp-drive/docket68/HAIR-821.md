@@ -117,3 +117,5 @@ turns help: with all of them there at once, one hidden direction is left at our 
 bulk the two hairs can be born together and end together, as your corridor does. Against it: the theorem speaks of
 directions only. The whole bulk can be combed with no end at all, so it forces no corridor and limits none. It opens,
 holds and pays nothing, and no turn makes a corridor by itself.
+
+*[2027-01-02, 965, 994, on "Foot" in the head: the edge of what can ever reach us, and no end of the bulk]*

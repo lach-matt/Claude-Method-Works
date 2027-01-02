@@ -156,7 +156,7 @@ bluer by write/n (exact, [16]). So a mouth buys time only with energy, or with r
   space". Its size isn't 162's, and the bill is far over 133.
 - **Way 5 keeps the README on its cone everywhere but at the rim** (exact, 741). It is what the narrowed ruling really
   opens. *Against it:* position n sees the bad rim (484). The ball is far wider than 131's. What sets off both ends
-  together is closed here, not read.
+  together is closed here, not read. *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F4]*
 
 ## 5. The walls' numbers as a tension between two planes (E)
 - **They can't be that and still make 638's shape** (exact, [18]). What bends space at a wall is the pull *along* it

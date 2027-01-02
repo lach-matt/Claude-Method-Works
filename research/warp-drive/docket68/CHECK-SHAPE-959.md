@@ -59,7 +59,7 @@ tops the floor is never under half their pace": broken by its own 0.41. (4) "5.1
    behind a face; light over there is the bill we know.
 5. **Spin (3): right.** A bare plane's push is alike for all who drift along it. "The same W to the letter" holds for
    *holes* (READ, hep-th/0104122); a body's matter is no empty sky. A turning hole's inner face falls under 471. The ring
-   at 42,164 km is highest one way and lowest across it: a pass (c20).
+   at 42,164 km is highest one way and lowest across it: a pass (c20). *[2027-01-02, 982: 471 is no bar any more (F16)]*
 6. **The four payers (4): complete** for even skies, as told in its 4 but not in "The answer". *For uneven ones it fails
    as worded:* in a wave of gravity, all empty, one of our own metres turns up while another closes in. *Mended (new,
    exact, c19, [L] `mean_of_three`, `uneven_too`):* by the *mean* of our three metres the list is complete there too.

@@ -121,3 +121,4 @@ broken on our plane only. **B: broken in the whole bulk, by threes or more.**
   made-up worlds. The old claim that the count breaks was tested and fell. That nobody sees it break doesn't show that
   it's kept. One question only you can answer: you see the bulk as a closed index, though it has no end. Must the counts
   of all universes together come to nought? If yes, the missing half is somewhere, and c(n) fits.
+  *[2027-01-02, 959: the shape has no end inward; outward every way ends at the top]*

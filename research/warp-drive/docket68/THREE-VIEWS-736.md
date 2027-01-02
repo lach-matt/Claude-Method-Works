@@ -98,7 +98,7 @@ by one rule for all three lists, at one set of numbers for each. There are 111 s
   black hole with a bounce, and the other way round (`WORM-736.md`, 4). That is your thought in another form: one
   formula, one number, three objects.
 - **19 of the 51 black ones have an inner horizon,** which your 484 rules out for us. What counts here is only their
-  outer part.
+  outer part. *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F10]*
 
 ## 4. The order
 

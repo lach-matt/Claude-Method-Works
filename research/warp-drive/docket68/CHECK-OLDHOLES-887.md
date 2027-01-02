@@ -93,7 +93,7 @@ small ones on our plane is one sign, and print's own law, taken alone, has it th
 **Worth following:** holes born with both planes in them at 889's start, with the count's lines through them (not
 through the birth hole itself: by plain law it then gets an inner face, 484) *(889)*. *The sum of 2, the bend's sign, is
 done: it holds.* *(887)* **Surest:** the law in 1, c12, the books. **Least sure:** how much falls in; like sides
-*(887)*.
+*(887)*. *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F12]*
 ## 7. Words to change («old» → «new»; each old one stands once; lines to be wrapped anew)
 | where | words |
 |---|---|

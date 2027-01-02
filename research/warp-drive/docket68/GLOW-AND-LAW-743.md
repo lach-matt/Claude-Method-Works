@@ -21,7 +21,7 @@ a mouth's own edge. What is felt far off we call its *weight*. *Cold* means no p
 
 - **Can that law be given a way through? On paper yes. But you can write such a law for almost any shape, so it proves
   nothing.** Behind the cold mouth of the law in print there is a second outside after all, but the way there crosses an
-  edge that your 471 and 484 bar. A relative of that law has a plain way through.
+  edge that your 471 and 484 bar. A relative of that law has a plain way through. *[2027-01-02, 982: no bar now (F3)]*
 - **And there is a rule that every such law obeys** (exact, on the conditions in section 1). If gravity alone holds a
   still way open, it can weigh E, as felt from far off, on our side and on position n's, for every README, only if
   *gravity's sign is turned on position n's side*. Then nothing has to sit at the face. But ordinary things laid down
@@ -148,7 +148,7 @@ close by itself (336). Position n's trouble would stay, since it needs only the 
 | 130, no added matter | against anything at the face, unless gravity's sign is turned at n |
 | 133, exactly E | can be met on both sides only by the rule in section 1 |
 | 162, one size | a throat of one size passes no energy in sum, so n pays for the light, under these laws as well |
-| 471 and 484, no Cauchy horizons | bar the second outside of the law in print |
+| 471 and 484, no Cauchy horizons | bar the second outside of the law in print *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F3]* |
 | 551, a smallest length | fits, if it is what two things can show each other. See below |
 | 694, a turned sign makes another cell | that was the leaks' sign. Whether gravity's own sign could be turned at n is new |
 

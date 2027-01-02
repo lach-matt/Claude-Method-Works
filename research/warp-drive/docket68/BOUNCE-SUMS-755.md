@@ -32,7 +32,7 @@ horizon. *Pitch* is frequency.
    assumes; and that the surface of the turn holds together. Gravity's own ripples roughen it, by 1 to 30 parts in 100
    for each kind of ripple (estimate, A6). Down the walls it may not be one moment at all.
 6. **More lines would do harm.** On the worst count the 71,000 that 751 wants at the large mouth could bring a second
-   face before the turn. Your 484 bars that.
+   face before the turn. Your 484 bars that. *[2027-01-02, 982: 484 is no bar any more; `CAUCHY-982.md`, F11]*
 
 ## 1. What "the inside goes over as one" has to say (S1)
 | two claims in one | what it says | how it stands |

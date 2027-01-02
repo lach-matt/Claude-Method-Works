@@ -22,6 +22,7 @@ one sheet. *a* is its radius, *D* the gap, *t* a wall's thickness, a *clock* r_h
    both ways (against 276). This page can't choose between the bounce and the one face.
 4. **A joined pair lies in one bulk (deduced).** The far sides of both planes become one region. 684 and 685 say that a
    position n with its own gravity isn't in our still bulk. So a neck fits a trip within our universe better.
+   *[2027-01-02, 785: n needs no gravity apart, so it may lie in our stretch; 1079 takes it so]*
 5. **659 disagrees with itself (exact).** Section 1 there: a closed angle, all rest places one point. Section 5: the
    field holds one handedness, by a mass that is minus on one side and plus on the other. A mass with one value at each
    angle ends a full turn where it began, and then it holds as many of either hand. As written they clash (exact). *The

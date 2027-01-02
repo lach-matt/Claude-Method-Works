@@ -106,7 +106,7 @@ the device is built and tested or outside institutions bring the data. If the th
 stands at position n, where n shares its README. The givens have support, not proof.***
 *For the maps:* ***Nobody has made this trip. It is computed and theorized: worked out from fifteen things taken as
 given, by proof and by numbers. If they hold, the rest follows. It stays so until the device is built and tested, or
-outside institutions bring the data.***
+outside institutions bring the data.*** *[2027-01-02, 1066: fourteen since]*
 ## What stands
 The fifteen's supports (its 78 quotations stand; I opened five of the abstracts, and eq. 18 behind the slant); the
 counts of rows; that no one has shown one world for all fifteen; late halves beside the README; the slant; 176 bits; the

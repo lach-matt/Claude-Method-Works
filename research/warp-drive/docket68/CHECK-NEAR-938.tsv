@@ -11,7 +11,7 @@ Q09	no gap, one light: lines in and out at one ring are none, and the hold is no
 Q10	one plane whose light is nowhere nought has one light	1	exact for 675's kind of law	k07; Lean one_light
 Q11	x(n) keeps a light of its own only from this gap on (Sun's field; sky's edge)	1.7 to 2.6; 0.07 to 0.10 r	estimate	k07
 Q12	c(n) keeps one at every gap, for the strength passes nought half-way	-	exact on 675's law, 889's circle	k07; Lean two_lights
-Q13	"all along" is M's 275, taken back at 684; 126 and 127 say "while the corridor exists"	-	READ (M-RULINGS; OTHERSIDE-684, 1; BULKWAY-RECORD-722)	-
+Q13	"all along" is M's 275, taken back at 684; 126 and 127 say "while the corridor exists" *[2027-01-02, 1100: not taken back by M; conjecture about the entanglement of two positions]*	-	READ (M-RULINGS; OTHERSIDE-684, 1; BULKWAY-RECORD-722)	-
 Q14	heavy field with a second wave holds c(n)'s half plane at	0.28; 0.016 r = 23; 33 t	shape and steadiness READ (GAP-769, 4); distance computed; that it serves the one hole and c(n): deduced	k08; Lean flat_pull_steady
 Q15	how high that wave is at the least, over the first	1e-9; 8e-14	computed	k08
 Q16	left behind at that gap; both planes in a growing hole from this share of the bits on	2e-2; 7e-5 E | 3e-3; 5e-7	computed with 834's reach	k08

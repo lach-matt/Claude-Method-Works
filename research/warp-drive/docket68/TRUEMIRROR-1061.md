@@ -14,6 +14,7 @@ constant is alike, however many there are (exact; M's 1053). **(2)** *A true mir
 gravity's own half turn: w and one small closed way flipped together. In print for eight directions. **(3)** *One law in
 eight has both at once:* our plane is one whole step of an own field's lines, run through w and a small closed way (4).
 **(4)** *Nothing shows that the bulk is so.* SIDES stays a given, letter D; its support gets better, its letter doesn't.
+*[2027-01-02, 1066: SIDES is no given any more; LOADED takes like sides in]*
 ## What goes against it, strongest first
 1. **Two rests that differ are as lawful.** A plain law that keeps all that is proved for relativity and quanta has a
    plane whose hill bends by 7.1 at the rest on one side and by 1.8 on the other (exact, q01). Gravity's bend is one on
