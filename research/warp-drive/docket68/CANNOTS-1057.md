@@ -81,7 +81,8 @@ reader). Take V's part off, and the slopes' part is left. ∎
 - **What our own sky's answers give.** Our shape, 9 + 1 of 10. With our matter and (N2) nine numbers of how the bulk
   bends at our plane. *And, for one way in and like sides, the whole hill:* the pull on our plane at every distance fixes
   the pace at every depth. In print as a law on half-lines (READ, math/9906118, abstract); tried: 16 pulls gave 8 depths
-  and the hill there (k12). For four ways in nobody has shown it. *Price in 3.*
+  and the hill there (k12). For four ways in nobody has shown it. *[1059: one curve isn't enough for them, unless the
+  four are alike, or the walls have no width, or the hill is one of few numbers (`FOURREAD-1059.md`).]* *Price in 3.*
 ## 3. How many are enough?
 | for | yes/no at the least | ground |
 |---|---|---|

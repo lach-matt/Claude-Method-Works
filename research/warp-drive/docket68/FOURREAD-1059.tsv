@@ -1,0 +1,43 @@
+what	value	label	where it comes from
+S, one thin plane, one even way	2/pi^2 Int dm e^(-mr)/(m (J1^2 + Y1^2)); 1/(pi r) near, 1/(2 r^2) far	exact; r01	record 890, 996; own code to 1e-8
+far law, any number of ways, walls without width	S = (sum l_k^2)/(2 r^2)	record 996; own derivation by matched waves, before opening it; computed 2 and 4 ways	r03; a trial program, not seated
+near law, n = 1 to 4 ways	room x flat law: l1/(pi r); l1 l2/(3 pi r^2); l1 l2 l3/(3 pi^2 r^3); l1 l2 l3 l4/(10 pi^2 r^4)	exact	r02, r04, r24; last power READ hep-th/9907209, p. 4
+near law, next two steps, n ways, q = n + 2	1 + c1 (r/2) G(n/2)/G((n+1)/2) + c2 (r^2/4) G((n-1)/2)/G((n+1)/2); c1 = sqrt(pi) q e1/2, c2 = q(q-2) p2/4 + (pi q^2/4 - 2q/pi) e2; G: gamma	exact (own, second order in the walls' pushes)	r02; four ways: 1.004 of the grid at r = 0.1
+two crossing ways, 1 and 1.7, solved	S = 23.57, 7.18, 1.698, 0.6105, 0.2201, 0.0525, 0.01602, 0.00448, 0.00118 at r = 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 40	computed	a trial program, not seated; r02, r03
+four alike ways without width, solved	S = 209, 9.21, 0.810, 0.0567 at r = 0.1, 0.3, 1, 5; S r^2/2 = 0.709, 0.843, 0.934, 0.980 at r = 5, 10, 20, 40	computed, 31^4 points, 41 s	a trial program, not seated
+a way of reach l_k shows from	l2/3; l3/pi; 0.3 l4; three alike walls together 0.317 a	exact; computed	r04, r24
+walls' reach a, 638	9e-27 to 8e-25 m, so they'd show under 3e-27 to 3e-25 m; 1054's count: under 1e-15; 2e-18 m	record	CHECK-SHARE-WAYS-902, CHECK-SHELLS-1054
+four reaches from four readings	x^4 - e1 x^3 + e2 x^2 - e3 x + e4, x = 1/l; e4 = 2/(15 room), e1, e2 = (e1^2 - p2)/2, e3 = sqrt(e4^2 sum l^2 + 2 e2 e4)	exact	r05
+error of each ln reach per unit of noise, 14 distances, r 0.3 to 12	1,2,4,8: 11, 18, 13, 4; 1,1.3,1.7,2.2: 46, 47, 16, 10; 1,1.1,1.2,1.3: 1,700, 4,900, 4,800, 1,600	computed, coarse grid (21^4 and 26^4)	a trial program, not seated
+two ways, reach and width each, error per unit of noise	(1,1;2,0.5): 16, 45, 7, 59; (1,1;3,1): 13, 16, 4, 5; (1,1;1.2,1): 28, 37, 22, 29	computed	a trial program, not seated
+order by order	a_k at our place holds the newest terms as (n+2)(k-1)!(2k)!/(2(2k-1)!) x sum_i c_ik, c_ik the s^(2k) coefficient of f_i	exact; two ways to order 4, four ways to order 2 by algebra, all orders by one integral	r06
+round twin, three ways	one and only one	exact, own short proof on a theorem in print	READ 2505.23329, p. 9: 'there exists a unique q in L1(0,T)... if and only if the operator C^T ... is positive definite'
+round twin, two ways	thick 1,1: 5e-6, slope grows all the way; thick 1,3: 5e-6, e down to -0.04; thin 1,1 and 1,3: 3e-6, only if the slope falls by 2.5; 25 in 100	computed	r08; a trial program, not seated
+round twin, four ways	width 0.8 and 0.3 of l: 5e-4; 8e-4 (table's own error 3e-3)	computed	r21
+round twin, unlike ways (second reader)	three ways of strengths 1, 4, 4, paces that multiply: F'' = -1.08 at 1.30; 1, 2, 3: lawful. Two thick ways 1 and 1/10: misfit 0.072 with nothing below nought, 1e-4 with e down to -0.43; 1 and 1/3: -0.08	computed, two codes	../../lemmas/check_curve_1059.py c03, c04; a trial program, not seated
+unlike pair with the like pair's curve	reaches 1.12 and 0.872 against 1 and 1, r from 0.2 to 15	computed, 3.3e-5 at the worst	r09
+net and chain	3 x 3 net and a chain of 7: moments 0 to 12 alike	exact, fractions	r10
+drums that sound the same struck at one place	'This shows that one really can't hear the shape of a drum'	READ	1005.1839, p. 1 (the record had it: BOX-1016)
+one way fixed by weights and strengths	Borg (1946), Levinson (1949); Gel'fand-Levitan (1951)	READ	1911.09460, thm. 1.1, 1.2, p. 4; math/9910089, thm. 1.2, p. 2
+several ways, whole border	'the Dirichlet eigenvalues and Neumann boundary data ... uniquely determine the real-valued bounded potential'	READ	1911.09460, abstract
+numbers told per e-fold of distance	(2/pi^2) ln(1/noise); slope 0.2025 found, 0.2026 foretold	exact rate, computed slope	r14, r15
+numbers told, 0.1 to 10 l and 0.1 to 1000 l	noise 1e-2: 6.2, 12.5; 1e-4: 10.9, 21.6; 1e-6: 15.9, 30.9	computed	a trial program, not seated
+what one distance hears	a hold at depth s counts as arctan(2s/r)	exact, first go	r15
+inverse of such sums in print	'severely ill-posed', 'global logarithmic stability estimate'	READ	2304.08057, abstract
+machine, pace 1/cosh, 40 distances 0.1 to 30 l	table in part 3	computed on made-up curves	r11; a trial program, not seated
+machine, other stretches, noise 1e-4 | 1e-2	0.1 to 1: 0.05 to 2 | 0.3 to 0.8; 0.1 to 3: 0.05 to 6 | 0.2 to 2.3; 1 to 30: 0.2 to 60 | 0.5 to 9; 3 to 100: 0.6 to 200 | nothing	computed on made-up curves, 30 distances	a trial program, not seated
+fakes	closed flat way: chi^2 143 at 28 points; even bend and a light kind (0.3, reach 0.5): 505 at 30; two thin ways 1, 1.7: 7,469 at 30; two thick: 30,438; all refused. Ways 1 and 0.1: 48 at 30, taken for a hill	computed, noise 1 in 100	r23; a trial program, not seated
+the same light kind if something may weigh below nought	chi^2 26 at 30 points: then it passes for a hill	computed	a trial program, not seated
+four alike, fourth power: error per unit of noise	ln l 0.2 to 0.6; ln width 0.6 to 1.8; touch 28 to 43	computed	r22; a trial program, not seated
+four alike, fourth power: read back at noise 1e-4	l 1.0000(0.0000), width 0.8000(0.0001), touch 0.299(0.003) for 1, 0.8, 0.3; at 1e-2 touch is not told	computed on made-up curves	r16
+our bulk, three alike walls: error per unit of noise	width 0.8 of reach: 25, 87, 1,430; 0.25: 5, 22, 720; touch 0: 27, 97, 8,470	computed	r24; a trial program, not seated
+thin turn: hill's part of the extra pull over t/l	0.87, 0.69, 0.41, -0.04, -0.34 at r/t = 0.03, 0.1, 0.3, 1, 3; touch 0.6 against 0: 0.0035 at most	computed	r19; a trial program, not seated
+the same for our plane, t at most 1e-19 m	1.0e-10 at 0.667 nm; 6.5e-15 at 10.607 um; at 3.4e-23 m 3.5e-14	computed from the record's widths	CLOUD-972, CHECK-SHELLS-1054
+my 'width' in the program	Int (1 - F'/F'_far) ds = 0.443 t (touch 0), 0.677 t (0.3), 1.067 t (0.6)	computed	turn()
+c, bodies	2(1+k)/(2+k) for k open ways: 4/3, 3/2, 8/5, 5/3; light 1	exact; record 977 (p16)	r17
+today against a hill spread over l = 10.607 um, 1 in 100 of the extra pull	1 um: 6e6 against 0.079; 10 um: 3,000 against 0.0035; 50 um: 0.4 against 1.6e-4	record 1049; computed	a trial program, not seated
+machine, hills that turn twice (second reader)	first build, noise 0.002: 'no such hill fits' for a lawful hill; noise 0.01: 'hill', off by 5 to 9 of its told errors. Mended: read, within 2	computed on made-up curves	r25
+words: CANNOTS-1057.md	For four ways in nobody has shown it.	proposal	For four ways in one curve isn't enough, unless the four are alike, or the walls have no width, or the hill is one of few numbers (`FOURREAD-1059.md`).
+words: PARTS-1058.md	In practice every distance under ℓ would have to be weighed; none is.	proposal	In practice distances from a tenth of that stretch to three times it would have to be weighed, each to 1 in 100 of the extra pull; none is (1059).
+words: HELDWAVES-1054.md	1/r² at every distance (recalled; deduced).	proposal	1/r² at every distance (computed for one wide way, with a machine for it: 1059).
+words: BULKLAW-1047.md	the list of matter. No sum here gives them	proposal	the list of matter. No sum here gives them; gravity's pull close up gives V along the path for one wide way, for four unlike fields it doesn't (1059)

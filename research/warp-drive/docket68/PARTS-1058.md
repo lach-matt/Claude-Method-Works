@@ -79,7 +79,8 @@ the field changes with depth. Print has the last step: where the turning field i
   −6 + 7.5 cos²(Φ/√3), off by 0.0003 at the most (on a grid, 12 ℓ deep). Weights without strengths don't do it (the
   broken copy). *So M's plan is sound in one way: gravity's pull at all short distances would give the hill.* It's only
   that stretch over which the field runs, for one field and one way, with like sides; four fields that cross ask for
-  more. In practice every distance under ℓ would have to be weighed; none is. *How finely (Q, another shape, same way
+  more. In practice every distance under ℓ would have to be weighed; none is. *[1059: distances from a tenth of that
+  stretch to three times it, each to 1 in 100 of the extra pull.]* *How finely (Q, another shape, same way
   back): strengths off by 1 in 1,000 leave the pace good to 1 in 1,000 at all depths tried; they put the hill off by 1
   in
   800 of its drop near us and by 1 in 9 where clocks go at a sixth of our pace, as the pace's fall squared. The harder

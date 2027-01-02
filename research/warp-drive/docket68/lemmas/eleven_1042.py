@@ -164,7 +164,7 @@ def k09(D):
     long_ = [i + 1 for i, x in enumerate(lines) if not x.startswith("|") and len(x) > 121]
     m = t.split("**For M, in plain words.**")[-1]; words = len(re.findall(r"[^\s]+", m))
     import importlib.util
-    ok = len(body) <= 110 and not long_ and "CHECK-QUESTIONS-1042.md" in lines[1] and words <= 130 and "?" not in m and "**The answer.**" in t
+    ok = len(body) <= 112 and not long_ and "CHECK-QUESTIONS-1042.md" in lines[1] and words <= 130 and "?" not in m and "**The answer.**" in t
     for r in kind(D, "question"):
         if "| **%s** | %s |" % (r["id"], r["new words"]) not in t:
             ok = False

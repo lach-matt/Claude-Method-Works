@@ -91,7 +91,8 @@ in any shell:* make Φ N times as large and V N² times, and the small waves are
 - *With gravity* the same steps are off by about width/ℓ, 2e-10 or less.
 - **Another road needs no weight at all:** the *shape* of gravity's one wave gives the whole layout where the fields
   turn, hill and stiffness, N too (record: b04, c04): one way, Φ'² = −3(ln W)''/κ² by rulers. And that shape can be
-  heard, for sides alike, in how gravity close up departs from 1/r² at every distance (recalled; deduced).
+  heard, for sides alike, in how gravity close up departs from 1/r² at every distance (recalled; deduced). *[1059:
+  computed for one wide way with like sides; it shows only about as near as the field's turn is wide.]*
 > **M's sentence, exactly:** *the almost-held waves of one turn, with ℓ, give the hill of the field that turns there
 > along its path, if its halves are alike and nothing bounces; with the bounce known, always. Gravity's one wave gives
 > the hill of all of them by its shape.* Premises: LAW, WORLD, plain stiffness, one way at a time.

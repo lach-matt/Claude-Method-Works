@@ -186,7 +186,7 @@ the hole is bend alone (b17). What made it stood on the right side: the flash, a
 | | how much |
 |---|---|
 | the start, on one cut | 40 numbers at each spot for gravity in eight (10 in five), 2 for each turning field, 12 for light; then what is there of matter |
-| the law's own amounts | G₈, and the functions V, γ, f; the list of matter. No sum here gives them *[1057: a shape that is known, sizes and all, gives κV and κγ where the fields take a value]* |
+| the law's own amounts | G₈, and the functions V, γ, f; the list of matter. No sum here gives them *[1059: gravity's pull close up gives V along the path for one wide way with like sides; for four unlike fields it doesn't]* *[1057: a shape that is known, sizes and all, gives κV and κγ where the fields take a value]* |
 | at a place | the five of E_ab, five a side where the sides don't mirror each other (Q2); and what comes in from inward, as long as the start is known only near us |
 | how the whole hangs together | that a hole's inside opens at n is no consequence of a local law: TURN |
 | quanta | first term beside the law, before any number in front: (grain/size)⁶ in eight, (l₅/size)³ in five: 2.8e-28; 3.0e-28 at a body's hole. *753's "a sixtieth to all" across the walls goes with the walls; across a turn nobody knows, the grain isn't known* |
