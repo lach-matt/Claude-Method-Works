@@ -63,7 +63,9 @@ just where the hold asks most, and a row that pushes from below has nothing to l
 
 **Left out, by the brief:** the balance with lines that already join the hole to n. It touches what is closed.
 **For the device's list (amounts only; 1103):** with an even pull the throw has a roof as well as a floor (no. 3). With a
-pull in step with the bend the threads keep 0.35 E and not 1.06, and the grown way's 2.07 E is 1.36 (c20).
+pull in step with the bend the threads keep 0.35 E and not 1.06, and the grown way's 2.07 E is 1.36 (c20). *[2027-01-02:
+only if light is 1e9; 2e13 times as strong in the bulk as in our sheet, `CHECK-THREADS-1107.md` 3; 0.35 goes with a pull
+of just one weight, 0.43 with a fifth more.]*
 *Least sure:* the two ifs of no. 1; the links' shape in c15; that no soft field carries light's strength (995).
 
 **For M, in plain words.** You're right that gravity can turn every magnet in a chain. On the even way down to position n

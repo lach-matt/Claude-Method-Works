@@ -1,0 +1,63 @@
+claim	value (0.667 nm; 10.607 um where two stand)	label	where
+hole: radius, energy, three weights	7.0e-18; 1.8e-16 m, 1.05e19; 4.2e17 J, 4.7e28; 1.2e23 N	computed	threads_1107.py t01; the same in STICK-1077
+beats the hole spends within r of its turn at n	2e4; 5e5	computed	t01
+675's fading law: cost of a line doesn't hang on how thinly it is spread, at any room of light	no width, no draw, no push	exact on 675's law; checked in numbers	t03; TENSION-SUMS-750 section 4; LINKS-781
+pull of one line in the fog (half push)	3.1e17; 1.9e13 N, asked 1.5e11; 6.1e9	computed	t01; the same in HOLE-828
+charges whose lines fill the hole's width along our plane (two ways across)	7.1e10; 2.8e9	computed	t17; the board's own number
+the same into the depth (three ways across), light's room at 1016's roof	at least 5.4e11; 1.1e11	computed	t17
+share of a ball as wide as the hole that the threads fill, room at the roof	0.16; 0.0064	estimate (shape left out)	t04
+the same with the heavy field at strength one	3.6e-4; 1.8e-3	estimate	t04
+neighbours in that ball are apart	3.0e-4; 8.8e-4 r	computed	t04
+thread of its own width (a real filling) at the widest allowed, 6.6e-20 m: too many to fit by	1.8e11; 28 times	estimate (pull alpha hbar c/width^2, factor of order one left out)	t05
+such threads fit side by side only if thinner than	3.7e-22; 3.4e-20 m	estimate	t05
+weight of charge in the bulk so that none in a thousand snaps on the way	2,700; 23 TeV (record assumes 1,100; 9; Q2: 659 allows 5,800; 46)	estimate (factor before the exponent)	t06; 828 had 3,200; 25 for a write
+charges that stay on the hole in the end (Q2: after one beat 3e4 to 1.9e5, after a hundred 300 to 1,800, from any start)	21.8 = 1/(2 pi alpha)	computed	t02; the same in STICK-1077 (22)
+short of the count by	7e9; 2.8e8 times	computed	t02
+what 22 threads bear of one weight	4e-10; 1e-8	computed	t02
+a hole with the whole count, touching a plane where electrons are free, is empty after	3.6e-6; 9.1e-5 beats	estimate (flat-space law of pair making)	t11; STICK-1077 has 3e-6; 7e-5
+opposite threads side by side at the spacing of t04 touch after	0.03; 0.01 beats	estimate (two tubes at rest, drawn by e^-d/width)	t07
+gap that would last the time near n	37; 40 widths	estimate	t07
+a foot on a round edge runs to the spot that faces our plane, e-fold	1 beat	computed (string run in steps; feet free to slide is a premise)	t08
+lower pieces joined: length left, and pull on n's plane	the feet's own distance; nought	exact (run in steps as a check)	t09
+hill between a cut thread's own two ends	4; 0.033 TeV against 8.9e14 TeV that a pair falls	estimate	t10
+slant (sine) at which ONE thread's two ends part (Q2: with none they don't)	3e-8 to 6e-3; 5e-4 to 6e-3	estimate	t10
+the two ends of the WHOLE one-sign bundle, as wide as the hole, draw each other with	1.10 of its pull at half push, 0.55 at whole push; a quarter of it if twice as wide (Q2: that is the most, one r apart; 0.59, 0.26, 0.02 at 2, 3, 10 r)	computed for even balls; free of light's strength	t10
+charges of ANOTHER light so that the hole keeps them till the README is out	over 3,900; 31 TeV	estimate	t12
+those charges together weigh	9e-12; 7e-14 E	computed	t12
+our plane as a tube round net magnetic lines: pull a line, lines, width	4.2e19; 2.6e15 N, 1.1e9; 4.5e7, 0.77 r	computed	t13; the same in GRIP-1068
+ends' weight so that every line is cut near n in time	under 24,400; 193 TeV	estimate	t13
+ends' weight so that the tie isn't torn on the way	over 32,500; 277 TeV	estimate	t13
+ends' weight so that the hole keeps its lines at n	over 25,500; 203 TeV	estimate	t13
+way against n: gap in the exponent, whatever the factor for strong ends	28; 38	estimate	t13
+exponent at the record's ends (27,000 to 32,000; 220 to 260 TeV; Q2: 1005's third weight, 34,500; 285, lasts the way)	44 to 62; 47 to 65, asked at most 36 to break	computed	t13; CHECK-GRIP-1068, NOTLIGHT-1070
+two mouths side by side on n's plane with a heavy field that has a value everywhere	0 of 4 cases	exact count	t14; premise L056 of FIND-968-F
+finger pinched off on n's plane	only if both planes turn the same way, and every net line needs a new end	exact (Gauss in each sky)	t14; GRIP-1068 net_is_what_it_swallows
+slant at which two touching mouths would part	14.5 degrees (a quarter of the pull)	exact for that set-up	t10
+pull in weights when 1 bit in 1000 is left: lines that run through, in a plane; in the bulk; lines that end in it	x1; x0.1; x100	exact scaling (r/10, weight/100)	t15
+weight that stays for good if no end is torn out	4.4e-6; 6e-8 (record 7e-6; 1e-7)	estimate	t15; CHECK-GRIP-1068
+window in the ends' weight that gives both, hold till 1 in 1000 and let go at the last	tie 480; 4,100 times wide (380; 3,200 with the record's leftover); threads 300; 2,600	estimate	t15
+what the threads keep	0.879 E, 9.2e18; 3.7e17 J; 1.06 E if grown	exact for the set-up of 1077	t16
+if the two upper pieces join: home after; spread over up to	9.2e-19; 1.5e-14 s; 4.6e-22; 2.9e-19 s	computed	t16
+that much inside 0.94 r is a hole again	0.94 = sqrt(0.879)	exact	t16
+usual strings change partners when they cross	chance essentially one	READ	arxiv hep-th/0405229 p.2
+electric flux tubes of a gauge theory change partners	chance of order 1/N^2	READ	arxiv hep-th/0405229 p.5, p.8
+strings pass through each other above a pace that is at the most (Q2; it can be much lower)	0.97 c (type I), 0.90 c (deep type II)	READ (abstract page)	arxiv hep-th/0605084 p.1
+type I strings that meet slowly at a small angle don't change partners, they bind	a zipper	READ	arxiv hep-ph/9612350 p.1
+string and opposite string side by side	annihilate	READ	arxiv hep-th/0501031 p.15
+a filling of gathered magnetism keeps light on a plane, and electric flux tubes end on that plane	as in 676, with tubes that have a width of their own	READ	arxiv 0710.5051 p.1, p.3
+a string can break on a plane that holds the field its ends feed	yes; on a plane that lacks it, no	READ	arxiv hep-th/0312067 p.4, p.5
+(Q2) loss at a place where electrons are free goes as the square of the charge: feeding the whole count costs	0.37; 2.3e-5 E a beat, each charge climbs 3e10; 5e7 GeV	estimate	k02, k03
+(Q2) the tie's gap as a law	ln(1.75 (l/r)^1.5) = 28.1; 37.8; no lines, width or pull in it	exact on the page's two askings	k10
+(Q2) the tie holds the way and is cut at n if ends made at n weigh, beside ours, under	0.75; 0.70	estimate	k11
+(Q2) lines that only run through, leant apart: feet rest apart and pull with	the cosine of the slant	computed; feet free to slide is a premise	k13
+(Q2) share of the lines that may still hang on us while the hole is held at n	2/3 at an even pull of 3; 0.92 at 1.2 on the way and 3.6 past n	exact	k09
+(Q2) a fan parts a third of the lines from	1.09 r/slant^1.5 past n; 2,300 r at a slant of 6e-3	computed (shells), estimate	k07
+(Q2) lines start apart on our plane for that slant; by their own push	1.4e-12; 2.2e-8 m; 430; 3,700 r, too little	computed	k08
+(Q2) a straight bundle as thin as the lines themselves: its ends draw with	4; 32 pulls (roof), 218; 75 (strength one)	estimate	k06
+(Q2) stepped pull (1.2 weights, then 3.6): lines and charges	6.1e10; 2.4e9	computed	k17
+(Q2) stepped pull: ends draw with	0.44 of the upper pull, 0.15 of the lower	computed	k17
+(Q2) stepped pull: kept	0.35 E, 3.7e18; 1.5e17 J; 0.43 E if grown	computed	k16
+(Q2) stepped pull: the tie's window, if its pull stepped too (no reason known)	32,500 to 43,200; 277 to 343 TeV	estimate	k19
+(Q2) lines squeezed by what bends the bulk, light as strong there as in our sheet: pull beside the record's	3e-5; 2.5e-7	deduced, computed	k20
+(Q2) charges that would then be asked, and the weight of their field	2e15; 1e16; 6; 160 E	computed	k20
+(Q2) pressing the fourth kind's charges onto the hole	4e-8; 6e-11 E in all; each climbs 8,000; 1,600 times its own weight	computed	k15

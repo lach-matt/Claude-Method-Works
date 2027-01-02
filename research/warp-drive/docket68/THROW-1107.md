@@ -7,7 +7,8 @@ that bears the still hole. Own sums came first (not kept).
 
 *(Q2)* **Is the throw needed? Yes, something over 2q(1 − x) E, if the threads pull evenly. Next to none, if they pull
 with a hair over one weight on the way and with 1 + 2q times that past n. One law gives just that step, on two ifs: what
-squeezes the lines is what bends the bulk, and light is as strong on both sides of n. Nobody has shown either. Does our
+squeezes the lines is what bends the bulk, and light is as strong on both sides of n. Nobody has shown either. *[And a
+third, see the note in A: light far stronger in the bulk than in our sheet.]* Does our
 magnet work hold something that throws? No.** Nearly all of it has the wrong sign or none, and all the field that our
 plane bears round the hole is short by 2e7; 1e10.
 
@@ -64,6 +65,10 @@ needs another bulk constant past n (1053 allows it, 387 gives n its own push).
   plane (exact, c07). The sign is right: a bulk that bends as ours does presses on the lines from outside. Then the throw
   is e(1 − x) E for a pull e over one weight: 0.06 E for a fifth too many. *Against it:* the bulk has several constants
   (1053), so what squeezes may be a part only of what bends; and if f goes as V (675), there is no step.
+  *[2027-01-02, a third if (`CHECK-THREADS-1107.md` 3; done again by a third hand): what bends the bulk is small here.
+  Lines that it squeezes pull 3.1e-5; 2.5e-7 as hard as the record's, if light is as strong in the bulk as in our sheet.
+  Then the hold asks 2e15; 1e16 charges, whose field alone weighs 6; 160 E: no such hole. So light has to be 1e9; 2e13
+  times as strong in the bulk as in our sheet, besides the two ifs above. The 0.06 E and the 1.36 E hang on all three.]*
 - *What makes the pull grow smoothly bends the bulk as well.* A field that turns with depth and sets the pull as
   exp(L√κ·Φ) gives weights that grow by at most a^(−3L²/4) (exact, t05). No throw asks L of 3.16 at least, or 1.17 for q
   = 0.1. Print's string in five ways of space has L² = 4/3 (from memory): 0.44 E is left of the 0.59, and 0.0012 E for q

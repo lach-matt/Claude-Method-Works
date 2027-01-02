@@ -64,6 +64,15 @@ Asked on our side instead: threads from the hole to our plane that lead no charg
 hole doesn't leave by itself; that the threads break on n's plane as they run through it, and the new ends slide apart;
 that what the threads have taken up, 0.88 E, goes somewhere harmless; and that they let go at the end. *Against it:*
 nobody has seen a thread, nothing known throws the hole *[both being worked from our magnet work, 1107, 1109]*, and how often a thread breaks isn't worked.
+*[2027-01-02, both worked and second-read (`THROW-1107.md`, `THREADS-1107.md`); amounts and conditions only:]*
+- *The throw* has a floor and a roof if the threads pull alike all the way: at just 3 weights there is no room between
+  them, at 3.3 weights it is 0.67 to 0.74 E. If the pull steps up at n as n's gravity does, next to none is asked; that
+  asks light 1e9; 2e13 times as strong in the bulk as in our sheet, and two things more that nobody has shown.
+- *The hold:* threads of our own light fail at position n, for light charge is free there and empties the hole. Threads
+  of another light would do for most, if each of its charges weighs over 3,900; 31 TeV and n's plane holds it too; or
+  our plane drawn out round magnetic lines, ends over 32,500; 277 TeV, which then isn't cut at n in time.
+- *The torn ends* stay apart only if the threads reach n as a small fan, a third of them parted.
+- *What the threads keep,* 0.88 E (0.35 with the stepped pull), needs a named place where it does no harm. None is shown.
 
 ## 3. What goes against part 2, strongest first
 1. **The device is here, and the ends are asked there.** An end of ours counts as none for position n's magnetism. So

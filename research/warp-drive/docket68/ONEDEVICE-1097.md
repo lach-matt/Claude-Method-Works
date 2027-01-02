@@ -113,6 +113,9 @@ n's. (g) No harm above the narrow ways' width.
 *Least sure:* threads; chances near E₅; water's share. *Words to change:* 3 proposals in the .tsv, *(Q2)* the first
 mended in the check.
 
+*[2027-01-02, where the nine things stand now: the table in `CHECK-THREADS-1107.md` 1. In short: lines that pull come with
+676 if LIGHT8 holds; by our own light no thread holds the hole at n; torn ends are open, no longer a plain no.]*
+
 **For M, in plain words.** *(Q2)* On paper you're right on one way: the hole grows on the README, and threads from here
 come along. Then nothing has to be done at position n; it only has to be what it is. But that way needs threads, which
 nobody has seen, and a throw that nothing known gives. Your quantum computer doesn't have to lay pairs there; reading
