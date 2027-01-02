@@ -3,6 +3,8 @@
   --selftest  k01 to k14    --mutants  broken copies, each caught by its own check     (python3.11 -B, under a minute each)
 The body here is a long one, an even ellipsoid of 70 kg, 1.7 m by 0.28 m; the pages take a ball for weight and a rod for growth."""
 import csv, importlib.util, math, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import laterwords as LATER
 import numpy as np, sympy as sp
 from scipy.optimize import brentq
 HERE = os.path.dirname(os.path.abspath(__file__)); BOX = os.path.dirname(HERE)
@@ -193,7 +195,8 @@ def k14():
         if r[4] == "page": continue
         flat = lambda s: " ".join(s.replace("\u23ce", "\n").replace("\n> ", "\n").split())
         t = flat(open(DOCK + r[1], encoding="utf-8").read()); o = flat(r[3] if r[6].startswith("carried") else r[2]); n = t.count(o)
-        if n != 1: bad.append((r[0], r[1], n))
+        if n != 1 and not (r[6].startswith("carried") and LATER.stands(r[1], r[3])): bad.append((r[0], r[1], n))
+        elif n != 1: continue                                                    # changed once more since (1066)
         elif t.replace(o, flat(r[3])).count("Position n shares a README if it lies in that README's region.") > 1: bad.append((r[0], "twice"))
     a, b = (open(DOCK + p, encoding="utf-8").read() for p in ("LAW-1031.md", "OWNBODY-1037.md")); b = b.replace("3 yes, 16 open, 5 no", "3, 16, 5")
     for s in ("50.5 to 52.8 folds", "50.7 to 53.1", "57 to 59", "GRAINS", "3, 16, 5", "3, 13, 8", "50 to 53 folds"):

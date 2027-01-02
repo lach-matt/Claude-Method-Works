@@ -11,7 +11,7 @@ the register as it stood from 331 to 1017 is still there word for word.
   r05 page      the table in WARPTHEOREM.md is the one the program prints, and each row's words are those M saw
   r06 words     the statement and its opening: one text in three places; the opening is 999's, word for word
   r07 old       LEMMAS_NOW's 99 rows are as pinned, and every old word quoted in the table is there
-  r08 kept      the old sections of WARPTHEOREM.md stand as they did at 1017, but for the two notes of 1018
+  r08 kept      the old sections of WARPTHEOREM.md stand as they did at 1017, but for the two notes of 1018 and one of 1043
   r09 yes       item 1018 is in the record with M's words, and the pages say "in the register"
   r10 approved  the seven sentences beside the statement are in M's record
   r11 lean      Statement998.lean has the statement and its four neighbours, and runs clean where Lean is at hand
@@ -43,7 +43,8 @@ OLD_ROWS = "00ec4444f011848358effb9d9924daa07dad683f35c2143b47801b36cb634c0a"   
 OLD_PAGE = "221817ce39fa8903660232bd82927764545f82a9234f34ea663b43b40dcc5ae8"                     # sha256 of WARPTHEOREM.md from "as it stands (item 331)" on, notes of 1018 out
 NOTES = ("\n*[Item 1018: this section and the four after it are the record of how the theorem and its register stood from "
          "item 331 to\nitem 1017. What holds now is above.]*\n",
-         "\n*[Item 1018: the record, from item 331 to item 1017. The register now is above.]*\n")
+         "\n*[Item 1018: the record, from item 331 to item 1017. The register now is above.]*\n",
+         '  *[1043, 2027-01-02: «N bits shared, in amount» holds if n gets the glow, or as much of it as we do; it is half of that\n  if all the glow is ours (`CHECK-CHAINRUN-1043.md`).]*\n')
 
 
 def rd(name):
