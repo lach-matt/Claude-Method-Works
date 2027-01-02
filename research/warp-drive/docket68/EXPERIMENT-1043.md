@@ -46,6 +46,9 @@ too short for a hole of the theorem. They stand for parts of a large one: joins 
 | **z(n)** | twice as many neutrons | 1; 1; cores up to 1.5 times as heavy |
 | **a(n)** | should fail: two electrons to each step of a core | 1; 1 |
 | **a bare place with four ways to go** | should fail: pulls spread otherwise | – |
+*[Found in the run: gravity, and so the pace of n's clocks, is told for 2.3 and 1.2 only; 2.1, 5.1, 7.1: 2.3e-6, 2.1e-9,
+9.4e-14. 1.2 shares no clock with us.]*
+
 ## 5. What is foretold, before the run
 | | forecast | how sure |
 |---|---|---|

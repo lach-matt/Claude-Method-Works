@@ -4926,7 +4926,8 @@ helpers. A skeptic read it twice and had most of both pages rewritten.
   times R^4, over hbar c), and so did the skeptic. How much of that is shared with the other universe isn't shown.
 - **The first draft had the bounce make N shared bits by itself.** Only halves of pairs do that. A README leaves
   nothing shared behind it. The draft also read 689 the other way round without saying so. Both are out.
-- **An opening that carries only halves of pairs, before the README's,** would leave N bits shared, in amount. But the
+- **An opening that carries only halves of pairs, before the README's,** would leave N bits shared, in amount *[1043: if
+  n gets the glow, or as much of it as we do; half of that if all the glow is ours]*. But the
   pairs are then not the ones that were made, and telling which goes with which is closed. It was left at the amount.
 - **A plane that starts inside a hole of the bulk is in print since 2001.** The board read it at source. A second
   universe on the far side, with the amount shared, wasn't found in print.

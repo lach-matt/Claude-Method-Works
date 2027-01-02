@@ -153,7 +153,8 @@ together; on every cut after that last event n tells all N. 10. At n stands a th
 rest. No row gives it. *Its price is the same for all, too:* let go here, the hole passes n's plane at a turn of 1/x. At
 half our gravity that is 0.71 of light, and they touch for 2.0 beats by n's clocks, 2.8 by its own (Q2). A crossing takes
 at most some 27; 0.04 m/s off it (`BULKLAW-1047.md`). The leaving takes 4e18. So, unheld,
-they must pass each other at under c/4e18, 7e-11 m/s; and whatever stops the hole there takes up 1/x − 1 times its
+they must pass each other at under c/4e18, 7e-11 m/s *(1043: with the most lines; with the fewest 6e-16; 2e-16)*; and
+whatever stops the hole there takes up 1/x − 1 times its
 weight: 0.41, at 50 folds 5e21.
 ## 6. Order: words that every observer can share
 | word, place | what is wrong | a phrase for all |

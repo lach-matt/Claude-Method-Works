@@ -120,7 +120,7 @@ statement leans on a result of the light kind.*
 | (L)'s note, 1e-8 | as it stands | z21 |
 | GATHER | as it stands. Beside it: «Loose quarks can't be sent from afar. By electrons and positrons alone it takes three quarters of E to somewhat over nine tenths.» | exact on the lanes' law; that quarks don't run loose is measured |
 | LOADED | as it stands, and carries more: no lines, no lanes | against, 5 |
-| PAIRS, «some 2e28» | as it stands, as a least; 3 to 6e28 if electrons and positrons alone come | z16 |
+| PAIRS, «some 2e28» | as it stands, as a least; 3 to 6e28 if electrons and positrons alone come *(1043: so many with the hole itself. Borne by what comes in, no number does at the README's own size; the hole then has to grow meanwhile to 2; 1.7 times the room, or to have 2.8; 2.2 times of it from the start)* | z16 |
 | the map | thirteen sentences, below | – |
 ## Words to change
 Word for word in `CHARGEREADME-1033.tsv`, rows «words»: thirteen on the trip map (M's yes), seven on pages (board's).
