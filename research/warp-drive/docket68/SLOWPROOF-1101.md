@@ -163,3 +163,6 @@ hole rests steadily on our plane. I found no proof of that yet; only computer ru
 What the field does by its own weight squared is far smaller still, but there I have only an estimate. And it never
 comes to nought: the room always grows by a hair, and if we wait too long the hole's own glow takes more than that
 (Q2). If the magnets stand far off on one side, and not all round, count double (Q2).
+
+*[2027-01-02, after the run with a clock:]* the square terms come out at some 12 eps of the first, not 8 (estimate): the
+shear is 30 eps² where this page took 20 (`SLOWRUN-1101.md`, objection 2). They stay far under the first order.

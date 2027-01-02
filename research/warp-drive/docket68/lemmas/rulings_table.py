@@ -44,7 +44,7 @@ LETTERS = {
     "p": "derived in part",
     "n": "not derived",
     "r": "the row was re-derived without it",
-    "t": "taken back by M since; the row's present argument does not use it",
+    "t": "taken back or doubted by M since; the row's present argument does not use it",
     "q": "273, carried by row QB (computed, theorized)",
     "-": "a direction or a scope with no content of its own (dropped at 442)",
     "f": "a definition: stands as realizable, not as proved true (441 (2), 442 (1))",
@@ -58,7 +58,8 @@ OVERRULE = {
                "cones are g's null cone; that is M's M-ONE-LIGHT-CONE (328), on which C7 rests'"),
     686: ("p", "phase2 (701) has it COMPUTED by b7_join with the premise named.  JOIN-701 section 5: that our bulk is "
                "in a state that shares is M's ruling and not derived"),
-    275: ("t", "taken back at 684 as a statement about whole planes"),
+    # Until 2027-01-02 this said "taken back at 684". M doubted it there for position 2 and called it a conjecture at 1100.
+    275: ("t", "doubted at 684 for position 2; a conjecture that the bulk's definition decides (1100)"),
 }
 # The premises that are not, or not wholly, derived, on which a row can hang.
 PREMISES = {
