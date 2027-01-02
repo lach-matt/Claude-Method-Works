@@ -6,9 +6,10 @@ example; 10.607 µm. **Words.** *Room*: the area of a hole's edge, in bits. *r*:
 *Beat*: light's time over r, 2.3e-26; 5.9e-25 s. *E*: its weight, 1.05e19; 4.2e17 J.
 *The record's fields*: 2.9e23; 9.1e19 T. That is what the fewest lines that END in the hole make at its edge; here it is
 taken as an even field far off. Of a field kept up far off the record asks 1.4e23 to 2.0e23; 4e19 to 6e19 T, and that
-stretches the hole 2 to 5 times less (Q2). *[1101: those are for 2.5e28 bits; for this hole 1.6e23 to 2.4e23; 5.2e19
-to 7.5e19 T, and 1.5 to 3.1 times.]* *b*: a field's strength; b = 1.41 (1.3e28; 8.0e23 T) is the most that our
+stretches the hole 2 to 5 times less (Q2). *b*: a field's strength; b = 1.41 (1.3e28; 8.0e23 T) is the most that our
 plane bears, by the record (Q2).
+*[1101: a field kept up holds THIS hole at 1.6e23 to 2.4e23; 5.2e19 to 7.5e19 T, and stretches it 1.5 to 3.1 times less;
+the head's numbers are for 2.5e28 bits.]*
 
 **The answer.** *Yes, M is right: it is one object, and the result for its room holds for OUR hole.*
 1. **Room.** A field brought up slowly leaves the room as it was, the more nearly the slower, in any number of
