@@ -17,7 +17,7 @@ hole. *End*: the end of a magnetic line, where the line stops. Nobody has seen o
 ## 1. On our side (1052, as the warp map has it, for the first of its three ways)
 | what it must be able to do | amounts | what nobody knows |
 |---|---|---|
-| lay pairs beforehand, one half in what carries the README, the other at position n | 1.4e28 | how many the bulk's common fields hold by themselves; the rest is the device's (1079, 842) |
+| lay pairs beforehand, one half in what carries the README, the other at position n | 1.4e28 | how many the bulk's common fields hold by themselves; the rest is the device's (1079, 842). *[1097: on the grown way none is asked. Where they are, n's halves have to be at n's own place, not in the bulk beyond it (1100). A plane of known matter takes 2e-15 at the most of such a wave, up to 13.6 TeV.]* |
 | bring the hole's energy to one point of our plane, as light or as anything else that does the same | 1.06e19; 4.2e17 J, within 4.2e-18; 1.1e-16 m, all there within 4.7e-26; 1.2e-24 s, even to 1 in 100; distance times sideways speed under 2.1e-9; 5.3e-8 m² a second | what gathers it |
 | hold the hole till the README is in, and then let go, toward position n's side | 43,000 to 62,000; 8,600 to 12,400 magnetic lines across it, for 10 ms; 2 s | what keeps them there, what ends the hold on time, and what gives the side. *Or in place of the lines:* a bulk that bends within 3 to 6 nm, with our plane's two sides alike |
 | send the README in, as charge that runs along those lines | 3.5e18; 1.4e17 J by every kind of charge; 8.5e18; 2.7e17 J by electrons and muons, and then the hole has to grow to one and a half times its room | how every kind comes |
@@ -68,7 +68,8 @@ nobody has seen a thread, nothing known throws the hole, and how often a thread 
 ## 3. What goes against part 2, strongest first
 1. **The device is here, and the ends are asked there.** An end of ours counts as none for position n's magnetism. So
    either the device reaches their magnetism through what both have from the bulk (843, 844), or position n has such
-   ends by itself. No sum shows either. And nothing worked says what would set the spot, 1.7e-17; 4.2e-16 m, and the
+   ends by itself. No sum shows either. *[1097: the bulk's gravity can't bring them: its waves
+   carry no magnetic count (exact).]* And nothing worked says what would set the spot, 1.7e-17; 4.2e-16 m, and the
    moment there.
 2. Nobody has seen an end, and nothing known makes them, or parts north from south. Whoever brings one sign leaves the
    other in the same sky (exact).
@@ -79,3 +80,24 @@ nobody has seen a thread, nothing known throws the hole, and how often a thread 
    gravity, and none under 0.35 of ours. Beyond it the plane crumples, and the pull stays.
 6. How light behaves in lines so dense nobody has measured (1005).
 7. By 162 the corridor is there «at once»; this hold grows as the hole falls.
+
+## 4. Added from the math since (items 1089 to 1105)
+M, 1103: «We are not working the device at this time only building its list of notes and requirements as we complete the
+math that dictates what the device must do». *Put together from second-read pages; this part itself has one hand so far.*
+| what the math asks | amounts | from |
+|---|---|---|
+| a first hole, named by its size and not by its maker, found or made (M, 1105); at rest on our plane, without spin, with room beside what it already holds | room from 3e14; 4e16 bits, the least that one line can hold, to some 1e26 bits | 1090, 1093 |
+| it has to be fed or held from the start, for no bare hole of that size lasts | 7e-17; 9e-13 s at the lower end, 0.01; 0.3 s at a thousandth of the README's room. Other types are being worked (1104) | 1093 |
+| the field that holds it comes up slowly, so that the hole's room stays | over more than some 10 beats, 2.3e-25; 5.9e-24 s; what it adds falls as 1/N over N beats. At 10.607 µm the lines have to be there within some 9e-16 s, or a bare hole of the README's size has left (estimate) | 1089; a proof is being worked (1101) |
+| the field's job is to hold, not to open: no field that our plane bears gives the hole room worth telling | 2.7e-8; 4.3e-11 of its room at the most | 1089, 1099 |
+| it leaves our plane as it is | not ruled out that it doesn't (M, 1099). By plain light's law the fewest lines weigh 1e-9; 3e-8 of our plane's push | 1089, 1098 |
+| old ties of a found hole | none to be broken if the hole may grow: each asks a bit more room or a full pair more, at each moment. At one size (162, 163) each has to be moved to n, by a laid pair and two bits of word, or broken and n told of it by one | 1096 |
+| known bits that go in before the README, if the first hole has old ties | a hundred | 1096 |
+| full pairs with n, where pairs are asked | 1.4e28 at one size; 5.8e27 if grown to the README's own size, and 1.29 more for each old tie; none by the count if it grows past it. 1.1 times as many at 99 in 100 right, 5.2 times at 86 | 1073, 1096 |
+| pairs kept good till they are used, n's halves at n's own place | as many as lie waiting; what lies in the bulk beyond n's place doesn't count | 1096, 1100 |
+| for nothing to be done at position n: the grown way with threads | 2.07 E at the least, 2.2e19; 8.6e17 J, of it 0.71 E as motion toward n; 2.8; 2.5 E by electrons and muons. Threads that pull with 5.7e28; 1.4e23 N, break at n in time, stay apart and let go at last. *Nine things in it nobody has shown* | 1097 |
+| the values it is set to | G, measured; one number of the bulk's, its gravity or our reach ℓ, to 3 in 100, and we have only a roof; n's gravity to 8 in 100 and n's push to 10, with a tenth of throw to spare | 1097 |
+| no word and no pair sooner than gravity's own run to n | 9.2e-19; 1.5e-14 s by our clocks, n at half our gravity | 1097 |
+
+*M's notes on what kind of thing it is:* a quantum computer (842, 1096), of a new design that works on the bulk's fields,
+set to the values of the primordial leak, and with no second device (1097).
