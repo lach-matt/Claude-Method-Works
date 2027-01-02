@@ -1,0 +1,161 @@
+what	case	at 0.667 nm	at 10.607 um	unit	status	check or source
+radius	(i) least size	5.59e-27	1.4e-25	m	exact on E, room	m02
+weight as energy	(i) least size	6.67	0.265	J	exact on E, room	m02
+weight	(i) least size	7.42e-17	2.95e-18	kg	exact on E, room	m02
+room	(i) least size	7.12	7.12	bits	exact on ROOM	m02
+room over the README	(i) least size	5.09e-28	5.09e-28	1	exact on ROOM	m02
+warmth	(i) least size	5.62e+09	2.24e+08	GeV	exact	micro_1093.py --tsv
+bare glow	(i) least size	7.92e+34	1.25e+32	W	computed; kinds of known matter	m01
+slips off by our own push in	(i) least size	1.55e-31	1.94e-29	s	estimate; record 3.3e-18; 2.1e-15 m	CHECK-BEND-887
+fewest lines that hold	(i) least size	3.15e-05	6.35e-06	lines	estimate, own road	m04
+most lines the plane bears	(i) least size	1.21e-09	4.82e-11	lines	estimate	m03, m04
+stream warmth over the hole's	(i) least size	2.41	2.41	1	exact on the law of 1073	m05
+mean quantum of the stream, first moment	(i) least size	1.61e+10	6.41e+08	GeV	computed	micro_1093.py --tsv
+watts of the stream, first moment	(i) least size	4.62e+35	7.3e+32	W	computed	m08
+quanta a beat	(i) least size	3.33	3.33	1	computed	micro_1093.py --tsv
+bend's hollow over hc/2l	(i) least size	6.11e-35	1.53e-40	1	estimate	micro_1093.py --tsv
+as all dark matter: one in a cube of side	(i) least size	47	16.1	m	exact on 0.4 GeV/cm3	m11
+as all dark matter: through a square metre a year	(i) least size	6.98e+07	1.75e+09	1	exact on 230 km/s	m11
+as all dark matter: through the Earth a second	(i) least size	2.82e+14	7.09e+15	1	exact on 230 km/s	m11
+radius	(iii) one line	2e-22	2.4e-20	m	exact on E, room	m02
+weight as energy	(iii) one line	8.55e+09	7.74e+09	J	exact on E, room	m02
+weight	(iii) one line	9.51e-08	8.61e-08	kg	exact on E, room	m02
+room	(iii) one line	3.27e+14	3.55e+16	bits	exact on ROOM	m02
+room over the README	(iii) one line	2.33e-14	2.54e-12	1	exact on ROOM	m02
+warmth	(iii) one line	1.57e+05	1.31e+03	GeV	exact	micro_1093.py --tsv
+bare glow	(iii) one line	6.18e+25	4.29e+21	W	computed; kinds of known matter	m01
+bare life by known law	(iii) one line	6.92e-17	9.02e-13	s	computed	m09
+slips off by our own push in	(iii) one line	1.05e-24	1.37e-21	s	estimate; record 3.3e-18; 2.1e-15 m	CHECK-BEND-887
+fewest lines that hold	(iii) one line	1.13	1.08	lines	estimate, own road	m04
+most lines the plane bears	(iii) one line	1.55	1.41	lines	estimate	m03, m04
+share of its kinds that is fed	(iii) one line	0.205	0.199	1	computed	micro_1093.py --tsv
+stream warmth over the hole's	(iii) one line	4.45	4.51	1	exact on the law of 1073	m05
+mean quantum of the stream, first moment	(iii) one line	8.3e+05	7.01e+03	GeV	computed	micro_1093.py --tsv
+watts of the stream, first moment	(iii) one line	3.16e+26	2.17e+22	W	computed	m08
+quanta a beat	(iii) one line	1.59	1.55	1	computed	micro_1093.py --tsv
+bend's hollow over hc/2l	(iii) one line	3.6e-12	2.23e-14	1	estimate	micro_1093.py --tsv
+radius	(iv) 1e17 bits	1.35e-21	3.39e-20	m	exact on E, room	m02
+weight as energy	(iv) 1e17 bits	3.88e+11	1.54e+10	J	exact on E, room	m02
+weight	(iv) 1e17 bits	4.32e-06	1.72e-07	kg	exact on E, room	m02
+room	(iv) 1e17 bits	1e+17	1e+17	bits	exact on ROOM	m02
+room over the README	(iv) 1e17 bits	7.14e-12	7.14e-12	1	exact on ROOM	m02
+warmth	(iv) 1e17 bits	2.33e+04	927	GeV	exact	micro_1093.py --tsv
+bare glow	(iv) 1e17 bits	1.36e+24	2.15e+21	W	computed; kinds of known matter	m01
+bare life by known law	(iv) 1e17 bits	1.43e-13	3.59e-12	s	computed	m09
+slips off by our own push in	(iv) 1e17 bits	1.84e-23	2.29e-21	s	estimate; record 3.3e-18; 2.1e-15 m	CHECK-BEND-887
+fewest lines that hold	(iv) 1e17 bits	7.61	1.53	lines	estimate, own road	m04
+most lines the plane bears	(iv) 1e17 bits	70.5	2.8	lines	estimate	m03, m04
+share of its kinds that is fed	(iv) 1e17 bits	0.635	0.26	1	computed	micro_1093.py --tsv
+stream warmth over the hole's	(iv) 1e17 bits	2.84	4.03	1	exact on the law of 1073	m05
+mean quantum of the stream, first moment	(iv) 1e17 bits	7.85e+04	4.44e+03	GeV	computed	micro_1093.py --tsv
+watts of the stream, first moment	(iv) 1e17 bits	1.91e+25	1.23e+22	W	computed	m08
+quanta a beat	(iv) 1e17 bits	6.82	1.95	1	computed	micro_1093.py --tsv
+bend's hollow over hc/2l	(iv) 1e17 bits	5e-08	1.25e-13	1	estimate	micro_1093.py --tsv
+as all dark matter: one in a cube of side	(iv) 1e17 bits	1.82e+05	6.22e+04	m	exact on 0.4 GeV/cm3	m11
+as all dark matter: through a square metre a year	(iv) 1e17 bits	0.0012	0.0301	1	exact on 230 km/s	m11
+as all dark matter: through the Earth a second	(iv) 1e17 bits	4.84e+03	1.22e+05	1	exact on 230 km/s	m11
+radius	(vi) burdened, k=1	1.2e-19	1.85e-18	m	exact on E, room	m02
+weight as energy	(vi) burdened, k=1	3.07e+15	4.61e+13	J	exact on E, room	m02
+weight	(vi) burdened, k=1	0.0342	0.000513	kg	exact on E, room	m02
+room	(vi) burdened, k=1	7.04e+22	1.63e+22	bits	exact on ROOM	m02
+room over the README	(vi) burdened, k=1	5.03e-06	1.17e-06	1	exact on ROOM	m02
+warmth	(vi) burdened, k=1	262	17	GeV	exact	micro_1093.py --tsv
+bare glow	(vi) burdened, k=1	1.72e+20	5.91e+17	W	computed; kinds of known matter	m01
+bare life by known law	(vi) burdened, k=1	8.93e-06	3.85e-05	s	computed	m09
+slips off by our own push in	(vi) burdened, k=1	1.54e-20	9.26e-19	s	estimate; record 3.3e-18; 2.1e-15 m	CHECK-BEND-887
+fewest lines that hold	(vi) burdened, k=1	677	83.7	lines	estimate, own road	m04
+most lines the plane bears	(vi) burdened, k=1	5.58e+05	8.37e+03	lines	estimate	m03, m04
+share of its kinds that is fed	(vi) burdened, k=1	0.994	0.963	1	computed	micro_1093.py --tsv
+stream warmth over the hole's	(vi) burdened, k=1	2.42	2.45	1	exact on the law of 1073	m05
+mean quantum of the stream, first moment	(vi) burdened, k=1	752	49.2	GeV	computed	micro_1093.py --tsv
+watts of the stream, first moment	(vi) burdened, k=1	1.56e+23	9.18e+19	W	computed	m08
+quanta a beat	(vi) burdened, k=1	517	71.9	1	computed	micro_1093.py --tsv
+bend's hollow over hc/2l	(vi) burdened, k=1	278	6.09e-05	1	estimate	micro_1093.py --tsv
+as all dark matter: one in a cube of side	(vi) burdened, k=1	3.63e+06	8.96e+05	m	exact on 0.4 GeV/cm3	m11
+as all dark matter: through a square metre a year	(vi) burdened, k=1	1.51e-07	1.01e-05	1	exact on 230 km/s	m11
+as all dark matter: through the Earth a second	(vi) burdened, k=1	0.612	40.8	1	exact on 230 km/s	m11
+radius	(iv) 0.001 N	7e-19	1.76e-17	m	exact on E, room	m02
+weight as energy	(iv) 0.001 N	1.05e+17	4.16e+15	J	exact on E, room	m02
+weight	(iv) 0.001 N	1.16	0.0463	kg	exact on E, room	m02
+room	(iv) 0.001 N	1.4e+25	1.4e+25	bits	exact on ROOM	m02
+room over the README	(iv) 0.001 N	0.001	0.001	1	exact on ROOM	m02
+warmth	(iv) 0.001 N	44.9	1.78	GeV	exact	micro_1093.py --tsv
+bare glow	(iv) 0.001 N	4.51e+18	6.54e+15	W	computed; kinds of known matter	m01
+bare life by known law	(iv) 0.001 N	0.0112	0.318	s	computed	m09
+slips off by our own push in	(iv) 0.001 N	2.17e-19	2.71e-17	s	estimate; record 3.3e-18; 2.1e-15 m	CHECK-BEND-887
+fewest lines that hold	(iv) 0.001 N	3.95e+03	795	lines	estimate, own road	m04
+most lines the plane bears	(iv) 0.001 N	1.9e+07	7.56e+05	lines	estimate	m03, m04
+share of its kinds that is fed	(iv) 0.001 N	0.999	0.996	1	computed	micro_1093.py --tsv
+stream warmth over the hole's	(iv) 0.001 N	2.41	2.42	1	exact on the law of 1073	m05
+mean quantum of the stream, first moment	(iv) 0.001 N	129	5.12	GeV	computed	micro_1093.py --tsv
+watts of the stream, first moment	(iv) 0.001 N	2.96e+22	9.44e+18	W	computed	m08
+quanta a beat	(iv) 0.001 N	3.35e+03	675	1	computed	micro_1093.py --tsv
+bend's hollow over hc/2l	(iv) 0.001 N	1.89e+06	4.72	1	estimate	micro_1093.py --tsv
+as all dark matter: one in a cube of side	(iv) 0.001 N	1.18e+07	4.02e+06	m	exact on 0.4 GeV/cm3	m11
+as all dark matter: through a square metre a year	(iv) 0.001 N	4.44e-09	1.12e-07	1	exact on 230 km/s	m11
+as all dark matter: through the Earth a second	(iv) 0.001 N	0.018	0.452	1	exact on 230 km/s	m11
+radius	(iv) N	7e-18	1.76e-16	m	exact on E, room	m02
+weight as energy	(iv) N	1.05e+19	4.16e+17	J	exact on E, room	m02
+weight	(iv) N	116	4.63	kg	exact on E, room	m02
+room	(iv) N	1.4e+28	1.4e+28	bits	exact on ROOM	m02
+room over the README	(iv) N	1	1	1	exact on ROOM	m02
+warmth	(iv) N	4.49	0.178	GeV	exact	micro_1093.py --tsv
+bare glow	(iv) N	4.14e+16	4.55e+13	W	computed; kinds of known matter	m01
+bare life by known law	(iv) N	126	4.55e+03	s	computed	m09
+slips off by our own push in	(iv) N	6.87e-18	8.58e-16	s	estimate; record 3.3e-18; 2.1e-15 m	CHECK-BEND-887
+fewest lines that hold	(iv) N	3.95e+04	7.95e+03	lines	estimate, own road	m04
+most lines the plane bears	(iv) N	1.9e+09	7.56e+07	lines	estimate	m03, m04
+share of its kinds that is fed	(iv) N	1	1	1	computed	micro_1093.py --tsv
+stream warmth over the hole's	(iv) N	2.41	2.41	1	exact on the law of 1073	m05
+mean quantum of the stream, first moment	(iv) N	12.9	0.512	GeV	computed	micro_1093.py --tsv
+watts of the stream, first moment	(iv) N	2.96e+21	5.65e+17	W	computed	m08
+quanta a beat	(iv) N	3.35e+04	4.04e+03	1	computed	micro_1093.py --tsv
+bend's hollow over hc/2l	(iv) N	1.89e+11	4.72e+05	1	estimate	micro_1093.py --tsv
+as all dark matter: one in a cube of side	(iv) N	5.47e+07	1.87e+07	m	exact on 0.4 GeV/cm3	m11
+as all dark matter: through a square metre a year	(iv) N	4.44e-11	1.12e-09	1	exact on 230 km/s	m11
+as all dark matter: through the Earth a second	(iv) N	0.00018	0.00452	1	exact on 230 km/s	m11
+radius	(v) lightest old	3.24e-14	3.47e-13	m	exact on E, room	m02
+weight as energy	(v) lightest old	2.25e+26	1.62e+24	J	exact on E, room	m02
+weight	(v) lightest old	2.5e+09	1.8e+07	kg	exact on E, room	m02
+room	(v) lightest old	1.39e+39	1.07e+38	bits	exact on ROOM	m02
+room over the README	(v) lightest old	9.95e+10	7.66e+09	1	exact on ROOM	m02
+warmth	(v) lightest old	0.000969	9.05e-05	GeV	exact	micro_1093.py --tsv
+bare glow	(v) lightest old	2.42e+08	1.38e+06	W	computed; kinds of known matter	m01
+bare life by known law	(v) lightest old	4.64e+17	5.68e+17	s	computed	m09
+slips off by our own push in	(v) lightest old	2.17e-12	7.51e-11	s	estimate; record 3.3e-18; 2.1e-15 m	CHECK-BEND-887
+fewest lines that hold	(v) lightest old	1.83e+08	1.57e+07	lines	estimate, own road	m04
+most lines the plane bears	(v) lightest old	4.08e+16	2.94e+14	lines	estimate	m03, m04
+bend's hollow over hc/2l	(v) lightest old	4.03e+29	1.41e+22	1	estimate	micro_1093.py --tsv
+as all dark matter: one in a cube of side	(v) lightest old	1.52e+10	2.93e+09	m	exact on 0.4 GeV/cm3	m11
+as all dark matter: through a square metre a year	(v) lightest old	2.07e-18	2.88e-16	1	exact on 230 km/s	m11
+as all dark matter: through the Earth a second	(v) lightest old	8.36e-12	1.16e-09	1	exact on 230 km/s	m11
+radius	(v) dark-matter window	1.59e-12	1.83e-11	m	exact on E, room	m02
+weight as energy	(v) dark-matter window	5.39e+29	4.49e+27	J	exact on E, room	m02
+weight	(v) dark-matter window	6e+12	5e+10	kg	exact on E, room	m02
+room	(v) dark-matter window	1.64e+44	1.57e+43	bits	exact on ROOM	m02
+room over the README	(v) dark-matter window	1.17e+16	1.12e+15	1	exact on ROOM	m02
+warmth	(v) dark-matter window	1.98e-05	1.72e-06	GeV	exact	micro_1093.py --tsv
+bare glow	(v) dark-matter window	6.6e+04	498	W	computed; kinds of known matter	m01
+bare life by known law	(v) dark-matter window	4.08e+24	4.51e+24	s	computed	m09
+slips off by our own push in	(v) dark-matter window	7.43e-10	2.87e-08	s	estimate; record 3.3e-18; 2.1e-15 m	CHECK-BEND-887
+fewest lines that hold	(v) dark-matter window	8.97e+09	8.26e+08	lines	estimate, own road	m04
+most lines the plane bears	(v) dark-matter window	9.79e+19	8.16e+17	lines	estimate	m03, m04
+bend's hollow over hc/2l	(v) dark-matter window	1.14e+38	5.71e+30	1	estimate	micro_1093.py --tsv
+as all dark matter: one in a cube of side	(v) dark-matter window	2.03e+11	4.12e+10	m	exact on 0.4 GeV/cm3	m11
+as all dark matter: through a square metre a year	(v) dark-matter window	8.63e-22	1.04e-19	1	exact on 230 km/s	m11
+as all dark matter: through the Earth a second	(v) dark-matter window	3.49e-15	4.18e-13	1	exact on 230 km/s	m11
+flash of the first hole: energy	0.001 N	1.05e+17	4.16e+15	J	exact on the record's road	micro_1093.py --tsv
+flash of the first hole: within	0.001 N	4.2e-19	1.06e-17	m	exact on the record's road	micro_1093.py --tsv
+flash of the first hole: in	0.001 N	4.67e-27	1.17e-25	s	exact on the record's road	micro_1093.py --tsv
+flash of the first hole: watts	0.001 N	2.24e+43	3.55e+40	W	exact on the record's road	micro_1093.py --tsv
+lightest hole old enough by known law	(v)	2.42e+09	1.58e+07	kg	computed	m09
+its room	(v)	1.33e+39	8.85e+37	bits	computed	m09
+lightest burdened hole old enough, k=2: room	(vi)	1.1e+16	4.18e+15	bits	estimate on a guess	m09
+README's own hole with the burden: what stays in it	N	0.354	0.354	N	exact on the guess	m10
+and for	N	3.44e+21	1.22e+23	years	estimate on a guess	m10
+told at one size with N pairs, blank; old; old with its glow in hand	24 bits	0.967 ; 0.588 ; 1	the same	of all	computed, whole states	m06
+told when grown from an old start of 4 bits; with 8 to spare	24 bits	0.925 ; 0.998	the same	of all	computed, whole states	m06
+6 of 24 bits astray: n lacks; keeper of old ties learns	24 bits	6.25 ; 0.25	the same	bits	computed, whole states	m14
+what an open way of the README's width owes below nought	8(a)	4	4	E	exact, thin	m13
+spots left by two, three, four marks	9(b)	endless; 2; 1	the same	spots	computed	m12; WITNESS-949.md
+givens with a first hole that is there	5	15	15	count	own count; 14 in PREMISES-998.tsv	MICRO-1093.md, 5

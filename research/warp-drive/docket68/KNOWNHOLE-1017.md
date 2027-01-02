@@ -97,6 +97,8 @@ times the energy and without a bulk.
 | guessed: old, glows slower once it is full (READ 2512.10381, p. 22 to 24) | any from 35 g; 0.6 g, if slowed by its room | **could be it, by weight and width:** it would last 3e30; 9e31 s. Ten; 270 a day through the Earth, if all unseen matter were such (estimate) | no: full of its own, and a write would take 1.7e28 times as long |
 | looked for: old, cold, full of lines | 1.6e17; 2.6e21 kg at the least (rec) | lines can't put out so narrow a hole | it would bring its lines along |
 
+*[2027-01-02, 1093:]* the old, cold ones full of lines begin at 3e17; 4e21 kg (`HALO-854.md`, h18, and a second sum in
+`CHECK-MICRO-1093.md`), not at the 1.6e17; 2.6e21 of the table. Nothing in the verdict changes.
 *The README could fall into any of them;* it would be out with that hole's glow, at that hole's end. Nobody has seen one
 of the last three sorts.
 ## 5. The verdict
