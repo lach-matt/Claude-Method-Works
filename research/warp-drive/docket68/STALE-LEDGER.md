@@ -8,6 +8,10 @@ stale, and what stands now.
 - An entry is never a new question to M. M rules once.
 - Where an entry touches a ruling of M's, the entry says which ruling, and M may clarify it. The board does not ask
   for the ruling to be made again.
+- *[2027-01-02, item 1098:]* **From item 628 on the ledger goes on in `STALE-LEDGER-1098.tsv`, rows S41 to S286,**
+  with the same columns, a place for each quote, and a mark that says by whose word a row fell. Second reader:
+  `CHECK-LEDGER-1098.md`; `lemmas/check_ledger_1098.py` checks every quote. Two rows below are stale themselves: S34 (see
+  S150 there) and S39 (see S193 there).
 - The ledger starts at 459 (2026-10-17). Staleness found before then is recorded where it was found: in the notes
   beside superseded readings (446 (2)), in the map's folds, and in the register's history. It is not copied here.
 
