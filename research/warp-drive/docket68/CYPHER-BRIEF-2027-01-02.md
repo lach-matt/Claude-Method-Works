@@ -175,7 +175,8 @@ make more of an answer than it is, and don't make the program smaller than it is
 say whether the fault was in the program or in how the question was put.
 
 ## 8. The rules around it
-- **In the collaboration's repository the board comments and reviews only.** No push, merge or retarget. M lifted
+- *[1086: except for the program and its indexes, over which the board has complete authority.]*
+  **In the collaboration's repository the board comments and reviews only.** No push, merge or retarget. M lifted
   that for one pass each at 584 and at 599 to 601. Its own `AGENTS.md` adds: never change this repository from
   there; no merge without explicit approval; a passing check doesn't authorize a merge; tie every claim to a commit.
 - **614 holds:** verified new data goes into the program. **619 holds:** nothing unverified does.
@@ -183,7 +184,8 @@ say whether the fault was in the program or in how the question was put.
   fifteen works, the window's floor and top, the ceiling on position 2's gravity as a claim, and the graviton's term.
   **Nothing from item 631 on is in.** That is a long list by now: the fermion's offset, the step and its fields, the
   bulk as it has changed (993), the register of 1018, the theorem of 1079. Ask M before taking it up. *[1085: M lets
-  the board add what is established, proved or measured and in print; a merge there still waits for M's word.]*
+  the board add what is established. 1086: the board has complete authority and autonomy over the program and its
+  indexes, merges included; only what is proved or measured, in print, with its source opened, may be admitted.]*
 - **Our partner's model of the bulk has to match ours (874).** They were told at 993 that ours had changed.
 - No row with a Cauchy horizon goes in as a candidate (484). What is closed stays closed for the program (762).
 - `tools/cypher.py` is one of the corpus's instruments. An instrument imports a seated member and never copies one.
