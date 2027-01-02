@@ -99,7 +99,9 @@ r⁴/2**, and with pairs of mirrors only, **F₁F₂F₃F₄** as well.
 - **What would make four enough?** *Not long waves. But thinness, on one premise.* A thin sheet has k₈ v² = 9 t/ℓ (v: a
   field's value at rest), at most 1.4e-9 for our plane (h19). **If gravity's own strength is the yardstick of the higher
   powers, each two more count that much less.** Two hills with one width, push and touch then can't be told apart.
-  *Price:* the top must be as low as that, and nothing says why. I found no law that stops at four.
+  *Price:* the top must be as low as that, and nothing says why. I found no law that stops at four. *[1067: one does, in
+  four directions all told: weightless whole-turn quanta round a small closed way make just this hill, without touch,
+  between its rests. In our bulk they run in six directions at the least; then powers stop at six or eight, or never.]*
 ## 4. Tried in the equations (units: t, v; numbers, two grids)
 | what | outcome |
 |---|---|

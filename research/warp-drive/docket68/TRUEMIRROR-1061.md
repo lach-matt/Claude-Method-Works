@@ -104,7 +104,7 @@ shapes summed if their sum is taken along. *Shown in numbers:* an odd bit in the
 | layer even | no | exact | exact |
 | can the plane tear? | yes; lasts if its rim is heavy enough | no, unless the bulk has outer ends | yes, as the first |
 | can one be alone? | yes, also on a closed way | on a closed way only if going round turns left into right (q20, **[L]**); inward without end, yes | yes |
-| next plane of the same field | may run on | always turned back | may run on |
+| next plane of the same field *[1067: not straight behind, and still]* | may run on | always turned back | may run on |
 | born how (889, 896) | alone within a rim, or in pairs | never alone from nothing: with its turned twin, or others | as the first |
 - **«The lightest odd thing can't fall apart»: not in our bulk** (the board's (h)). In print it lasts where the hidden
   way has two ends (READ abstract, 0712.2455). Ours goes inward without end, so gravity's own odd waves begin at weight

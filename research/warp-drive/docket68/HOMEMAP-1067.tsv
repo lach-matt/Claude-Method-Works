@@ -1,0 +1,34 @@
+kind	what	value	how sure	where
+number	unlike rests on one ring, four waves with heights over nought (Q: round one crossing not always all: 2 of 3 for three waves a turn; 12 of 16 for four square waves that tie all angles)	size of the determinant of the four counts: 1 (home), 16 (two waves a turn each), 8 (ours home, walls two-sided), 2 (one field two-sided)	exact	h01; Lean all_home, all_two_sided, ours_home_walls_not
+number	rests of the 24 pair waves alone	2: nought for all, half a turn for all	exact	h02; Lean pairs_alone_leave_two
+number	height between two rests once a kind feels the single turn (single wave c)	2c	exact	h03
+number	waves on a ring of four ways by length squared, 0 to 8	1, 8, 24, 32, 24, 48, 96, 64, 24	exact	h04
+number	sorts of wave by which angles are tied; level places of the hill of four single waves	1, 4, 6, 4, 1; the same, 16 in all	exact	h05
+number	level places of any hill on a ring of two ways	4 at least if none is flat at its own spot, signs add to nought (30 thrown hills: 8 or more); else 3 (Q)	recalled (Morse); tried	h06
+number	box g carried by a wave n at fourth order, (sum n^4 - |n|^4/2)	single 1/2, pair 0, triple -3/2, all four -4, double single 8, (2100) 9/2. Seen from our place, heights over nought (Q): triple the wrong sign, all four the right one	exact	h07; Lean pairs_carry_no_g, singles_do
+number	rooms' depth under the ring's mean, by shells about our place	s 0.068, p 0, d 0, f 0, g 0.593, sixth 0.351, all higher -0.012	exact (Bessel functions)	h08
+number	hill near our place in 1054's letters	a = -1/2, b = 0, c = 1/24, touch 0; pair waves of height e: b = -e/4, c unmoved	exact	h09
+number	cut g: cosines of the four half angles multiplied	+ in 8 rooms, - in 8; F1 F2 F3 F4/16 near us	exact	h10; Lean eight_rooms_of_each_hand
+number	pair waves e beside single ones of height 1	home a rest if 1 + 6e > 0, our place a top if 1 - 6e > 0	exact	h11
+number	two sheets in one against root two of one (under 1 a square crossing opens)	1.414, 1.414, 1.335 at e = -0.15, 0, 0.16	computed (net of 48, some 1 in 100)	h11
+number	places; open rooms	81; 16	exact	h12; Lean places
+number	kinds of place; kinds of room	nothing alike 81; 16. Walls alike with mirrors, our side told 12; 2. All mirrored 8; 1. Home, walls unlike 16; 1. Home, walls alike 8; 1. Home, all alike 5; 1. Ours home, walls two-sided 54; 8, walls alike 20; 4	exact	h12; Lean kinds_home, regions_stay_eight, with_our_side_told
+number	the same with matter's hand told	31 (walls unlike), 15 (walls alike); rooms 8 and 8	exact	h13; Lean with_the_hand
+number	sheets along one straight way, still, flat or evenly growing sky, nothing below nought	one bend: 1; two unlike rooms in turn: 2; j bends in any order: 2j - 1	exact	h14; Lean one_sheet, two_sheets_at_most, two_sheets_can
+number	angles of four straight sheets with one bend in all sixteen rooms	six right angles, whatever the pushes	exact (crossing without a weight of its own)	h15
+number	least lean of a further sheet of the same kind along one of three like walls	70.5 degrees, 2 atan(1/root 2); any push: 35.3 (record, 947). No way out (Q): it would cross the other walls aslant, and sheets with a push of their kind cross squarely only	exact	h16
+number	hill of weightless quanta round a small way, D directions all told	sum (1 - cos n t)/n^D; for even D a polynomial of degree D; D = 4: (F^2 - pi^2)^2/48. For quanta that carry a whole turn; half-turn ones: sum (-1)^(n+1) (1 - cos n t)/n^D, kink at our place (Q)	exact	h17
+number	its powers	F^(2k) goes as eta(D - 2k): nought past k = D/2 for even D; for D = 5 the next are 1/4, -1/8, 1/4	exact	h17
+number	D in our bulk	6 at the least, 8 if the quanta run everywhere; 7 if held on one further sheet, then powers never end	deduced; record (1061) has 1/n^6 and 1/n^8	page, 3
+number	plane's own second wave over its edge	D = 4: 0.8660; D = 6: 0.9942; D = 8: 0.9997; single cosine: none; half-turn quanta: none (Q); D = 6 with weight x way = 1: 0.9977	computed (D = 4 exact)	h18
+number	numbers left beside l and a flat plane, 1054	2; 5; 13 to degree 4 (5; 12; 33 to 6, 10; 23; 68 to 8)	record	HILLSHELLS-1054.md, 3; h19
+number	numbers left, HOME, waves of total count up to 1, 2, 3	four alike 1, 3, 6; ours apart 3, 7, 14; all unlike 7, 17, 37; each angle alike both ways round (Q). 1054 without touch: 3, too (Q)	exact count	h19
+number	waves at a spot where two sheets cross, weight squared	two small ways: 0 then 3.5; one small way: no gap, step 0.69 falls to 0.14 in a box twice as wide	computed	h20
+number	walls' reach if all loops run round one small way	over 1.5e-16 m (18 times 8.5e-18); over 2.1e-13 m (1,000 times 2.1e-16)	estimate	h21; widths and hole from the record
+number	what the map lays at its 24 positions	21 ask for a room unlike ours; 2 ask another push at our crossing; 1 as it is	count from POSITIONS-1031.tsv, column 10	h22
+number	half angle of a full turn by the sine hill	-tanh: the two-sided field's own shape, so matter's ladder is the same	exact	h23
+number	half-turn kinds as the hill's maker, N1 with one charge, N2 with two	home is a rest if N1 > 6 N2/(1 - 2^(3-D)): 7 to 1 does, 6 to 1 doesn't	exact at first loop	h24
+source	1709.01080, pdf p. 25	Nvac ~ root of det QtQ minima (one wave more than angles, in a quadratic estimate)	READ	1
+source	hep-th/0301218, eq. 5, p. 1	V = -(1/R^4) sum_I (-1)^F_I (3/64 pi^6) sum_n cos(n q theta)/n^5, massless fields	READ	3
+source	2603.12590, abstract	sigma = 1 and 2 are «the well-known Sine-Gordon and phi^4 double-well models»	READ (abstract)	4
+word	all files	see CHECK-HOMEMAP-1067.tsv	second reader	takes the place of seven rows that stood here

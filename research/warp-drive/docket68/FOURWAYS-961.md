@@ -31,7 +31,7 @@ best by clocks, not by a ruler.
 | at least | 1.3 to 2.8 grains, a mark | 3.4 over the charge, a guess | 5 to 10 with a twin, a mark | where it can be trusted | 5.6, a mark | **chosen** |
 | **a longer reach needed** | not for us; × 3 with a like place along each wall | no | × 3, the same sum | no | yes | **chosen;** the × 3 is the shape's own |
 | **a further place at all** | allowed | allowed *(Q2)* | not said | allowed | yes | **chosen: no road asks for one** |
-| straight behind a wall, one constant for all the bulk | no | no | no | – | it steps | **denied** (one lemma); a leaning one is left (947) |
+| straight behind a wall, one constant for all the bulk | no | no | no | – | it steps | **denied** (one lemma); a leaning one is left (947) *[1067: only for a sheet whose push changes where it crosses; sheets with a push of their kind cross squarely alone]* |
 | one, two, a row | any, but like ones end | one like sheet each side of the top, no more | no row | free places | endless | the endless row: **chosen,** and denied by the plain law |
 | each further place weaker | yes | yes, or a twin as strong | yes | – | yes | **the shape's own,** exact |
 | **a light of its own** | no | no (675) | not said | no, three of four are ours | put in | **denied by three** |

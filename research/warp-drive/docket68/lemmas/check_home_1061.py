@@ -165,7 +165,7 @@ def c16(m=0):
         if len(r) != 7: bad.append("cells %s" % r[0]); continue
         n, f, kind, old, new, why, became = r
         if kind not in ("page", "record", "register (M's yes)", "map", "no"): bad.append("kind " + n)
-        if kind in ("page", "no") or not old: continue
+        if kind in ("page", "no") or not old or became.startswith("carried"): continue                  # since 1066 the old words are gone
         p = os.path.join(D68, f); k = read(p).count(old.replace("¦", "\t")) if os.path.exists(p) else -1; want = int(re.search(r"stands (\d+) times", why).group(1)) if "stands " in why and "times" in why else 1
         flat = lambda s: " ".join(s.replace("¦", "\t").split())
         if k != want and flat(new) in flat(read(p)): continue                                             # carried since

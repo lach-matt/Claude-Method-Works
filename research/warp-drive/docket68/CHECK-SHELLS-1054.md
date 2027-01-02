@@ -50,7 +50,7 @@ gravity
 | V: "four alike isn't ours" \| W's table and forecast | V holds; W's table is an example (1.1) |
 | V, W, Y on "each shell a field" | no clash once told apart: V speaks of parts of the hill, W of held waves, Y of own spin (5) |
 | Y, 3: "it never stops at g" \| P, 1: "those over gravity get weight" | both right: the first for free parts, the second with a pull between them, for the one case print has worked (READ, hep-th/0212181, abstract). Worked into Y |
-| V, W: fourth-power hill \| 1053's best reason for like sides, a field that comes home | **not settled.** Such a field has no two sides, its hill no shells to read and no g to speak of. The mirror that V needs is 1053's *other* reason, an even law |
+| V, W: fourth-power hill \| 1053's best reason for like sides, a field that comes home | **not settled.** Such a field has no two sides. *[1067: its hill does have shells, read from our own place: for plain cosines s and then the same one g. A p there would tell of a lopsided layer and no more (`HOMEMAP-1067.md`, 1).]* The mirror that V needs is 1053's *other* reason, an even law |
 | P: "the proved law needs an outward edge, 959 denies it" \| 806, 821, 838 | **Half right.** That law's edge lies at the end of a way *outward without end*, where clocks run ever faster. 959 denies just that. It denies no edge as such: outward each way ends at a top, and M speaks of the bulk's edge or surface (806, 821). Say: «needs a way outward that never ends» |
 ## 3. One wave of gravity, and no second (my proof; W's T1 and T2 stand beside it)
 *Premises:* one hidden way, a flat sky, Einstein's law, nothing weighs below nought, and inward the way has no end by
@@ -85,7 +85,7 @@ hill of few numbers, and can't draw one freely. One path of one field comes out,
 |---|---|---|
 | "each shell representing a field" | **half** | *No* for the hill: all four fields are in every shell. *No* for held waves: at most one a field for good. *Yes, as a law in print,* in an evenly bent bulk of five directions: pairs out of two sets of hydrogen's places are one field for each shell (k16). That bulk isn't ours |
 | "this atom might have a g shell" | **yes, on conditions** | planes that run through each other, fields that weigh like their negatives, powers under the eighth. Then just one g of 25 stands, and it makes the crossing. A g that reaches far by itself: no, by known law |
-| "the shells can give us the lay out" | **half** | *Yes as a law* for one field on one way; gravity adds the last number. *For our bulk* they give our plane's width alone, if its field has two sides; if it comes home, nothing. Gravity close up tells more, in principle |
+| "the shells can give us the lay out" | **half** | *Yes as a law* for one field on one way; gravity adds the last number. *For our bulk* they give our plane's width alone, if its field has two sides; if it comes home, nothing *[1067: nothing for one plain cosine or if matter's quanta make the hill; a wave within 6 in 1,000 of the edge if whole-turn quanta round a small way do]*. Gravity close up tells more, in principle |
 | "the quarks would be the actual fields" | **no for our quarks; open for parts** | ours are matter on our plane. Laws in print do make gravity and light pairs of parts, free ones at the end of a way outward without end, and M's bulk has none. Nothing measured shows parts |
 ## 6. 1047's open point: which hill?
 *Closed on paper:* what the hill may be made of, and how many numbers a hill of fourth power leaves; that such a hill

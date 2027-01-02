@@ -69,7 +69,8 @@ pick, not M's.)
 ## 3. A wave cut along all four, as a wave of the bulk
 - **The pattern is there, made of four.** Φ₁Φ₂Φ₃Φ₄ is nought on every sheet. Its sign over the rooms is the cut g alone,
   times +1 or −1, and that factor is 973's whole number (exact, z11, [L] `fields_sign_is_one_wave`). If our plane's field
-  comes home (660) it is an f of the three walls and no g.
+  comes home (660) it is an f of the three walls and no g. *[1067: matter that feels half its angle still carries the
+  cut g, as its hand.]*
 - **Gravity holds no such wave.** *At thin, square sheets with like sides and a flat sky no wave of gravity that is cut
   along even one sheet is held, of any weight* (new, as far as the record goes; by hand, its identity tried in numbers,
   z14). *Proof.* In a room let F = 1 + Σkz, w = F⁻⁶, φ = the wave over F⁻³, m its weight. Take X = z + c with Σkc = 1 and
