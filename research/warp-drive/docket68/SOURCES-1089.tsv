@@ -1,0 +1,20 @@
+source	how	where	what it gives
+gr-qc/0410048 (v3)	READ	printed pp. 4-7, eqs. 2.5, 3.5, 3.8, 3.12 (Q2)	exact still round hole in any number n >= 4 of directions, field lines in all of them: total area, for one weight, and warmth unchanged; for n > 4 the edge is «pancaked» (p. 6): it widens in the directions across the field's plane (Q2); no brane, no slow change
+gr-qc/0211035 (v1)	READ	p. 2	four directions: cigaret-shaped edge, area 4 pi r0^2 for any field, same warmth and entropy
+gr-qc/9805047 (v3)	READ	pp. 2, 3 (sections I, II)	slow change leaves the area: examples, and an argument by orders in the rate; asks for a theorem, doesn't prove one
+gr-qc/0106071 (v1)	READ	p. 14, eq. 49; p. 6 (n directions)	kappa times change of area = 8 pi times energy that crosses (first law as a process)
+gr-qc/0001003 (v2)	READ	pp. 2, 3, Theorem 1.1	area never shrinks, under no negative energy along light, smooth world
+gr-qc/0407050 (v2)	READ	p. 5, eq. 1.11	a slow tide heats a hole by the square of the tide's rate (four directions)
+hep-ph/0309054 (v2)	READ	p. 18 (Table 3), p. 19 (Tables 4, 5)	glow on a brane, one wide direction more: light 27.1 times that of four directions; used as a check
+2609.23187 (v1)	READ	eqs. 14-17, 23	even field inside a current loop round a tidal-charge hole: A_phi = (B/2)(r^2 + M^2 b) sin^2; same as my own form at M = 0
+0905.2730 (v1)	READ	p. 2	field round a tidal-charge hole from the Killing vectors; fails Maxwell's law there when the tidal charge isn't nought (my check)
+gr-qc/0301089 (v3)	abstract and first page	p. 1	small holes on a brane by numbers; go over into the round one in five directions; flatten as they grow
+1105.2558 (v2)	READ	pp. 1, 3	holes on a brane at small and large radius; small ones behave like the round one in five directions; steady against changes even round the axis, with the brane as a mirror (pp. 1, 2) (Q2)
+0812.0465 (v1)	READ	abstract, printed p. 19	takes its errors as a sign that no still hole on a brane exists; «cannot rigorously claim» it
+1009.5971 (v3)	READ	p. 14	five-direction hole changed by far matter: takes the change as slow, so the area stays
+2402.07574 (v2)	abstract only	-	how round holes in more directions answer still outer fields
+1012.1481, 1105.4543	opened, searched for the field only	-	weak field round the tidal-charge hole, after 0905.2730
+Hawking and Hartle 1972	from memory, not opened	-	energy flow into a hole by shape change
+field at which the weak force's carriers stir, 1.1e20 T; photon glow in four directions 3.371e-5	from memory; the first also by own sum m^2/e	-	p13; objection 4 (Q2)
+LONGHOLE-1067.md, CHECK-LONGHOLE-1067.md, lemmas/longhole_1067.py	READ (record), after own sums	parts 1, 3; q08, q09	pull asked r c^4/(8 G5); 9.6e-6; 1.5e-8
+arXiv searches	done	abs fields	magnetic + braneworld + black hole (8 hits); uniform magnetic field + brane (8); magnetized + higher dimensional + black hole (30, first 14 seen); Randall-Sundrum + static + numerical (13); tidally deformed + dimensions (5)

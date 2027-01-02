@@ -16,6 +16,8 @@ down to what a falling hole asks, too: that n's plane is near, or holds it (`GRI
    from 14.3 own radii on at the latest (two whole swells; unsteady from some 7.2 on, by the second reader's sum).
    Pulled: a round hole is drawn out too, if the pull is over r c⁴/(8G₅) to 0.14 E/r. That is **1.6e35; 2.5e32 N at each
    end, or more.** No lines that our plane bears come near it: 1e-5; 2e-8 of it at most.
+   *[2027-01-02, 1089:]* that share is for a hole uneven by 1 in 100, which lasts some 130 own beats. The evenest lasts 420
+   to 450 and drinks more lines: 3e-5; 5e-8 (estimate). So «a hundred thousand times too weak» below is some 30,000 at best.
 3. **Ends in two skies: n's part can begin at n's plane, and doesn't stay.** It is drawn off within some 80 own beats,
    1e-24; 3e-23 s. The write takes 1e22 times as long, or longer. *With the hold of 1068* it goes, too: n's lines pull
    with 5 weights at the most (plane smooth), the next piece with 2e5; 1e8. Then all is one hole, near n's plane and
