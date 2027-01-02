@@ -40,8 +40,8 @@ new given; two others need new words.
 | (i) leftover, least size | 5.6e-27; 1.4e-25 | 6.7; 0.27 J, 7.4e-17; 3.0e-18 kg | 7 | 5.6e9; 2.2e8 | by law 2 beats; for good if its glow stops | no, and no line can | too small, too light |
 | (ii) virtual, of the foam | the same | the same, *owed* | 7 | – | 1.6e-35; 4e-34 s | no | no gift: paying for it is making (i) |
 | (iii) bears one line | 2.0e-22; 2.4e-20 | 8.6e9; 7.7e9 J | 3.3e14; 3.6e16 | 1.6e5; 1,300 | 7e-17; 9e-13 s, *then its line is left on a pole (Q)* | just, by its one line | fits, can't be old |
-| *(iii c) the same gone cold (Q)* | 1.4e-26; 3.4e-25 | 40; 1.6 J, to 3 times that | 104 at the most | 0 | for good, *if no pole is lighter; ours are, 4,800; 24,000 times* | – | not in our file; too small |
-| *(iii d) cold, 2e6; 2e7 to 1e12 lines (Q)* | as (iii) up to 1e26 bits | 9e9; 8e9 J up | 3e14; 4e16 to 1e26 | 0 | 13.8e9 years, *if no pole is under 2e8 to 5e10 GeV* | lines 1e8 to 1e14 times as dense as our push | not on our plane |
+| *(iii c) the same gone cold (Q)* | 1.4e-26; 3.4e-25 *[1104: 1.2e-26; 3.0e-25]* | 40; 1.6 J, to 3 times that | 104 at the most *[1104: 21]* | 0 | for good, *if no pole is lighter; ours are, 4,800; 24,000 times* | – | not in our file; too small |
+| *(iii d) cold, 2e6; 2e7 to 1e12 lines [1104: 4e6; 4e7 to 2e12] (Q)* | as (iii) up to 1e26 bits | 9e9; 8e9 J up | 3e14; 4e16 to 1e26 | 0 | 13.8e9 years, *if no pole is under 2e8 to 5e10 GeV* | lines 1e8 to 1e14 times as dense as our push | not on our plane |
 | (iv) 1e17 bits | 1.35e-21; 3.4e-20 | 3.9e11; 1.5e10 J | 1e17 | 2.3e4; 930 | 1.4e-13; 3.6e-12 s | 8; 2 lines | fits, can't be old |
 | **(vi) burdened, k = 1** | **1.2e-19; 1.9e-18** | **34; 0.5 g** | **7e22; 1.6e22** | 260; 17 | *by the guess* 13.8e9 years | 680; 84 lines | **fits, on two guesses (Q)** |
 | (iv) 0.001 N | 7e-19; 1.8e-17 | 1.2; 0.046 kg | 1.4e25 | 45; 1.8 | 0.011; 0.32 s | 3,950; 800 lines | fits, can't be old |
@@ -56,7 +56,8 @@ new given; two others need new words.
   **(Q)** *Its fig. 1 starts them at some 7; 0.1 g, and old neutron stars allow both ends. Ours lie in the strip, up to
   some 40; 2 g, where print says that IceCube could see them glow, one a year: a test, not yet made.*
 - **(Q)** *(iii c):* the line's own field weighs as much as the hole at 2.44 least lengths (own sum; the same law as
-  HALO-854, h18). A cold hole on a plane isn't solved in print. *One with one line and lighter poles ends as a pole:*
+  HALO-854, h18). A cold hole on a plane isn't solved in print. *[1104: its edge, shape and room are: 2.13 least
+  lengths, 21 bits (0901.4236, p. 8, 9); its weight and far side aren't.]* *One with one line and lighter poles ends as a pole:*
   it «could evaporate completely, leaving in its place a nonsingular magnetic monopole» (READ hep-th/9111045, p. 1, 8).
 - **(Q)** *No other way out short of a guess:* spin goes first (READ 1906.04858, p. 1); so does electric charge (READ
   2509.12520, p. 1); a bath as warm as the hole lets it run away one way or the other, and the sky's feeds only what is

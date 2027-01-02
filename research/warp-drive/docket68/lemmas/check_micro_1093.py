@@ -73,7 +73,7 @@ def c02(bad=False):
 
 
 def c03(bad=False):
-    "one line goes cold at 2.44 least lengths, 40; 1.6 J, room 104 bits at most, if no pole is lighter"
+    "one line goes cold at 2.44 least lengths, 40; 1.6 J, room 104 bits at most, if no pole is lighter"   # 1104: 2.13 and 21 bits by the solved shape
     al = 1 if bad else AL
     r = [least(l) * (1 / (3 * PI * al))**(1 / 3) for l in ELL]
     w = [weight(l, x) for l, x in zip(ELL, r)]
@@ -100,7 +100,7 @@ def c05(bad=False):
 
 
 def c06(bad=False):
-    "cold holes of a fitting size: 1.8e6; 1.9e7 to 1e12 lines, 1e8 to 1e14 times our push; no pole under 2e8 to 5e10 GeV"
+    "cold holes of a fitting size: 1.8e6; 1.9e7 to 1e12 lines, 1e8 to 1e14 times our push; no pole under 2e8 to 5e10 GeV"   # 1104: 3.9e6; 4.1e7 to 2.2e12
     o = []
     for l, p in zip(ELL, POLE):
         for b in ((3.27e14 if l < 1e-8 else 3.55e16), 1e26):

@@ -11,7 +11,8 @@ to 5,000 times, its best hole rests on two guesses, not one, and one claim of B 
 1. **A against B, settled: the line lasts, our hole doesn't** (c03 to c07, c11; estimate where noted).
    - *General law:* a hole can't glow away a line that ends in it. It cools until the line's own field weighs as much as
      the hole. In our bulk that is at 2.44 least lengths: **1.4e-26; 3.4e-25 m, 40; 1.6 J (to 3 times that), room for 104
-     bits at the most.** There it stays for good, *if no pole is lighter than it.* B's "unless" is right.
+     bits at the most.** *[1104: 2.13 least lengths, 1.2e-26; 3.0e-25 m, 21 bits; the weight stays an estimate.]*
+     There it stays for good, *if no pole is lighter than it.* B's "unless" is right.
    - *Our file:* its poles weigh 51,700; 410 TeV, **4,800; 24,000 times less than that cold hole,** and are wider than
      it. So the hole shrinks inside the pole, glows off, and the pole is left with the line. Print has just this case: it
      "leaves behind a monopole identical to the one which had fallen in" (READ hep-th/9111045, p. 8).
@@ -22,7 +23,8 @@ to 5,000 times, its best hole rests on two guesses, not one, and one claim of B 
    - Lines that only run *through* a hole don't cool it for good: they aren't its own, and slip off as it shrinks.
 2. **"By known law nothing old is left between 7 and 1e38 bits": yes for bare ones; with lines not as a law, but still
    yes on our plane** (c02, c06, c07). Mine for bare ones: from 1.3e39; 9e37 bits. *With lines:* cold holes with 1.8e6;
-   1.9e7 to 1e12 lines have just the room that A asks (3e14; 4e16 to 1e26 bits). To be old they need that no pole weighs
+   1.9e7 to 1e12 lines *[1104: 3.9e6; 4.1e7 to 2.2e12]* have just the room that A asks (3e14; 4e16 to 1e26 bits).
+   To be old they need that no pole weighs
    under 5e10 to 2e8 GeV, 100 to 3,200 times ours, and a plane that bears lines 1e8 to 1e14 times as dense as its own
    push. Ours has neither. **With our poles a cold hole is old only from some 3e17; 4e21 kg on** (HALO-854 had this, h18;
    A didn't use it). So *no first hole is gained.* If M ever gives up the light poles, this is the place to look.
@@ -80,6 +82,7 @@ for point 7. *New here:* hep-th/9111045, hep-th/0008177 (charged holes on a plan
 A: swallowing (0.69, 0.39), THIN and HEAVY at (iii), the slip times, m06, m07, m12, the record's 0.22; 0.44. B: the
 daemons, mica, xenon, the first heat's 1/57; 1/53. Glow strengths a state are from memory; A made them anew and they
 agree. A cold hole on a plane isn't solved anywhere I looked: 2.44 is the field's weight set equal to the hole's.
+*[1104: its edge, shape and room are (0901.4236, p. 8, 9); its weight and far side aren't.]*
 ## 5. What to change elsewhere
 `MICRO-1093.tsv`: strike the three "as all dark matter" rows of (iii). `micro_1093.py`: m08, m09 "bare".
 `MICRO-PRINT-1093.tsv`, 2004.06084: add "for very many lines". The board's first thoughts at 1093 (d): "so small a *bare*

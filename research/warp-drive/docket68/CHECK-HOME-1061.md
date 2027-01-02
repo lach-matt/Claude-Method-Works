@@ -65,7 +65,7 @@ without a mirror* keeps A's sign: kinds in twos, or its half term, cure it (a15)
 ## 4. M's 1065
 **(1) Do we need sides that alike? No.** *Likeness against lines* (solved by own code, c11; it meets 1053's numbers):
 
-| b | lines | lean that they bear, the hole within half a radius of our plane | (at the very most) | a pole has to weigh, TeV | field at the edge, T |
+| b | lines | lean that they bear, the hole within half a radius of our plane | (at the very most) | a pole has to weigh, TeV | field at the edge, T *[1098: from b = 0.25 down 1.14; 1.18 times too low for these lines; right are 2.3e27; 1.4e23 · 4.5e27; 2.8e23 · 5.4e27; 3.4e23 · 7.2e27; 4.5e23 · 9.0e27; 5.7e23 · 9.9e27; 6.2e23]* |
 |---|---|---|---|---|---|
 | fewest | 52,000; 10,500 (record) | 7e-13; 1e-12 (the two ℓ alike to 1 in 7e11; 4e11) | | 180 to 230; 4 to 5 | 2e23; 6e19 |
 | 0.25 | 4.9e8; 2.0e7 | 0.008 | 0.01 | 16,000; 130 | 2.0e27; 1.2e23 |

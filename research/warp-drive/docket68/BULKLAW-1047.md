@@ -40,14 +40,14 @@ Signs − + … +, one time among the eight; x⁰ = ct; A, B: the eight; a, b: a
     (a) THE LEAST CASE, just what WORLD says: in and out is wide, the other hidden ways are narrow beside the hole.
     (A1) R_AB = κ₅ (T_AB − T G_AB/3) + (2/3) Λ₅ G_AB               15 parts, 1/m²;  T = 0 near us but on our place
     (A2) [K_ab] = −κ₅ (S_ab − S h_ab/3) ,  S_ab = −σ h_ab + t_ab    the step of the place's bend, 1/m
-    (A3) D^b S_ab = −[T_as] ,   S^ab ⟨K_ab⟩ = [T_ss]                what leaves it; how the place itself moves
+    (A3) D^b S_ab = −[T_as] ,   S^ab ⟨K_ab⟩ = [T_ss]                what leaves it; how the place itself moves *[1098: here "− [Λ₅]/κ₅", the step of the constant, was missing; 87-88 have it in words]*
     (A4) light and matter on our place run on h_ab                  one light speed c by its own metre and clock (814)
     (A5) ∫ W² ds < ∞                                                "gravity still reaches far"; W: pace
 
     (b) ALL EIGHT, turning fields in place of walls
     (B1) R_AB = κ₈ [ γ_IJ ∂_AΦ^I ∂_BΦ^J + V G_AB/3 + f (F_AC F_B^C − F² G_AB/12) + M_AB − M G_AB/6 ]    36 parts
     (B2) ∇·∇Φ^I + Γ^I_JK ∂Φ^J·∂Φ^K = γ^IJ ∂/∂Φ^J [ V + f F²/4 + what matter's rest weight takes from Φ ]
-    (B3) ∇_A (f F^AB) = −j^B ,   ∇_[A F_BC] = 0 but where a magnetic line ends
+    (B3) ∇_A (f F^AB) = −j^B ,   ∇_[A F_BC] = 0 but where a magnetic line ends *[1098: 649's field and 676's filling have lines of their own, B2′ and B3′ in `LAWS-NOW-1098.md`]*
     (B4) what is let go: U·∇U = 0, with charge (q/mc) F·U ;  a crowd: M_AB = ∫ p_A p_B n, n carried along unchanged
     (B5) start: (R_AB − R G_AB/2) N^B = κ₈ T_AB N^B on one cut, any cut: 8 sums;  for (B3): one sum, two with poles
     (B6) ∫ W² √g⊥ d⁴y < ∞                                            the room, with W = 1 at our place, m⁴
