@@ -60,6 +60,8 @@ to 5,000 times, its best hole rests on two guesses, not one, and one claim of B 
   holds the old ties then learns nothing (1e-16 in c09). *M's law stands beside it:* what is tied elsewhere can't be tied
   to n. It is the new room that is tied to n. For an old hole of some 0.01 N and more M is right in full: break, or pay
   the room. *That the README comes out at n stays as much a given as before.*
+  *[2027-01-02, by `CHECK-TIES-1096.md`: «right in full» from 0.01 N on is too much for a hole that grows; there leaving the
+  ties costs 0.004 E. It holds for one kept at one size.]*
 - **The burdened hole's law: yes** (c10). READ 2402.14069, p. 3, eq. 6: life = S^(1+n) r; with n = 1 and one wide
   direction more that is weight^3.5, and 2603.15764, p. 4, eq. 17a, has the same. Mine: 27; 0.4 g; A 34; 0.5. README's
   own hole: 0.354 N left for 6e21; 1.5e23 years (A 3e21; 1e23). And "the same guess stops it half way": yes (1, 5).

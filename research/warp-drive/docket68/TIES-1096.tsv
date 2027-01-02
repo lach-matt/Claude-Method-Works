@@ -1,0 +1,47 @@
+# TIES-1096: numbers of TIES-1096.md. Pairs: l = 0.667 nm; 10.607 um. N = 1.4e28 bits, E = 1.05e19; 4.17e17 J. Every kind of charge unless said (Q2): corrected by the second reader, CHECK-TIES-1096.md; rows 11 and 23 fell.
+n	what	value	status	check or source
+1	old ties at most, hole of the least size	7.1 (5e-28 N)	computed, given ROOM; good to a factor at that size	k01
+2	the same, least hole with one magnetic line	3.3e14; 3.6e16 (2.3e-14; 2.5e-12 N)	computed from the record's widths 2.0e-22; 2.4e-20 m (GROW-940)	k01
+3	the same, room 0.001 N; N	1.4e25; 1.4e28	exact, given ROOM	k01
+4	full pairs for a bit of room, at most; all likeness	1; 2 bits	exact	k08
+5	README bits that n can use	max(0, min(N, h + p - g - s)) at each moment	exact on counts, Page's model (Q2: at each moment, never under none)	k02; c01 c05
+6	README bits at the other place by itself	0, whatever s	exact	k03
+7	stream that makes up any s by growing; glow; room at the end	3.0 times as warm; N/3; s + 4/3 N	exact on 1073's law	k04
+8	n lacks if old ties stand where the plan had blank room	s bits	exact on 1073's law	k05
+9	rest that may lack when just full at 1.4e28 steps; with 100 bits over	under 94 bits; 0.02 bit	bound	k12
+10	all energy, old ties left: s = 0.001; 0.1; 1 N	1.362; 1.403; 1.854 E, of which to be brought 1.352; 1.188; 0.854 (Q2)	computed	check_ties_1096.py --table
+12	the same with a blank start	1.362; 1.365; 1.543 E	computed	--table
+13	the same with the old ties moved to n	1.362; 1.323; 1.33 E (Q2)	computed	check_ties_1096.py --table
+14	a bit of room more at the end	0.68 E/N: 5.1e-10; 2.0e-11 J	computed	k09
+15	pairs to end at the README's own size, s = 0; 0.001; 0.1 N	0.4142; 0.4155; 0.5454 N	exact on 1073's law	k11
+16	largest s that this can carry	1 - 1/root 3 = 0.4226 N	exact on 1073's law	k11
+17	with N pairs: stream; room at the end	root 3 = 1.73 times as warm; s + 0.577 N	exact on 1073's law	k11
+18	kept at one size, equally warm stream: each old tie	costs n one bit, and no pairs make it up, unless the hole has room for N + s (Q2)	exact count; states	k11 k15; c11
+19	worth of an old tie to n: left; ended; ended and told (1 bit of word); moved	-1; -1; 0; +1 bit of room, at most (Q2)	that the first two are alike is exact; the amounts are Page's model	k06 k07; c04
+20	noise to end a tie; to end all likeness	1 bit; 2 bits a pair	exact	k08; quant-ph/0410091
+21	least energy to end 1.4e28 ties, one bit each	3.7e5 J at 2.725 K; 2/3 E at the hole's own warmth	computed	k09
+22	least to move a tie	1 fresh pair, 2 bits of word, the old other half in hand	exact (tight case)	k10; quant-ph/0003070
+24	a full pair a bit: trace of the README without n's halves	none, even with hole, glow and old halves	exact	k14
+25	doublings from arrays and good qubits to N	80.1 (11,000 atoms); 80.9 (6,100 qubits); 86.9 (94 coded)	computed	k16
+26	pairs a second for N in 10 ms; 2 s	1.4e30; 7e27	computed	--table
+27	pairs a second for 0.414 N in 1073's write, 1.4 to 2.0 ms; 0.12 to 0.4 s	2.9e30 to 4.1e30; 1.4e28 to 4.8e28	estimate (the write's length is that without pairs)	--table
+28	poor pairs for one full one, 99; 86; 73 in 100 right	1.11; 5.2; none	computed, hashing rule, even faults	--table; quant-ph/9604024
+# sources
+src	what for	how read
+quant-ph/9907047	a full tie can't be shared	READ p. 1, 2
+gr-qc/9305007	the lesser part lacks under half a unit	READ p. 1
+quant-ph/0410091	noise that ends a tie, all likeness	READ p. 1
+quant-ph/0302031	acts on one side that end every tie	READ p. 1, 2, 4
+quant-ph/9807077	ties don't grow by one-sided acts and word	READ p. 1
+quant-ph/0003070	one pair and d^2 signals at the least resources	READ p. 1, 2, 5
+quant-ph/9604024	1 - S full pairs out of a poor one; word one way	READ p. 1, 29
+1207.3123	old hole: half given off; its edge in doubt	READ p. 4, 5
+1306.0533	the edge of an old hole hangs on what is done with the glow	READ p. 4, 9, 44
+2606.02715	11,000 atoms in one array (June 2026); the largest I found	READ p. 1, 2
+2403.12021	6,100 atoms shown as qubits, 12.6 s	READ p. 1
+2602.22211	94 coded qubits that flag errors, 48 in the two-level code (February 2026)	READ p. 1
+2611.30150	546 pairs a second between stores over 20 km, 69(6) and 71(6) in 100 (November 2026)	READ p. 1, 4
+1707.01339	1,203 km, 1.1 a second, 0.869; source 5.9e6 a second	READ p. 3, 4
+2504.05660	two stores over 420 km of fibre, concurrence 0.046(22)	READ p. 5
+2107.07756	names a source of 2.2e9 counts a second for each mW	READ p. 1, 2, 5
+leftovers that hold more than their face has room for	objection 3	memory
