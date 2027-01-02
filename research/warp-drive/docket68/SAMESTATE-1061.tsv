@@ -1,0 +1,47 @@
+what	value	how sure	check or source
+**kind: sum** law along one way, n flat ways: 6 F k^2 - 12 a k^4 = -V at rest (n = 4); same road for n = 7	–	exact	a01
+sixteen rooms of four planes that cross, thirty laws of thrown numbers	alike to 5e-13	exact (rounding)	a02
+full turn, all amounts uneven, five directions: bend; strength; longer term; join at the middle	0.251280980719; 1.028149; 0.016659 on both sides; 2e-11	computed	a03
+the same in all eight	0.131016221098; 1.029148; 0.017088 on both sides; 5e-12	computed	a03
+laws with all numbers thrown: planes found, each with like bends	6 of 12; the search lost its way in the others: no verdict	computed	a04
+hill + b theta: lean at b = 0.02; 0.01	0.0801; 0.0403; 6(k1^2 - k2^2) = 2 pi b	computed	a05
+filling tied on, (0.1 theta)^2/2: lean	0.121	computed	a05
+home with the filling a step off: unlike by	2 pi u (q + u theta + pi u)	exact, [L]	a06; READ 0811.1989 p. 2
+angle home, another field on the other sheet: unlike by	2e in the hill |z^2 - e^(i theta)|^2 + e Re z	exact, [L]	a07
+outside any layer the clocks' slope is a mirror image about the push's middle	–	exact	a08
+far bend added up from the push, against the near one	differs by 7e-15 (0.2541730759836)	computed	a09
+the same with the turn counted, b = 0.02: near, far	0.2762; 0.2352, as the rule to 9e-15	computed	a09
+where the straight parts cross; the push's middle	0.013682433; 0.013682433	computed	a09
+energy of a sheet shifted by x through the hole, in 4 pi s r^3	0 x^2 - x^4/15; lines + (2/5)(b^2/2) x^2	exact, closed road: u = x/R solves the small shift	a10
+rest for the hole in a layer with lopsidedness g	w^2 (1 + 0.63 g^(2/3)) < 5S/4	exact in form; layers taken one by one	a11
+thickness allowed bare at 0.667 nm: g = 0; 0.41; 1	7.4e-22; 6.4e-22; 5.8e-22 m (2.5e28 bits)	computed	a12
+lines needed at 10.607 um: g = 0; 0.41; 1	10,500; 12,200; 13,400	computed	a12
+lopsidedness of 1 - cos + a sin 2 theta at a = 0; 0.1; 0.2; 0.3; 0.45	0; 0.26; 0.38; 0.41; 0.40	computed, no gravity	a13
+the same with a second hollow nearly as deep	5.0; 7.2	computed	a13
+one field's sign, matter of 16 parts, one field	a name	exact	a14
+one field's sign of two, 16 parts	with a mirror only	exact	a14
+one field's sign of four, 32 parts	with a mirror, or with charge turned over	exact; charge is new beside 1056	a14, [L] never_one_alone
+quanta's sign at a full turn, matter tied by cos(theta/2)	(-1)^(kinds x number); cured by kinds in twos or theta/2 x number	exact on finite sums	a15
+theta F^4 for lines along our own four directions	nought; with the hidden four filled: E.B x filling	exact	a16
+largest counter a bare hole bears, a turn	2.9e-24 of the hill's height (659's hill, t = 1.8e-22 m)	estimate	a17
+nearest even weight in the depth	44.0 l (0.667 nm); 39.2 l (10.607 um)	estimate	a18
+one-sided wave beside an even plane	lawful	exact	a19
+tear: B for p directions in the sheet	p = 3: 16 pi mu^3/3 s^2; p = 4: 27 pi^2 mu^4/2 s^3	exact for thin rims	a20; READ hep-ph/9209210 eq. 3.13 (pdf p. 14)
+tries in our sky's whole past	e^441	estimate	a20
+least scale of the thread for none in that time	1.10 of the push's scale: 1,470 TeV; 11.6 TeV; 0.86 if it tears in all eight	estimate	a20
+law from eleven directions on three ways of radius a: B	3.2e5 (t/L)^6 (a/L)^18	estimate	a21
+**kind: source** eight-way law with epsilon rho F F	eq. 1.3, pdf p. 4	READ	hep-th/9508177
+angle and filling	«compensated by the shift», pdf p. 2	READ	0811.1989
+theta times light's count and a filling	eq. 7.5, pdf p. 58; (n, m) to (n + m, m), p. 21	READ	2012.00009
+inner evenness beside gravity; mirror's planes	pdf p. 5; p. 16; ends of the bulk p. 29	READ	2212.00039
+planes tear by holes with strings round them	pdf p. 3; sums p. 14	READ	hep-ph/9209210
+no symmetries beside gravity, sheets have guards	pdf p. 2	READ (a conjecture there)	1011.5120
+no parity anomaly in eleven directions, low energy	abstract	READ abstract	1908.09916
+couplings that come home but for a count	pdf p. 4 to 6	READ, pages only; not leaned on	1905.09315
+WORD	SIDES-1053.md	bare, by under 1e-4 r, 8e-22 m (k26).	bare, by under 1e-4 r, 8e-22 m (k26). *[1061: the same thickness also pushes the hole off, (4/5) w²/r². So for a plain hill a plane with unlike halves has to be up to a seventh thinner than an even one]*
+WORD	SIDES-1053.md	field unseen |	field unseen *[1061: with gravity and quanta counted in it stays exact. Matter's hand asks that a mirror, or charge, turns with it, unless matter can run round a small closed way. It can tear, unless it is the mirror]* |
+WORD	CHECK-SIDES-1053.md	Then amounts differ	*[1061: nothing known forces such a tie in, but the law from eleven directions has one; a sheet in the layer that takes the step undoes it.]* Then amounts differ
+WORD	NUCLEUS-973.md	whether the heavy field has one place of rest or two (L041, L078: dropped)	whether the heavy field has one place of rest or two (L041, L078: dropped) *[1061: beside gravity two places that a built-in rule makes alike are one place with two names]*
+**kind: second reader** the eight-way law of hep-th/9508177	its own term ties the angle to a filling, if the four-index field stands along our own four directions: step 2 c f a turn	exact	CHECK-HOME-1061, c07
+quanta's count, one to three mirrors; four	nought; nought for matter without charge and for hands with partners of opposite charge, open for the weak force's	exact	CHECK-HOME-1061, c04, c05
+push of a layer, any number of directions	(1/3) x (the tide's square summed along the sheet) x (x^3 + 3 w^2 x + g w^3); 4/15 in five, 35/48 in eight	exact, solved by numbers too	CHECK-HOME-1061, c02, c03

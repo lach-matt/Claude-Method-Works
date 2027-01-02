@@ -28,7 +28,9 @@ more
    constant step. The page's way 1 had this for one constant alone.
 3. **A full turn has a counter-case in print.** Tied to a filling, a field that is an angle comes home with the filling
 a
-   step off: «the variation of φ is compensated by the shift q → q − µφ₀» (READ, 0811.1989, p. 2). Then amounts differ
+   step off: «the variation of φ is compensated by the shift q → q − µφ₀» (READ, 0811.1989, p. 2). *[1061: nothing known
+   forces such a tie in, but the law from eleven directions has one; a sheet in the layer that takes the step undoes
+   it.]* Then amounts differ
    (**[L]** `home_but_a_step_off`). So «comes home» has to mean with everything that is tied to it.
 4. **A filling takes from the bend; it doesn't add** (exact, k16). An even filling weighs above nought, just as its own
    source has it (hep-th/0105091, p. 8: a step of the standing energy). So the page's second pair is e = 6.5 and a

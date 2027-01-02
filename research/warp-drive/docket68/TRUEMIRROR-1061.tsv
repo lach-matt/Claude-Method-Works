@@ -1,0 +1,58 @@
+check or kind	what	value	how sure	part of the page
+q01	hill's bend at the two rests of a law that the theorem allows	7.1 (64/9); 1.8 (16/9)	exact	against 1
+q02	half turn in (w, y): determinant; square on half-turn things	+1; -1	exact	2
+q03	name change and the theorem's map together keep the plane; neither alone	yes; no	exact; [L] crt_and_name, crt_alone	1
+q04	four sheets: parts; held; phase under each of four mirrors	32; 2, one hand; one and the same, -i or +i	exact	3
+q05	fields flipped by a mirror that keeps charge; that turns charge	1 or 3; 0, 2 or 4	exact; [L] which_mirrors	3, 5
+q06	one step of lines and two sheets: parts; held	16; 2, one hand	exact	4
+q07	rows of an endless list that go through nought for good in a full turn; any finite list that comes home	1; 0	exact; [L] one_level, home_holds_none	4
+q08	sums that have to be nought in eight, left less right	q^5, q^3, q; none from gravity alone	exact; [L] pairs_cancel	3
+q09	turn of the measure for one held hand with phase i, on the five-sphere with opposite points one	1/16, two roads	exact	3
+q10	count that would ask for sixteens with four true mirrors	always even, so it falls	computed; by a second road too (CHECK-HOME-1061, c05)	3
+q11	a weight left alone by 0, 1, 2, 3, 4 true mirrors, charge kept	yes, yes, yes, yes, no	exact	3
+second reader	a weight that pairs hands of opposite charge, or matter without charge, left alone by all four	yes	exact (CHECK-HOME-1061, c04)	3
+second reader	lines that hold the hole in this law's layer at 10.607 um; the record's plane	30,300; 10,400	estimate (CHECK-HOME-1061, c06)	4
+second reader	the field that ends the own field's reach counts the turn unless it comes home with one turn more	(n - t)^2	exact (CHECK-HOME-1061, c08)	4
+q12	odd means: even law and measure; odd law; odd measure	0, 0; -0.029, -0.067; 0.131, 0.180	computed	3
+q13	first loop in eight, number before M^8 ln M^2	1/(48 (4 pi)^4) = 8.4e-7	exact	3
+q14	hill of a loop angle by two roads; print's number in five	agree to 1e-6; 3/(64 pi^6)	exact; print hep-th/0301218, eq. 5	4
+q15	push over 8 f sqrt(V0)	1.012	computed	4
+q16	lean: c3; most e at 0.667 nm, bare; 10.607 um	2.22; 0.8; bare nothing holds it, even or not	estimate (second reader: the thickness pushes, too)	4
+q17	hole in a plane whose history has 3; 7 directions	16 pi mu^3/(3 sg^2); 2.204e5 mu^7/sg^6	exact; first in print, hep-ph/9209210, eq. 3.13	1, 5
+q18	small way y at strength 0.69	2.5e-22 m; 3.2e-20 m	estimate, one charged kind of 8 parts	4
+q18	thickness; matter's width	5.1e-22, 2.5e-22 m; 6.4e-20, 3.2e-20 m	estimate	4
+q18	own field's wave; matter's next step	388 TeV, 4,900 TeV; 3.1 TeV, 39 TeV	estimate	forecast
+q18	strength allowed: matter kept within 4e-20 m, plane outlasts our sky	0.0008 to 0.69; 0.51 to 0.69	estimate	4
+q18	small way in grains	1,400; 4,600	estimate	4
+q19	an odd thing goes off by two odd or even waves of gravity	24 s (388 TeV, 0.667 nm); 1.3e7 years (5 TeV, 0.667 nm); 1.6 years (3.1 TeV, 10.607 um); 4,000 years (1 TeV, 10.607 um)	estimate	5
+q20	planes between mirrored states on a closed way	even number; odd if going round turns left into right	exact; [L] sign	5
+q21	values that cost nothing, 16 charges, rank 2, 10, 18; 32 charges	5, 21, 37; 7	exact from shapes recalled; [L] free_values	2
+q22	two sides with mirrored values; with other values	alike; unlike	exact	2
+q23	sum a_n cos(n t + d_n) after a full turn; under a mirror	same; same only if each d_n is 0 or pi	exact; [L] full_turn	4
+q24	far-reaching own field between charges of one, over gravity between two nucleons	2.7e22 (at strength 0.3)	estimate	against 4
+record	sides to 1 in 7e11; layer's lean 1e-4 r, 8e-22 m; a filling a step off; price of small wormholes about 10	SIDES-1053.md, CHECK-SIDES-1053.md, LAW-879.md	record	against 2; 4
+letter	SIDES by the rule of GIVENS-1044.md, 1	D; best C: unchanged	judged, one hand	6
+READ	2311.09978, p. 3	«provably a symmetry of any relativistic quantum field theory»	opened; stands there	1, 2, 4, 5
+READ	2311.09978, p. 3	«quite plausible»	opened; stands there	1, 2, 4, 5
+READ	1910.14039, p. 2	«leaves the boundary conditions invariant»	opened; stands there	1, 2, 4, 5
+READ	1810.05338, p. 3	«No global symmetries can exist in a theory of quantum gravity»	opened; stands there	1, 2, 4, 5
+READ	1810.05338, p. 6	«Any global symmetry in the bulk of AdS/CFT would be inconsistent»	opened; stands there	1, 2, 4, 5
+READ	1810.05338, p. 110	«rather surprising if there were such global symmetries»	opened; stands there	1, 2, 4, 5
+READ	hep-th/9205011, p. 3	«provided simply that the theory exists, no explicit breaking of the symmetry is possible, perturbatively or non-perturbatively»	opened; stands there	1, 2, 4, 5
+READ	hep-th/9205011, p. 4	«it must be a (proper) Lorentz transformation in that theory»	opened; stands there	1, 2, 4, 5
+READ	hep-ph/9205202, p. 4	«should be preserved by all quantum gravitation»	opened; stands there	1, 2, 4, 5
+READ	2212.00039, p. 16	«a mathematical contradiction»	opened; stands there	1, 2, 4, 5
+READ	2212.00039, p. 29	«dynamically turn into a pair of end-of-the-world branes»	opened; stands there	1, 2, 4, 5
+READ	2212.00039, p. 11	«nucleate a loop of string inside a domain wall»	opened; stands there	1, 2, 4, 5
+READ	2212.00039, p. 2	«CP, on the other hand, is a possible symmetry given the field content, which is observed to be violated»	opened; stands there	1, 2, 4, 5
+READ	hep-ph/9209210, p. 14	«a spherical hole bounded by the string world sheet»	opened; stands there	1, 2, 4, 5
+READ	2008.11729, p. 9	«as a circle compactification of a (d + 1)-dimensional theory»	opened; stands there	1, 2, 4, 5
+READ	2008.11729, p. 9	«This shows that parity is gauged in this theory»	opened; stands there	1, 2, 4, 5
+READ	2008.11729, p. 11	«transform as charge conjugation under either»	opened; stands there	1, 2, 4, 5
+READ	2008.11729, p. 6	«2, 10, 18»	opened; stands there	1, 2, 4, 5
+READ	1908.09916, p. 2	«there is no time-reversal anomaly in M-theory»	opened; stands there	1, 2, 4, 5
+READ	1908.09916, p. 3	«the problem of setting the quantum integrand remains open»	opened; stands there	1, 2, 4, 5
+READ	1605.02391, p. 1	«showing the consistency of the path integral of an M-theory membrane on a possibly unorientable worldvolume»	opened; stands there	1, 2, 4, 5
+READ	1808.00009, p. 44	«must be a multiple of sixteen»	opened; stands there	1, 2, 4, 5
+READ	hep-th/0301218, p. 2	«nentially suppressed»	opened; stands there	1, 2, 4, 5
+READ	0712.2455, p. 1	«lightest KK particle (LKP) is stable»	opened; stands there	1, 2, 4, 5

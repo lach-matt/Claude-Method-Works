@@ -36,7 +36,9 @@ yes
 6. **Clash K and Z, on like sides.** K: any share along the g, and our sides are unlike. Z: with a g in the hill they
    stay alike. Both hold, of two things: *room for room* they differ, *as wholes* they don't, for our plane's mirror and
    one wall's together change nothing (c06, **[L]** `two_mirrors`). The hole is far wider than the walls' reach, so it
-   meets the wholes. What parts those is the p across our plane alone (**[L]** `sides_as_wholes`). So SIDES is a matter
+   meets the wholes. What parts those is the p across our plane alone *[1065: told of the rooms' energies. In the hill's
+   shells an f does it as well, and with gravity counted a d and another way's p together]* (**[L]** `sides_as_wholes`).
+   So SIDES is a matter
    of the p, and the g bears on it less than K says. K's work list stands: the mirror law is the tool, not the g.
 7. **Clash P and K, which givens signs touch.** P: one, SIDES. But P's own part 3 gives a sign as the reason why matter
    keeps to our plane, and that is half of WORLD. So two; K's table has both.

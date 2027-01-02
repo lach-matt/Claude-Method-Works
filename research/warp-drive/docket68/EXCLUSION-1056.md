@@ -111,6 +111,7 @@ nought, and highest where the field rises through it (exact). Width: 1/âˆš(tie Ã
   like sides for the hole, and a hand for matter.
 - **The price, exact:** if matter's law comes home *unturned* with the field, as many of either hand are held, net none
   ([L] `home_holds_none`). It has to come home turned. With one field that is a mere name; with four it takes a mirror
+  *[1061: or all charges turned over]*
   (p19). So the full turn, too, asks for a law that reads alike in a mirror. If cosine *and* sine are felt, matter
   doubles, both hands come, and the sine gives both weight (p14).
 - *The whole number:* turns count on, 1, 2, 3. **Matter's hand doesn't:** next sheets have unlike hands ([L]).

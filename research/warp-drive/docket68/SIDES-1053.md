@@ -19,7 +19,8 @@ bare hole also asks that gravity's longer term agrees, and its strength, if that
 deeper than some 0.06 ℓ needn't be alike;** what moves or weighs there counts by what of it arrives (2). And with some
 2e9 lines nothing has to be closely alike, if both sides fall off inward.
 ## What goes against it, strongest first
-1. **No way is derived.** Each reason leans on a law or a field that nobody has seen. SIDES stays a given.
+1. **No way is derived.** Each reason leans on a law or a field that nobody has seen. SIDES stays a given. *[1065: or
+none at all: the given on magnetic lines can take the likeness in (`CHECK-HOME-1061.md`, 4)]*
 2. **A trade is luck:** a chance of some 1e-12 for the bend, 1e-10 for the strength, 1 in 90 for a longer term of natural
    size (ways 5 to 8, 10 in the .tsv).
 3. **Two of the demands are new:** strength (k04, k07) and longer term (k05, k07). Two hands have them now. That a plane
@@ -46,7 +47,9 @@ layer, and what it hands to the fields and the filling. With sides free, from on
 - **What hangs on a field that doesn't jump at our plane is alike there by itself** (exact, **[L]**), the other ways'
   width too, for eight directions have one measure. So only three things can part the sides beside our plane: slopes,
   what hangs on the heavy field's two values, and what came in from the depth. *What is our plane's own lies on both
-  sides.* Only a lopsided layer would part them: bare, by under 1e-4 r, 8e-22 m (k26).
+  sides.* Only a lopsided layer would part them: bare, by under 1e-4 r, 8e-22 m (k26). *[1061: the thickness itself
+  pushes the hole off, too, so for a plain hill a plane with unlike halves has to be up to a seventh thinner than an
+  even one (`SAMESTATE-1061.md`, 3)]*
 ## 2. What the hole feels of it
 *Force in units of 4π × push × r², x: how far off the middle, in r. The plane solved outright round the hole (k02,
 k03):*
@@ -109,7 +112,7 @@ With our plane's push one constant does.
 | way | holds with several constants? | leans on | against it |
 |---|---|---|---|
 | **no step at all:** one bulk in one state, and our plane carries nothing that makes a constant step | yes, any number | one law | M's 660: a field makes our plane. Then it's one of the next two |
-| **full turn** (659): the heavy field is an angle and comes home | yes, any number, each like its twin | the field; one law; nothing let in from the depth; no filling tied to it | field unseen |
+| **full turn** (659): the heavy field is an angle and comes home | yes, any number, each like its twin | the field; one law; nothing let in from the depth; no filling tied to it | field unseen *[1061: with gravity and quanta counted in it stays exact. Matter's hand asks that a mirror, or charge, turns with it, unless matter can run round a small closed way. It can tear, unless the mirror turns with it]* |
 | **turned over, law even** (660, 694) | yes; signs differ, sizes don't | the same and an even law; print takes it as «necessary to choose W odd» (READ, hep-th/9909134, p. 9) | 4 above |
 | **a mirror, or our plane as the bulk's end** | yes | the law | M: both sides are bulk, gravity passes (670, 671) |
 | two places of rest of equal height | yes | a principle (READ abstract, hep-ph/9511371) | like heights aren't like bends unless strengths agree |
