@@ -96,7 +96,8 @@ For each outside direction the four are one arrow, the same for whoever moves on
 | the sharing by itself | none on the mean: no energy goes over | known |
 
 *Strength* (weak field): mixed over the weight's own is 3/2 × speed in five dimensions, 6/5 in eight (k33).
-### (b) M's trip (830 to 850: one hole that both planes run into; pairs: smallest; largest ℓ)
+### (b) M's trip (830 to 850: one hole that both planes run into; pairs: smallest; largest ℓ) *[1069: the trip with
+planes apart is in `HOLD36-1069.md`, 1]*
 | when | on | at the hole; one radius off |
 |---|---|---|
 | held | none in the law; both planes lean in: outward × depth, shape only | 0.24 to 0.50; 0.02 (estimate) |

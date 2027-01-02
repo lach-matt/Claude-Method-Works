@@ -1,0 +1,49 @@
+kind	what	value (0.667 nm; 10.607 um where two stand)	unit	how sure	where
+number	radius of the hole	7e-18; 1.8e-16	m	computed	h01
+number	its weight	1.2e+02; 4.6	kg	computed	h01
+number	l over r	9.5e+07; 6e+10	-	computed	h01
+number	beat	2.3e-26; 5.9e-25	s	computed	h01
+number	of the sixteen on: at rest; sliding along n's plane; falling straight; both at once	0; 0; 1; 2	parts	exact	h03
+number	falling past n's plane at half our gravity: time x time, time x in/out, in/out x in/out, by clocks there	1.41; 1.00; 0.71	E	exact	h03
+number	the law's 36 in and round a bare hole that passes at 0.71 of light's pace, in five and in eight directions	0	-	exact (known); tried by numbers	h04
+number	the same hole read on a shell round it, past n's plane at half our gravity: energy; push along in/out	1.41; 1.00	E; E/c	exact far under l and far over r; tried in 5 and 8	h05
+number	so a hole's push is defined to some	9.1e-06; 1.2e-07	E/c	estimate	h06
+number	that is, for a hole on n's plane, a speed of	2.7e+03; 37	m/s	estimate	h06
+number	least tremble of its push while it is kept within its own radius (quanta)	2.2e-28; 2.2e-28	E/c	exact rule, computed	h06
+number	push along in/out as it meets n's plane, half our gravity; after, by our clocks	1.00; 2.2e-18; 3.5e-14	E/c; s	exact	h07
+number	how far past n's plane its push is nought for an instant, pull 1.5; 2; 4 times the least (n a top)	0.46; 0.26; 0.093	l, by rulers there	exact	h08
+number	the same at twice the least pull, in radii of the hole	2.4e+07; 1.5e+10	r	exact	h08
+number	least weight beforehand, from «no free thing has more push than energy» alone, half our gravity	0.59	E	exact	h09
+number	push along in/out, hole and n's plane together, before, during and after the hold	one sum; behind the wave nought is left	-	exact (flat, first order)	h10
+number	lean of n's plane round the held hole, one l off, pull twice the least	1.2e-16; 3.1e-22	-	computed	h11
+number	the same beside the hole	near 1	-	computed: past first order	h11
+number	where the tie bends over into the plane: the most that is mixed by the open cut; by the tie's own cut	1/2; 0	of its pull	exact	h12
+number	parts that like sides keep nought in our plane, of the 36; of the sixteen	7; 4	parts	exact	h13
+number	own beats after which a passing hole's sum is its width, half our gravity	2.83	beats	exact	h14
+number	cases of six in which «the sixteen are nought by the flat cut, which drifts with the plane» and «n's plane still has the hole» part	2	of 6	exact	h14
+number	a hole that passes, seen from the plane: share of its weight still within half of light's way, after 3; 10; 100 l/c	0.003; 2e-05; 2e-10	-	computed from a formula in print (READ)	h15
+number	weight of it in n's sky seen from farther than light has come; what stays at the spot when calm; what runs off	1.41; 1.00 to 1.41; the rest	E, n's clocks	exact (X2: the hole may swallow part of its fall)	h16
+number	the same by our clocks	1.00; 0.71 to 1.00; the rest	E	exact	h16
+number	its pull at 1 m, by our metre and strength	7.8e-09; 3.1e-10	m/s^2	computed	h16
+number	the eight that bind a moment (time's row): ours, mixed, hidden; those that bind across a plane (in/out's row)	4, 4, 0; 0, 4, 4	parts	exact	h17
+number	numbers of the bend itself in eight directions; of these not in the law's 36	336; 300	-	exact	h17
+number	of the sixteen: on at the hole on a straight way; round it on n's plane (with its turnings 3); never on	1; 1 to 3; 12	parts	exact	h18
+number	of the sixteen that the README's own stream needs, going in and coming out along a plane	0	parts	exact, by the plane's own cut	h18
+number	moments of the old drawer that light a part with in/out; of these with the README still on our plane's side	4; 2	of 7	READ	h19
+number	share of the README that is out while the hole still swings, n a top	8.7e-06; 0.087	-	estimate; both times GRIP-1068's	h20
+number	share of the README that is out while the hole still swings, n on our slope	1.8e-06; 0.017	-	estimate; both times GRIP-1068's	h20
+number	pull of the rope at the plane, times l, over the weight that the plane's people read	1	-	exact; record N7 of CHECK-CLAIM-824A	h21
+number	how long its weight stays if n keeps it, n a top, our clocks at the spot	9.3e-07; 0.00094	s	estimate; the beats GRIP-1068's	h22
+number	how far that pull moves a free thing 1 m off on our side meanwhile, n a top	2.4e-21; 9.6e-17	m	estimate	h22
+number	how long its weight stays if n keeps it, n on our slope, our clocks at the spot	3e-07; 0.00031	s	estimate; the beats GRIP-1068's	h22
+number	how far that pull moves a free thing 1 m off on our side meanwhile, n on our slope	2.5e-22; 1.1e-17	m	estimate	h22
+words, record	M-RULINGS-2026-10-03.md	«the sixteen go quiet there».	«the sixteen go quiet there» *[1069: not as worded. A bare hole has none of the 36 by the law, even while it falls, and quiet isn't together: a hole can hang quietly beside n's plane, and one that swings on a tie is held. Together means only that n's plane runs through it (`HOLD36-1069.md`, 2, `CHECK-HOLDCAN-1069.md`)]*.	stands once	B2, mended
+words, record	WARPTHEOREM.md	and how strongly: `CHECK-CELLS-857.md`, 6.]*	and how strongly: for the trip as it stands now `HOLD36-1069.md`, 1; for both planes at one hole `CHECK-CELLS-857.md`, 6.]*	stands once	B, backed
+words, record	PARTS-864.md	## 4. The trip on the map (amounts READ, `CHECK-CELLS-857.md`, 6; the legs on the planes deduced)	## 4. The trip on the map (amounts READ, `CHECK-CELLS-857.md`, 6; the legs on the planes deduced) *[1069: for both planes at one hole. Since 999, 1024 and 1042 the README goes in and out along a plane, and in and out is on for the hole's own fall alone: `HOLD36-1069.md`, 1]*	stands once	B, backed
+words, record	CHECK-CELLS-857.md	### (b) M's trip (830 to 850: one hole that both planes run into; pairs: smallest; largest ℓ)	### (b) M's trip (830 to 850: one hole that both planes run into; pairs: smallest; largest ℓ) *[1069: the trip with planes apart is in `HOLD36-1069.md`, 1]*	stands once	B, backed
+words, record	NEXT36-947.md	*In a crossing one is, time × depth, 2e-20; 6e-22 (READ).*	*In a crossing one is, time × depth, 2e-20; 6e-22 (READ). [1069: with both planes at one hole. For a hole that falls it is as strong as its weight, read on a shell round it: `HOLD36-1069.md`.]*	stands once	B, backed
+words, record	GRIP-1068.md	> is in, and no longer; to position n's from the first touch till the hole is gone.*	> is in, and no longer; to position n's from the first touch till the hole is gone.* *That is: each plane runs through the hole for so long (1069).*	stands once	B's «in one number» falls with KEEPS as a law
+words, map, for M's yes	bulkmap.html	"trip":[{"m":"before anything crosses","w":"our plane","on":{}},{"m":"opened and held","w":"our plane, half the gap (0.6 to 1.0 radii), theirs","on":{"ours 1 x depth":"shape only: both planes lean in"}},{"m":"the write, on our plane","w":"our plane","on":{"time x ours 1":"law: inward"}},{"m":"the write, in the hole","w":"the depth, this side","on":{"time x depth":"law: energy goes over"}},{"m":"the flip","w":"halfway","on":{"time x depth":"gravity's own, if all goes at one stroke; none in the law"}},{"m":"the leaving","w":"the depth, then n's plane","on":{"time x depth":"law","time x ours 1":"law: outward, on n's plane"}},{"m":"closed","w":"both planes","on":{}}]	"trip":[{"m":"before anything crosses","w":"our plane","on":{}},{"m":"the hole is made and held","w":"our plane","on":{"time x ours 1":"what makes it runs inward along our plane"}},{"m":"the README goes in","w":"our plane","on":{"time x ours 1":"inward along our plane, and as much glow outward"}},{"m":"our side lets go, and the hole falls","w":"the depth, between the planes","on":{"time x depth":"seen from all round the hole: its push, which grows evenly by our clocks"}},{"m":"the hole meets position n's plane","w":"position n's plane","on":{"time x depth":"seen from all round the hole: its push, as great as its whole weight if gravity there is half ours"}},{"m":"position n's plane takes hold, if lines of its own end in the hole","w":"position n's plane","on":{"time x depth":"seen from all round the hole: its push falls to nought, turns, and dies away over many swings","ours 1 x depth":"their plane leans round the hole and passes the pull on"}},{"m":"the leaving, along position n's plane","w":"position n's plane","on":{"time x ours 1":"outward along position n's plane"}},{"m":"the hole is gone","w":"both planes","on":{}}]	stands once	B5: eight moments; plainer words; moment 6 says that the hold is asked (k20)
+words, map, for M's yes	bulkmap.html	/^our plane|^both/	/^our plane|^position n|^both/	stands once	B5, backed: «on position n's plane» and not «in»
+words, map, for M's yes	bulkmap.html	nought until energy or a push crosses.	nought until energy or a push crosses. On the trip the README needs none of the sixteen: it goes in along our plane and comes out along theirs. Only the hole does, for its own fall, and that shows in the room round it, for an empty hole itself is nothing but bend (1069).	stands once	B5: a visitor doesn't know «by the law» nor «shell»
+words, map, for M's yes	chainmap.html	<p>What switches a part on rests on Einstein&#x27;s law in eight directions.	<p><b>On the trip (1069)</b> the README needs none of the sixteen: it goes in along our plane and comes out along position n&#x27;s. Only the hole needs one, for its own fall. But quiet isn&#x27;t held: a hole can hang quietly beside their plane, and one that their plane has can swing. Whether they have it would show in weight, in their sky and in ours: it stays at the spot, or it runs apart at light&#x27;s pace. What goes against it: nothing that the theorem takes as given gets smaller.</p>\n<p>What switches a part on rests on Einstein&#x27;s law in eight directions.	stands once	B: 84 words

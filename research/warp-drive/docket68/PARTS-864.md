@@ -105,7 +105,9 @@ matter, on n's plane, while the corridor is there.**
 
   It sits in time × ours, round the lines. *Never which is "plus"* (exact for gravity, lines, light): turn both, and
   nothing changes. *Nearly M's 865 to the letter: "the difference between two".*
-## 4. The trip on the map (amounts READ, `CHECK-CELLS-857.md`, 6; the legs on the planes deduced)
+## 4. The trip on the map (amounts READ, `CHECK-CELLS-857.md`, 6; the legs on the planes deduced) *[1069: for both
+planes at one hole. Since 999, 1024 and 1042 the README goes in and out along a plane, and in and out is on for the
+hole's own fall alone: `HOLD36-1069.md`, 1]*
 - *Held,* half the gap, 0.6 to 1.0 radii each way: no passage; outward × depth in the shape only, 0.24 to 0.50.
 - *The write:* on our plane **time × outward,** then in the depth **time × depth,** 2e-20; 6e-22 each, net of the glow,
   *which is time × outward on n's plane already (P2).*
