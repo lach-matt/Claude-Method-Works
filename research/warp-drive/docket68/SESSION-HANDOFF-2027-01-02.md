@@ -4,7 +4,9 @@ one arrangement held fixed for a sum.]*
 
 M, at 1082: «Please complete all running tasks and prepare a complete handoff to a new session - warp drive theory. We
 will continue there». All running work is finished and seated. **Everything is committed on the branch
-`claude/warp-drive-theory-ditjk4`;** the commit that adds this page is its head. Read this page first.
+`claude/warp-drive-theory-ditjk4`.** Read this page first for what is where and what waits, then
+**`BOARD-ROLE-2027-01-02.md`** (item 1083) for how the work is done: the board's role to M, how M writes, the
+collaboration, M's own words for each major ruling, and the protocols step by step.
 
 ## 1. First actions in the new session
 1. **Get the branch.** A new session checks out the default branch, and this work isn't on it:
@@ -17,7 +19,7 @@ will continue there». All running work is finished and seated. **Everything is 
 
 ## 2. Read in this order
 1. `M-RULINGS-2026-10-03.md`: every message of M's, verbatim, as a numbered item. Read 1044 to 1082 word for word, and
-   the items named in part 3. The last item is 1082.
+   the items named in part 3. The last item is 1083, and the old session wrote nothing after it.
 2. `STATEMENT-998.md` (the theorem as it stands, eight parts), `ROWS-998.tsv` (100 rows), `PREMISES-998.tsv`.
 3. `chainmap.html`, parts «Where it stands» (id `now`) and «What is open» (id `open`): the state in plain words.
 4. `LEFT-1075.md`: what is left, and who can settle each thing. `DEVICE-1072.md`: the device's standing list.
@@ -156,7 +158,8 @@ Each is a change of the register's words, or of words M approved. Offer them; ch
 - 455, 657: every part follows the work; `map_audit` passes before each update. 700: «Where it stands» after the nine
   stations and before what is open. 767: objects are kept with their why. Each part carries `data-item` (the item that
   last changed it, cited in its own text) and `data-checked` (the last item).
-- A map step is a script of exact replacements on top of the last state: `kit/mapsteps/step43.py` is the last.
+- A map step is a script of exact replacements on top of the last state. `kit/mapsteps/step43.py` is the last large
+  one; `step44.py` is the smallest there can be, the lines that every new item needs.
 
 ## 7. The kit (`docket68/kit/`): the old session's scratch tools, kept because scratch dies with the session
 Each file names the old scratch folder as `S`; set it to the new one. `kit/README.md` says what each file does.
