@@ -150,3 +150,8 @@ whole steps. Polchinski called magnetic charges "one of the safest bets that one
 - It would be a field beyond the known particles and beyond the 26 constants of your paper. The register has no row
   for it. The eleven rows of 671 stay as they are until you rule on it. *[Item 676: M ruled that the bulk is filled with
   it. Nine of the eleven hold again. See `ROWS-676.md`.]*
+
+*[2027-01-02, 1110, to part 6, «Unlike stuff falling unlike»:]* our partner's model is a worked case: one action,
+every value of a free number, and light's strength goes with it if light's weight goes by that field alone. Light that
+keeps its width by its own ruler moves only by 0 to 6 times that number × width over reach (four hidden ways,
+computed); in one hidden way not at all (exact).

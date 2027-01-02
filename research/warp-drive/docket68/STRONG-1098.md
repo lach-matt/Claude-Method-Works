@@ -159,3 +159,8 @@ light's answer bends tells whether its lines run on or end (for one hidden way),
 nothing of that shows, and no field, however strong, hands us the whole rule by which the bulk holds light. *All this
 takes the bulk and its law as given.* *Not done:* four ways in full; a filling's own law read back; fields that change
 in time; quanta.
+
+*[2027-01-02, 1110, which way light moves:]* what this page calls *strength* is the sum of f over the depth, R. The
+pull between charges goes the other way: 1/137 = α₈/R (`MAGNET-1016.md`). So where the page has «strength down»,
+charges pull each other **more**, and «a change of 1 in 100» is a rise of 1/137. All sizes stand; found by a second
+reader of our partner's draft, done again by another hand.

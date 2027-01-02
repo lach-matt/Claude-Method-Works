@@ -143,6 +143,10 @@ rooms: at one room the leaning shapes pull 0.3 and 0.6 of the like-sided amount 
 - *For the record, if the board agrees:* the window's top is 10.6 µm at 68 and 14.6 at 95. `SLOPE-839.md`'s 48; 33 become
   65; 45. `FIELD-ELL-778.md` has the resonator see "2 to 5 µm"; I get 9, or 4 with its scale and gap known.
 - *Not done:* Seattle's 2007 points (its two discs), Wuhan's balancing plates, other shapes.
+  *[2027-01-02, 1110: Wuhan's balancing plates are in now, two hands; sizes and error bars by way of our partner.]*
+  The printed 7.5e-5 gives a room under 10.71 µm by the full law. The four torques' best extra pull is nought within
+  half an error. At 95: 12.2 µm (a pull only), 13.3 (either sign); 14.5 and 15.0 with one error of 1.5 µm a gap. 14.6
+  stays.
 
 **For M, in plain words** *(V2, in place of the first version)*. Yes, and it is done. Two balances, in Seattle and in
 Wuhan, have published their readings, and we worked them again. Neither finds gravity stronger than Newton says at short

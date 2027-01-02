@@ -65,7 +65,7 @@ across a place, ⟨ ⟩: mean of both sides; s: length off a place. Letters and 
 | S1 | −∇²ψ + Uψ = m²ψ, U = 12\|∇F\|²/F² − 3∇²F/F, held ψ = F⁻³ (F = 1/W) | Gravity across the hidden ways obeys a law like an electron's in an atom. | exact, if light sees the hidden ways as flat (972) |
 | S2 | κ₈V = 3(F∇²F − 7\|∇F\|²); κ₈γ_IJ∂_aΦ^I∂_bΦ^J = 6∂_a∂_bF/F | Know the shape and you know the hill, and the other way round: one given told twice. | exact, same class, only the four fields there (1057). Where the bulk's own lines lie too, only the sum of hill and lines comes out (1055); first at 757, `CROSSING-757.md` 28 (Q2) |
 | S3 | a side with the next longer term α: 6k² − 12αk⁴ = κ × (push along, all fields counted) | More than one constant, or one more term in the law, can make two sides alike. | exact (1053) |
-| F1 | light held in our plane's own turn, B even: push along ≤ σ√(1 + b²), push across always below nought, light's strength ≤ 1/√(1 + b²) of what it was | If our plane itself holds our light, no even magnetic field ever makes it fold; but light grows weaker in it, by b²/2 or more. | exact; one hidden way, own gravity left out; own, and `STRONG-1098.md` |
+| F1 | light held in our plane's own turn, B even: push along ≤ σ√(1 + b²), push across always below nought, light's strength ≤ 1/√(1 + b²) of what it was | If our plane itself holds our light, no even magnetic field ever makes it fold; but light grows weaker in it, by b²/2 or more. *[1110: the other way round. The sum of f falls, and 1/137 is α₈ over it (1016), so charges pull each other more there, by b²/2 or more; the sizes stand.]* | exact; one hidden way, own gravity left out; own, and `STRONG-1098.md` |
 ## 2. Letters and units
 | letter | what, unit |
 |---|---|
@@ -103,7 +103,7 @@ It weighs 3.98e45; 3.58e52 J/m³ (B²/2μ₀). Our plane's push (lone plane, lik
 |---|---|---|---|
 | B1, f(FF − F²G/12): the shape | the push | 6e-17; 5.5e-10 | 1.6e-8; **0.14** |
 | B2, fF²/4: tilts the hill | the hill's own height | the same, if f is as in F1 | the same |
-| B3, f itself falls: light gets weaker | its strength at rest | 6e-17; 5.5e-10 at least, if F1; else unknown | 1.6e-8; **0.12** |
+| B3, f itself falls: light gets weaker *[1110: stronger, 1/137 goes up]* | its strength at rest | 6e-17; 5.5e-10 at least, if F1; else unknown | 1.6e-8; **0.12** |
 | A2, t_ab: the crease, along the lines | the crease without field | 1.8e-16; 1.7e-9 at most | 4.6e-8; **0.42** |
 | N2, K_n t: our own sky's bend, 8.3e2; 7.4e9 /m² | 1/ℓ² = 2.2e18; 8.9e9 /m² | 4e-16; 3.3e-9 | 9e-8; **0.84** |
 | N2, κ₅²π_ab, the squared part | its plain part | 9e-17; 8e-10 | 2.3e-8; **0.21** |

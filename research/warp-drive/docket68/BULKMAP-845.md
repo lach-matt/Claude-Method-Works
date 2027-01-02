@@ -232,3 +232,6 @@ picture lays every amount side by side as rulers, each of your universes a line 
 each lasts against any ruler you pick, with your two edges. Nine marks say in which ways one is stable; none is in all,
 not even ours. By your 856 a universe is where the chance is best: for gravity's chance that is here, if our plane is a
 top. What goes against it stands at the top.
+
+*[2027-01-02, 1110, to the table by depth:]* gravity and the share of its own wave that lies deeper are one number
+only where the way in is even, as drawn here.

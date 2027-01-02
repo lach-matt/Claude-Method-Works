@@ -160,3 +160,7 @@ except right beside its charges. If the bulk is filled with your magnetism, its 
 here can tell which. It doesn't work for the bulk's amounts. Light's strength here is the bulk's divided by the room
 light fills there, and nothing here can part the two. No picture is singled out. Light strays less than a billionth of a
 billionth of a metre from our place. A heavy sister of light, seen in a collider, would settle that room.
+
+*[2027-01-02, 1110, to part 2, «From a second side»:]* the cost lines²/R is a charge's. A magnet's lines are the same
+count at every depth, so it weighs R × B²/2. If a number that nothing fixes sets R, an even magnetic field pushes it
+to where R is least, and can't hold it (exact).
