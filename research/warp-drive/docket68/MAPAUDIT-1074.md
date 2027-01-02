@@ -35,6 +35,7 @@ a fold with what no longer holds), 25 «twice» (said twice), 24 «ruling», 20 
    the pole adds one bit, the last.
 7. **The 24 places:** three can share a README, thirteen can't, eight are unsettled. «Three, sixteen, five» was the
    count for the look alone (1035).
+   *[2027-01-02: the other way round: thirteen are open, eight can't; the map has it right.]*
 8. **On the map of the bulk:** «Working it out comes next» was done at 1042; «each of them is weaker than we are» fell
    at 1069 (at the top none is stronger, one may be as strong); «where could a README form» went against 1035.
 9. **The first screen** sent a stranger to «your 830» and said nowhere what stands. Now, within 200 words: what this is,
