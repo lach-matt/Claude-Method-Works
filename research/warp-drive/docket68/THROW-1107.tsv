@@ -1,0 +1,129 @@
+claim	value	label	where
+throw asked when 2.5 weights pull over the first third only, mean 0.83	0.146 E	computed	throw_1107.py t02
+least throw, even pull: gravity 0.99 of ours, push 0 of ours	0.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.99 of ours, push 0.01 of ours	0.0001 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.99 of ours, push 0.1 of ours	0.0010 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.99 of ours, push 0.25 of ours	0.0025 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.99 of ours, push 0.5 of ours	0.0050 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.99 of ours, push 1 of ours	0.0100 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.99 of ours, push 2 of ours	0.0201 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.9 of ours, push 0 of ours	0.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.9 of ours, push 0.01 of ours	0.0010 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.9 of ours, push 0.1 of ours	0.0103 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.9 of ours, push 0.25 of ours	0.0257 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.9 of ours, push 0.5 of ours	0.0513 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.9 of ours, push 1 of ours	0.1026 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.9 of ours, push 2 of ours	0.2053 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.75 of ours, push 0 of ours	0.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.75 of ours, push 0.01 of ours	0.0027 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.75 of ours, push 0.1 of ours	0.0268 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.75 of ours, push 0.25 of ours	0.0670 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.75 of ours, push 0.5 of ours	0.1340 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.75 of ours, push 1 of ours	0.2679 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.75 of ours, push 2 of ours	0.5359 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.5 of ours, push 0 of ours	0.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.5 of ours, push 0.01 of ours	0.0059 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.5 of ours, push 0.1 of ours	0.0586 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.5 of ours, push 0.25 of ours	0.1464 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.5 of ours, push 0.5 of ours	0.2929 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.5 of ours, push 1 of ours	0.5858 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.5 of ours, push 2 of ours	1.1716 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.25 of ours, push 0 of ours	0.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.25 of ours, push 0.01 of ours	0.0100 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.25 of ours, push 0.1 of ours	0.1000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.25 of ours, push 0.25 of ours	0.2500 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.25 of ours, push 0.5 of ours	0.5000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.25 of ours, push 1 of ours	1.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.25 of ours, push 2 of ours	2.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.1 of ours, push 0 of ours	0.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.1 of ours, push 0.01 of ours	0.0137 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.1 of ours, push 0.1 of ours	0.1368 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.1 of ours, push 0.25 of ours	0.3419 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.1 of ours, push 0.5 of ours	0.6838 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.1 of ours, push 1 of ours	1.3675 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.1 of ours, push 2 of ours	2.7351 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.01 of ours, push 0 of ours	0.0000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.01 of ours, push 0.01 of ours	0.0180 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.01 of ours, push 0.1 of ours	0.1800 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.01 of ours, push 0.25 of ours	0.4500 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.01 of ours, push 0.5 of ours	0.9000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.01 of ours, push 1 of ours	1.8000 E	exact	throw_1107.py t03
+least throw, even pull: gravity 0.01 of ours, push 2 of ours	3.6000 E	exact	throw_1107.py t03
+pull at n over pull here, no throw, half our gravity, push 0.1: step at n; one power	1.2; 1.43	exact; computed	throw_1107.py t04
+pull at n over pull here, no throw, half our gravity, push 0.1: step at n; one power: the same in light's strength over the hill, f/V, down by	1.44; 2.03	exact; computed	throw_1107.py t04
+pull at n over pull here, no throw, half our gravity, push 0.5: step at n; one power	2; 4.4	exact; computed	throw_1107.py t04
+pull at n over pull here, no throw, half our gravity, push 0.5: step at n; one power: the same in light's strength over the hill, f/V, down by	4; 19.4	exact; computed	throw_1107.py t04
+pull at n over pull here, no throw, half our gravity, push 1: step at n; one power	3; 13.3	exact; computed	throw_1107.py t04
+pull at n over pull here, no throw, half our gravity, push 1: step at n; one power: the same in light's strength over the hill, f/V, down by	9; 178	exact; computed	throw_1107.py t04
+pull at n over pull here, no throw, half our gravity, push 2: step at n; one power	5; 86.6	exact; computed	throw_1107.py t04
+pull at n over pull here, no throw, half our gravity, push 2: step at n; one power: the same in light's strength over the hill, f/V, down by	25; 7.51e+03	exact; computed	throw_1107.py t04
+least tie L of the thread's pull to a turning field for no throw, push 0.1; 1	1.17; 3.16	computed, bound exact	throw_1107.py t05
+throw left with print's string in five directions (power 1, L^2 = 4/3), push 0.1; 1	0.0012; 0.44 E	computed; L recalled	throw_1107.py t05
+threads to our plane, even, 3 weights at n: taken in all	0.879 E	exact	throw_1107.py t06
+rest weight of a cord that runs out slack, at the least, push 0.1; 1 (Q2)	0.416; 1.04 E	exact, if no stuff pulls harder than it weighs (Q2: and the cord is alike all along)	throw_1107.py t06
+most field round the hole that our plane bears (x = 1, falling as distance^2), over E (Q2)	2.7e-08; 4.2e-11	computed, plain light (Q2: for a field as wide as the hole)	throw_1107.py t10
+most field round the hole that our plane bears (x = 1, falling as distance^2), over E: short of 0.586 E by	2.2e+07; 1.4e+10	computed	throw_1107.py t10
+field that holds the hole, 1 to 2 kJ; 2 to 3 J, over E; short by	1.4e-16; 6e-18; 4.1e+15; 9.8e+16	READ, computed	throw_1107.py t10
+most field, T	1.3e+28; 8e+23	computed	throw_1107.py t10
+most that a charged hole's own field can set free at one room	1.0 E	exact (five directions, light of the bulk)	throw_1107.py t11
+most that a charged hole's own field can set free at one room: with the 22 charges that stay	8e-28 E	computed on a READ count	throw_1107.py t11
+answer of the hole to an even electric field of a light of the whole bulk	-(3/16) ln r / r^3 (drawn to the stronger field)	exact; by numbers -0.1875	throw_1107.py t12
+slope beside our plane in a field of weight x	1 - 3x of what it was (plain); never over 1 in any home	exact	throw_1107.py t13
+glow 1.34 E all to one side: throw in one line; over half of all ways; off half a ball's skin	0.67; 0.15; 0.055 E	computed	throw_1107.py t14
+glow 1.21 (grown hole, 0.71 E asked) E all to one side: throw in one line; over half of all ways; off half a ball's skin	0.5; 0.1; 0.037 E	computed	throw_1107.py t14
+glow 0.34 (what does glow out, own size) E all to one side: throw in one line; over half of all ways; off half a ball's skin	0.056; 0.01; 0.0036 E	computed	throw_1107.py t14
+push asked, all in one line	1.23 E/c	exact	throw_1107.py t14
+the 2 in 100 of it that runs into the bulk, all to one side	2.3e-05 E	estimate	throw_1107.py t14
+pull asked past n, push like ours, if 0; 0.5; 1 weight pulls on the way	4.24; 3.62; 3.00 weights	exact	throw_1107.py t16
+what 'nought' means: the first radius asks at most, a weight of thread pulling	1e-08; 1.7e-11 E	estimate	throw_1107.py t18
+angle at which a stretched row pulls a third; nought (three ways of space; four) (Q2)	41.8; 54.7; (Q2) 35.3; 45.0 degrees	exact; magnets as rings of current	throw_1107.py t19; check_throw_1107.py c11
+push at 90 degrees over the pull in line (three ways; four) (Q2)	1/2; (Q2) 1	exact	throw_1107.py t19; check_throw_1107.py c11
+energy a length of a row let out at one spacing, its magnetism alone: in line; at 90	-2.40; +1.20 K/d^4	exact	throw_1107.py t19
+pull of a stretched row at twice the length	1/16	exact	throw_1107.py t20
+pull of touching round magnets over their weight a length, weight from their fields alone	0.90	computed	throw_1107.py t20
+weight of a row that pulls 3 weights and that gravity can turn to 41.8 degrees (Q2)	0.23 (l/d)^2 E or more; 1.9 E with one magnet as long as the whole way	computed, tide at its most (Q2: away from the hole, bend as uneven as it is strong)	throw_1107.py t22
+weight of a row that pulls 3 weights and that gravity can turn to 41.8 degrees: with links as long as the hole is wide (2r)	5.2e+14; 2.1e+20 E	computed	throw_1107.py t22
+reach of the push between a turned half row and an unturned one	0.456 of a link	exact	throw_1107.py t23
+throw it gives, 3 weights strong, links d long	1.37 (d/l) E; enough only from d = 0.43 l, the way is 0.35 l	exact	throw_1107.py t23
+throw it gives, 3 weights strong, links d long: links as long as the hole is wide	2.9e-08; 4.5e-11 E; short by 2e+07; 1.3e+10	computed	throw_1107.py t23
+time to turn back just where gravity holds its own, over l/c	0.14 at every size	computed, tide at its most	throw_1107.py t25
+time of a free fall to n at half our gravity, over l/c, by our clocks	1.000	exact	throw_1107.py t25
+drag of the hole's spin turns magnets out to: fullest spin; chance spin of a flash	99; 5e+02; 1.6; 8.2 r	estimate	throw_1107.py t26
+drag of the hole's spin turns magnets out to: fullest spin; chance spin of a flash: share of the way, fullest spin	1e-06; 8.2e-09	estimate	throw_1107.py t26
+law of the way: a g = 1 + w - sum of N da from a to 1, any slope and any pull	holds in 12 runs	exact	throw_1107.py t01
+a pull that keeps step with the bulk's bend, e over one weight: throw	e(1 - x) E	exact	throw_1107.py t08
+joint where a thread branches, left free: runs down to the hole	no growth of the pull	exact	throw_1107.py t07
+still poles near a plane that lets lines in; that shuts them out	drawn; driven off, every set	exact (600 sets drawn)	throw_1107.py t09
+what the fall pays at half our gravity, at rest; moving along our plane with p = 1	0.293; 0.189 E	exact	throw_1107.py t15
+drawn off to the other side first and let go: net gain	0	exact	throw_1107.py t17
+even slope: turn given to a straight rod (Q2)	0 at every angle	exact (Q2: held at its middle; any body, any size)	throw_1107.py t21; check_throw_1107.py c08
+turn out, let out, turn back against letting out in line	the same cost	exact (200 ways drawn)	throw_1107.py t24
+charges for 1.0 E in the hole's field	some 1e15	estimate	from STICK-1077, 3
+throw asked at half our gravity; 0.9; a tenth of our push	0.59; 0.1; 0.06 E	READ	STICK-1077, 6
+throw asked of the grown hole	0.71 E = 0.586 x 1.21 E	READ, own sum	1107's brief; GROWN-1073
+pull to hold a hole that falls in from rest here, n's bare law	1.41 weights of its own slope	READ	GRIP-1068
+charges of one sign that stay on the hole	about 22	READ	STICK-1077, top, 2
+whole energy bill, own size; grown with 0.41 N pairs	1.34; 1.21 E	READ	GROWN-1073, table
+share of free waves that go into the bulk	about 2 in 100	READ	CHECK-GRIP-1068, k07
+the hole's answer to a still field along our plane	0	READ	INDUCTION-1038
+room for light's strength in the depth	nothing bounds it under 1.6e-19 m	READ	MAGNET-1016; STRONG-1098
+a field that holds light and that nothing fixes makes unlike stuff fall unlike	out	READ (estimate there)	item 995
+half turn of a chain runs as one front	yes	READ	item 877
+print's string in five directions: L^2	4/3	recalled	-
+throw with an even pull of N weights: over; under (Q2)	(N - 1)(1 - x) E; (N x/(1 + 2q) + N(1 - x) - 1) E; no room between at N = 1 + 2q	exact	check_throw_1107.py c21
+  at 3.3 weights, half our gravity, push like ours (Q2)	0.67 to 0.74 E	exact	check_throw_1107.py c21
+pull that steps up at n by 1 + 2q (Q2)	if what squeezes the lines is what bends the bulk (V past n (1 + 2q)^2 times as big) and light's strength is the same on both sides	exact on two ifs	check_throw_1107.py c07
+  throw then, for a pull 1; 20 in 100 over one weight (Q2)	0.0029; 0.059 E	exact	check_throw_1107.py c07
+  the same with light's strength going as V (675) (Q2)	no step; 0.59 E	exact	check_throw_1107.py c07
+  what the threads keep; grown; least bill of the grown way (Q2)	0.88 -> 0.29 E; 1.06 -> 0.35 E; 2.07 -> 1.36 E	computed	check_throw_1107.py c20
+cord strong only between the hole and n, let out at an even pull: rest weight at the least (Q2)	0.41 E	computed	check_throw_1107.py c17
+field on our plane that holds 0.59 E is wide (Q2)	280; 2,400 r	computed	check_throw_1107.py c18
+stretched row as long as the way at first, 3 weights at n: pull at the start; throw (Q2)	47 weights; 4.1 E	computed	check_throw_1107.py c13
+row let out in line, 3 weights strong: what the joining gives back, three ways of space; four (Q2)	0.29; 0.22 E	exact	check_throw_1107.py c12
+reach of a joint's push, four ways of space; with links as wide as the hole; links that would do (Q2)	0.278 of a link; 1.7e-8; 2.8e-11 E; 0.70 l	exact; computed	check_throw_1107.py c12
+half-turned row run in time (Q2)	parts go 4.4 links apart, a hundredth of the tie left, the hole got 0.08 of (pull x link)	computed	check_throw_1107.py c16
+tide at the hole's edge over the bend (Q2)	9e15; 4e21	exact	check_throw_1107.py c09
+flat links as wide as the hole, two radii off, that its tide lays on their side (Q2)	32 E d/l each, 9.6 times what 3 weights ask; 7e-7; 1e-9 E in all	estimate	check_throw_1107.py c15
+link that a fully spinning hole's drag turns against its neighbours, two radii off (Q2)	7e-7; 1e-9 E	estimate	check_throw_1107.py c19
+tide of an even rod; of two end weights, over (weight)(length/l)^2; row with one magnet as long as the way (Q2)	1/24; 1/8; 46; 15 E	exact	check_throw_1107.py c14
+slant of the one flat link that n's plane cuts (Q2)	7e-9; 1e-11 (radians)	estimate	check_throw_1107.py c10
