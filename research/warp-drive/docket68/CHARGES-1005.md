@@ -97,7 +97,8 @@ matter,* unless our plane's own field meddles: lines weigh a third less than lig
   310 TeV at b = 0.6, 1, 1.41; of two steps under 70,000; 570 at b = 1. So a hole with lines on it would itself say that
   no such pole is about.
 - *The count then sets itself:* a hole with more sheds them down to b near 1. Poles much over 38,000; 310 TeV wouldn't be
-  shed before the sheet ripples.
+  shed before the sheet ripples *[1098: if light is the sheet's own; by other homes it ripples later, or never
+  (`STRONG-1098.md`)]*.
 - **Is the field the source?** *The hole's own: no* (deduced); of each torn pair the opposite one falls in. *The README's
   light as it closes in* has field enough, 1e4; 3e5 times b = 1. But 697 set it aside: its electric half turns to matter.
   So it is a fire, with both sorts made alike. By chance it leaves 3e5 to 1e6 of one sort on the hole, 460 to 1,400; 18
@@ -111,7 +112,7 @@ and "only the hypercharge component survives" (READ, 2004.06084, p. 4). We are 3
 |---|---|---|
 | field, as light far off would show it; its scale | 7.9e27 T; 683 TeV | 4.8e23 T; 5.3 TeV |
 | light's strength; what lines weigh over far light's law | 1/90; 0.66 | 1/95; 0.70 |
-| goes as b to the; the sheet ripples from b | 1.994; 1.418 | 1.994; 1.418 |
+| goes as b to the; the sheet ripples from b, if light is the sheet's own *[1098: never if it goes by the sheet's own field; 1.54 to 2.00 for the fillings run, `STRONG-1098.md`]* | 1.994; 1.418 | 1.994; 1.418 |
 
 - **Sign: less, always.** u stays convex, and concave in b² as 994 asks. The hold moves by 0.02 s c at most, the least
   lines by 0.002 c². The strong force and the lost order of the weak one put in under 2e-8 of s.

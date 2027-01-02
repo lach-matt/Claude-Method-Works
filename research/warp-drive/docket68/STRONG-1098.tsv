@@ -1,0 +1,89 @@
+Second reader: CHECK-STRONG-1098.md						
+what	ell = 0.667 nm (example), or first value	ell = 10.607 um, or second value	unit	check	label	note
+field that weighs as much as a lone plane's push (x = 1)	1.278e+28	8.034e+23	T	s01	computed	
+record's b = 1 (half push, light's strength there)	7.863e+27	4.801e+23	T	s01	computed	CHARGES-1005: 7.9e27; 4.8e23
+record's b = 1.418	1.115e+28	6.808e+23	T	s01	computed	
+x at the hold's least field	5.153e-10	1.255e-08	-	s01	computed	
+x at its upper end	1.081e-09	2.618e-08	-	s01	computed	
+x at 1e19 T	6.127e-19	1.549e-10	-	s01	computed	
+first 1 in 100 over the hold's field, lone push	3049 to 4416	620 to 895	-	s04	computed	half push: over sqrt 2
+(b) along1	1.281e+27	8.054e+22	T	s04	exact law, computed	x = 0.01005
+(b) along2	1.01e+28	6.351e+23	T	s04	exact law, computed	x = 0.62500
+(b) down1	1.287e+27	8.095e+22	T	s04	exact law, computed	x = 0.01015
+(b) down2	1.565e+28	9.839e+23	T	s04	exact law, computed	x = 1.50000
+(c) cos^4: x for 1 in 100 (along, across, strength, pace, thickness)	0.01006	0.01018	-	s05	computed	['0.0101', '0.0102', '0.00847', '0.00848', '0.00844']
+(c) cos^4: x for half	0.6457	1.811	-	s05	computed	['0.646', '1.81', '1.33', '1.46', '1.28']
+(b') s=1: at the ripple: push along, light's strength	2.107	0.8922	-	s06	computed	pace across 0.920, thickness 0.700
+(b') s=1: ripple	1.388e+28	8.731e+23	T	s06	computed	x = 1.181; half push: over sqrt 2
+(b') s=1: x for 1 in 100, half: along	0.01001	0.5168	-	s06	computed	
+(b') s=1: x for 1 in 100, half: across	0.01002	0.5504	-	s06	computed	
+(b') s=1: x for 1 in 100, half: strength	0.0693		-	s06	computed	
+(b') s=1: x for 1 in 100, half: pace	0.07124		-	s06	computed	
+(b') s=1: x for 1 in 100, half: thin	0.02414		-	s06	computed	
+(b') s=2: at the ripple: push along, light's strength	2.175	0.8302	-	s06	computed	pace across 0.881, thickness 0.640
+(b') s=2: ripple	1.462e+28	9.196e+23	T	s06	computed	x = 1.310; half push: over sqrt 2
+(b') s=2: x for 1 in 100, half: along	0.01001	0.5282	-	s06	computed	
+(b') s=2: x for 1 in 100, half: across	0.01004	0.5869	-	s06	computed	
+(b') s=2: x for 1 in 100, half: strength	0.0397		-	s06	computed	
+(b') s=2: x for 1 in 100, half: pace	0.04055		-	s06	computed	
+(b') s=2: x for 1 in 100, half: thin	0.0197		-	s06	computed	
+(b') s=5: at the ripple: push along, light's strength	2.28	0.7416	-	s06	computed	pace across 0.833, thickness 0.618
+(b') s=5: ripple	1.584e+28	9.961e+23	T	s06	computed	x = 1.537; half push: over sqrt 2
+(b') s=5: x for 1 in 100, half: along	0.01002	0.5479	-	s06	computed	
+(b') s=5: x for 1 in 100, half: across	0.01007	0.6531	-	s06	computed	
+(b') s=5: x for 1 in 100, half: strength	0.02198		-	s06	computed	
+(b') s=5: x for 1 in 100, half: pace	0.02238		-	s06	computed	
+(b') s=5: x for 1 in 100, half: thin	0.01812		-	s06	computed	
+(b') s=20: at the ripple: push along, light's strength	2.447	0.6107	-	s06	computed	pace across 0.781, thickness 0.694
+(b') s=20: ripple	1.808e+28	1.137e+24	T	s06	computed	x = 2.003; half push: over sqrt 2
+(b') s=20: x for 1 in 100, half: along	0.01005	0.5901	-	s06	computed	
+(b') s=20: x for 1 in 100, half: across	0.01015	0.8005	-	s06	computed	
+(b') s=20: x for 1 in 100, half: strength	0.01027		-	s06	computed	
+(b') s=20: x for 1 in 100, half: pace	0.01044		-	s06	computed	
+(b') s=20: x for 1 in 100, half: thin	0.01843		-	s06	computed	
+(b') s=1: light on light over (b)'s	0.1504	0.05	-	s07	computed	second: an x at which push across is under every fading's
+(b') s=2: light on light over (b)'s	0.261	0.05	-	s07	computed	second: an x at which push across is under every fading's
+(b') s=5: light on light over (b)'s	0.47	0.05	-	s07	computed	second: an x at which push across is under every fading's
+(b') s=20: light on light over (b)'s	1.004	0.05	-	s07	computed	second: an x at which push across is under every fading's
+(b') s=100: light on light over (b)'s	2.285	1	-	s07	computed	second: an x at which push across is under every fading's
+(a), (g): 1 in 100	1.278e+27	8.034e+22	T	s08	exact law, computed	x = 0.01
+(a), (g): half	9.034e+27	5.681e+23	T	s08	exact law, computed	x = 0.5
+(a), (g): ripple	1.278e+28	8.034e+23	T	s08	exact law, computed	x = 1
+f in 1 steps against cos^6: largest difference in push to x = 1; 10	0.02826	0.0759	-	s11	computed	
+f in 2 steps against cos^6: largest difference in push to x = 1; 10	0.001249	0.01189	-	s11	computed	
+f in 3 steps against cos^6: largest difference in push to x = 1; 10	9.02e-05	0.003234	-	s11	computed	
+a string's weight in lines: G's share per x ln(r/ell)	-2.009	-2	-	s14	computed; law exact in the limit	from the full bulk solution
+the bulk's share, across the lines: 3 T, half a metre	1.352e-53	1.801e-45	-	s16, c10	computed	not the whole change, see the last rows
+the bulk's share, across the lines: magnetar 2e11 T, 1e4 m	8.922e-32	1.537e-23	-	s16, c10	computed	not the whole change, see the last rows
+roof for any wide still field 1 m wide	1.88e-17	2.577e-09	-	s16	estimate	
+the hold's field, if it were as wide as it may be	1.223e-07	2.461e-06	-	s16	computed	
+small field: 6 x r/ell at the hold	6.805e-17	2.622e-18	-	s17	estimate	
+the same at b = 1	3.148e-08	5.006e-11	-	s17	estimate	
+clocks' slope beside the plane turns: plain	7.376e+27	4.638e+23	T	s18	computed	x = 0.3333
+clocks' slope beside the plane turns: (b)	9.034e+27	5.681e+23	T	s18	computed	x = 0.5000
+clocks' slope beside the plane turns: (b') s=1	7.57e+27	4.76e+23	T	s18	computed	x = 0.3511
+clocks' slope beside the plane turns: (b') s=20	8.429e+27	5.301e+23	T	s18	computed	x = 0.4353
+moved at the hold, lone push	5.15e-10 to 1.08e-09	1.25e-08 to 2.62e-08	-	s19	computed	half push: twice
+(a) at b = 1.000: along, across	1.5	0.5	-	s20	computed	strength 1.000, pace across 1.000, thickness 1.000
+(b) at b = 1.000: along, across	1.414	0.7071	-	s20	computed	strength 0.707, pace across 0.707, thickness 0.707
+(c) at b = 1.000: along, across	1.404	0.7235	-	s20	computed	strength 0.681, pace across 0.689, thickness 0.677
+(b') s=1 at b = 1.000: along, across	1.484	0.5426	-	s20	computed	strength 0.942, pace across 0.950, thickness 0.836
+(b') s=20 at b = 1.000: along, across	1.431	0.6539	-	s20	computed	strength 0.777, pace across 0.841, thickness 0.853
+(a) at b = 1.418: along, across	2.005	-0.005362	-	s20	computed	strength 1.000, pace across 1.000, thickness 1.000
+(b) at b = 1.418: along, across	1.735	0.5763	-	s20	computed	strength 0.576, pace across 0.576, thickness 0.576
+(c) at b = 1.418: along, across	1.712	0.6037	-	s20	computed	strength 0.551, pace across 0.566, thickness 0.545
+(b') s=1 at b = 1.418: along, across	1.95	0.1342	-	s20	computed	strength 0.903, pace across 0.926, thickness 0.729
+(b') s=20 at b = 1.418: along, across	1.8	0.4047	-	s20	computed	strength 0.694, pace across 0.806, thickness 0.781
+carriers of 6.4 TeV grow from	6.924e+23		T	s22	computed	
+fourth root of our plane's push	1328	10.53	TeV	s23	computed	
+roof on a from light on light	7.275e+12	2.877e+04	-	s23	computed	READ 2311.02725, p. 1: |zeta1| < 0.073 TeV^-4, 95 %
+light's strength can't move by 1 in 100 under		4.737e+20	T	s23	computed, on home (b) or (c)	
+most it can move at the hold		0.0007533	-	s23	computed	
+magnetar: x	2.451e-34	6.198e-26	-	s24	computed	2e11 T: record
+lead on lead: x	1.495e-25	3.781e-17	-	c15 (Q2)	computed	15 m_pi^2, READ 0907.1396, p. 1, 5, 7: 4.9e15 T; the print's 1.5e19 gauss leaves the charge in
+Einstein's own part across the lines, 2x (r/ell)^2: 3 T, half a metre	6.197e-38	6.197e-38	-	c12 (Q2)	exact to first order, Melvin's sky	free of ell
+the same: magnetar 2e11 T, 1e4 m	1.102e-07	1.102e-07	-	c12 (Q2)	exact to first order, Melvin's sky	free of ell
+first 1 in 100 over the hold's field, at the hole (half push, light as it is there)	2660 to 3853	522 to 754	-	c01 (Q2)	computed	by the record's b: b = 0.141
+most the push can move at the hold, any home, half a push each	2.16e-09	5.24e-08	-	c06 (Q2)	exact law, computed	any number of hidden ways
+light in 1/100 of the push: along 1 in 100 at x; across never under	0.0150	0.9900	-	c07 (Q2)	computed	counter-case to «in every home»
+first x at which a fading's clocks can turn	0.5		-	c09 (Q2)	exact	one hidden way
