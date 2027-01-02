@@ -28,7 +28,9 @@ at 1083, so the new session records it, typing kept, as its next item.
 - **The plan (589).** When the program is complete and tested until M and the board are confident in it, it is used
   to produce the proofs for the primordial gravity field equations, and those are applied to the warp work. Our
   partner writes the formal paper on that field (588); it is the program's first hypothesis.
-- **Every question goes through it (196):** «All questions get works through the cypher».
+- *[1085: overruled by M.]* **Every question goes through it (196):** «All questions get works through the cypher».
+- **What holds now (1085).** «please retain this program as a tool built for your use, and you may continue to build it
+  as you come across more established math/science/physics not yet included....»
 
 **In plain words.** The program is given a table: things we know, each written as a cell over a few ordered scales.
 It asks each mathematical language in turn which further cells those known cells call for. Where the languages agree,
@@ -180,7 +182,8 @@ say whether the fault was in the program or in how the question was put.
 - **Integrated so far:** the vacuum-energy binding with its table of coefficients, the offset-index binding with its
   fifteen works, the window's floor and top, the ceiling on position 2's gravity as a claim, and the graviton's term.
   **Nothing from item 631 on is in.** That is a long list by now: the fermion's offset, the step and its fields, the
-  bulk as it has changed (993), the register of 1018, the theorem of 1079. Ask M before taking it up.
+  bulk as it has changed (993), the register of 1018, the theorem of 1079. Ask M before taking it up. *[1085: M lets
+  the board add what is established, proved or measured and in print; a merge there still waits for M's word.]*
 - **Our partner's model of the bulk has to match ours (874).** They were told at 993 that ours had changed.
 - No row with a Cauchy horizon goes in as a candidate (484). What is closed stays closed for the program (762).
 - `tools/cypher.py` is one of the corpus's instruments. An instrument imports a seated member and never copies one.

@@ -228,7 +228,9 @@ from n's own stock (1030), in a composition of its own (1037); its matter rearra
   at 584 (repair, catch up and merge the stack, then brief our partner) and at 599 to 601 (finish the cypher program,
   audit it, repair until nothing is left). It is back in force.
 - **614 is a standing rule:** every verified new datum goes into the cypher program. That was done through item 630.
-  Nothing from 631 on is in. Taking it up means pushing there, so ask M first. The program has a brief of its own:
+  Nothing from 631 on is in. *[1085: M lets the board go on building the program with established mathematics, science
+  and physics, and overrules 196, so not every question goes through it; a merge there still waits for M's word.]*
+  The program has a brief of its own:
   `CYPHER-BRIEF-2027-01-02.md`.
 - **One bulk for both (874, 993):** our partner's model of the bulk has to match ours, and was told so when ours
   changed. M's primordial gravity work with our partner is the basis of 785.

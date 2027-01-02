@@ -52,6 +52,7 @@ stale, and what stands now.
 | S37 | The warp map (chainmap.html) as brought current at 548. | Items 549-627: H3, the window's top, ℓ_H, H-WGC-CEILING, T1-T5, the offset index and the measure term, none on the page. | The map updated to 627 and re-laid for reading (M-MAP-UPDATE-627, M-MAP-LAYOUT). | 543 (M-MAP-AUDIT-ALL), 455 (M-MAP-IN-FULL). |
 | S38 | WARPTHEOREM.md's register table at item 491's 82 rows, with an owner column. | Rows added at 537-548 and 627 (QB, the gap and support rows, SETTLEa, H3) were in the instrument and not in the table. | Regenerated at 627 from LEMMAS_NOW: 95 rows, each with its current-basis line. | 542 (M-BASIS-LINE). |
 | S39 | "The work left now (item 331)": its OPEN rows and fork, read as current. | 534, 537-548: every row passes. | Kept as the record, with a 627 note; what is open now is NARRATIVE-AND-OPEN.md section 2. | None. |
+| S40 | 196: «All questions get works through the cypher», said again at 204, 206 and 211; the brief of 2027-01-02 and (d) under 1084 still told it as standing. | M, 1085: «I do overrule that directive.» | The cypher program is a tool for the board's use. A question goes to it where it can help, as the board judges; the board may go on building it with established mathematics, science and physics. How a question is put (286 to 288, 298) and 619 stand. | 196, by M's own word; 204, 206 and 211 with it (the board's reading). |
 
 ## Not stale, and why
 

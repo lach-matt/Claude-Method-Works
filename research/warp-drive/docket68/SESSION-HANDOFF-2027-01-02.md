@@ -148,7 +148,8 @@ Each is a change of the register's words, or of words M approved. Offer them; ch
    (950); «smallest ℓ» to «example» in the bulk map's drawings; the definition of a universe; OURS's shorter
    sentence; which chain is meant at 877; `encode_labels.py` for HO⁻ and H₃O⁺.
 7. **Never without M's word:** a pull request; a merge to main; taking items 631 and later into the cypher program of
-   the private collaboration repository (614), where the board only comments and reviews.
+   the private collaboration repository (614), where the board only comments and reviews. *[1085: M lets the board add
+   what is established to the program; a merge there still waits for M's word.]*
 
 ## 6. The two maps
 - **Warp map:** `docket68/chainmap.html`, artifact https://claude.ai/artifact/VEEHtFAfmYPqH3ikMqBMEW. **Map of the
