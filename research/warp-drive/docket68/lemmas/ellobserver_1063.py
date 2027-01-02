@@ -203,7 +203,7 @@ def k19():
     return say("k19", len(R) == 100 and len(N) == (24 - ("b(n)" in {r["row"]: r for r in R}["H2txs"]["formal"]) if not m("rows") else 20) and num == ["E1us"] and len(every) == 5, f"{len(N)} of {len(R)} rows name l: as the other side of a comparison, or «for every l» ({', '.join(every)}); a number for it stands in {num} alone, as two examples; no row asks for its value")
 def k20():
     P = open(D68 + "/PREMISES-998.tsv", encoding="utf8").read().split("\n"); H = [l.split("\t")[0] for l in P if re.search(r"10\.607|0\.667", l)]
-    return say("k20", sorted(set(H) - {"THREAD"}) == (["CARRIERS", "HEAVY", "LOADED"] if not m("prem") else ["HEAVY"]), f"premises whose amounts go by l: {sorted(H)}; how heavy they are does hang on it")
+    return say("k20", sorted(set(H) - {"THREAD", "TWOENDS"}) == (["CARRIERS", "HEAVY", "LOADED"] if not m("prem") else ["HEAVY"]), f"premises whose amounts go by l: {sorted(H)}; how heavy they are does hang on it")
 def k21():
     v = [(r, extra(r / 10.607), force(r / 10.607)) for r in (25., 50.)]; q = v[0][1] / v[1][1]
     return say("k21", near(v[0][1], .074, .02) and near(v[1][1], .024, .05) and (2.5 < q < 3.6) != m("fore"), f"forecast, if l were at its roof: extra at 25 and 50 um by energy {v[0][1]:.3f}, {v[1][1]:.3f}; by force {v[0][2]:.3f}, {v[1][2]:.3f}, whoever weighs")

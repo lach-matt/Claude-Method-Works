@@ -457,7 +457,9 @@ def m13():
     """names: what stands at home has the list's own name; so has it with every atom moved by 0.02 widths, more than any place moves one; what was worked at other light, too; told in our widths 5.1's hasn't"""
     T = table_(); rnd = np.random.default_rng(13); seen = set()
     for lab, v in lists():
-        X = np.array(v["home"]); must(name(v["nm"], X) == v["name"], lab); seen.add(v["name"])
+        X = np.array(v["home"])
+        if lab.startswith("H2S2"): v = dict(v, name=name(v["nm"], X)); must(v["name"] != name(v["nm"], X * np.array([1, 1, -1])), "two hands")      # the table's second edition (1071) tells its hand
+        must(name(v["nm"], X) == v["name"], lab); seen.add(v["name"])
         for _ in range(3): s = rnd.normal(0, 1, X.shape); must(name(v["nm"], X + .02 * s / np.linalg.norm(s, axis=1)[:, None]) == v["name"], lab + " moved")
         for a, (Y, ok) in v["at"].items(): must(ok and name(v["nm"], Y) == v["name"], lab + " " + a)
     must(len(seen) == len(lists()) == 35, "35 lists, 35 names"); lab, v = next(q for q in lists() if q[0].startswith("ethanol/")); must(name(v["nm"], np.array(v["home"]), 1 / rule("5.1", "length")) != v["name"], "walls in our widths")

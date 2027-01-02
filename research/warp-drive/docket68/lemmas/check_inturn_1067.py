@@ -86,10 +86,10 @@ NEWT = "What falls in turns round as one and then stands behind a white face: it
 def rows():
     L = [x.split("\t") for x in read(os.path.join(D68, "ROWS-998.tsv")).split("\n") if x]; return {r[0]: dict(zip(L[0], r)) for r in L[1:]}
 def c08(m=0):
-    """TURN's rows are five; the old sentence stands once in each of three live files and in the page kept as M saw it; 24 words for 29"""
+    """TURN's rows are five; the old sentence (the new one since 1071, told a second time on the map) stands once in each of three live files and in the page kept as M saw it; 24 words for 29"""
     r = rows(); use = [k for k, v in r.items() if "TURN" in v["premises"].split()]; n = [max(read(os.path.join(D68, f)).count(x) for x in (OLDT, NEWT)) for f in ("PREMISES-998.tsv", "WARPTHEOREM.md", "chainmap.html", "ROWS-998.md")]
     kept = "the page is kept as it was sent to you" in read(os.path.join(D68, "ROWS-998.md")); w = [len(x.split()) for x in (OLDT, NEWT)]
-    return use == ["OURS", "H2", "O1a", "B3s", "B3"] and n == [1, 1, 1, 1] and kept and w == [29-m, 24], "rows %s; old text %s; %s words" % (use, n, w)
+    return use == ["OURS", "H2", "O1a", "B3s", "B3"] and n in ([1, 1, 1, 1], [1, 1, 2, 1]) and kept and w == [29-m, 24], "rows %s; old text %s; %s words" % (use, n, w)
 def c09(m=0):
     """which of the five leans on «the inside is round»: only B3s, by «inside, in the mean shape of the bounce»; H2 says «round» of its hole by itself; B3's wide hole isn't round inside at all, so the old words went against its own note"""
     r = rows(); q = "in the mean shape of the bounce"; lean = [k for k in ("OURS", "H2", "O1a", "B3s", "B3") if "mean shape" in r[k]["plain"]]; own = "a wide hole's inside isn't round" in r["B3"]["what the register's words claimed beyond it, and its home"]
@@ -185,6 +185,7 @@ def c22(m=0):
     return ok, "room, all energy: %s; no pairs %s" % ([tuple(round(y, 2) for y in x) for x in o], np.round(z, 2))
 
 # ---------------------------------------------------------------- words, form, Lean
+import laterwords
 def words():
     L = [x.split("\t") for x in read(os.path.join(TOP, "CHECK-INTURN-1067.tsv")).split("\n") if x and not x.startswith("#")]; return [dict(zip(L[0], r)) for r in L[1:]]
 def c18(m=0):
@@ -195,7 +196,7 @@ def c18(m=0):
         p = os.path.join(TOP, w["file"]) if w["kind"] == "page" else os.path.join(D68, w["file"]); old, new = w["old"].replace("\u23ce", "\n"), w["new"].replace("\u23ce", "\n")
         if w["kind"] == "page" and not os.path.exists(p): gone += 1; continue
         s = t.setdefault(p, read(p)); k = s.count(old+"#"*m); n += k == 1; t[p] = s.replace(old, new) if k == 1 else s
-        if k != 1 and not m and " ".join(new.split()) in " ".join(s.split()): n += 1; continue           # carried since
+        if k != 1 and not m and (" ".join(new.split()) in " ".join(s.split()) or laterwords.stands(w["file"], new)): n += 1; continue           # carried since
         if k != 1 and not m: print("   ", w["n"], w["file"], k, w["old"][:70])
     use = [w for w in W if w["kind"] != "no"]; return n+gone == len(use) and all(len(w) in (6, 7) and all(w.values()) for w in W) and {w["kind"] for w in W} <= {"page", "record", "register (M's yes)", "map", "no"}, "%d of %d, %d pages not at hand" % (n, len(use), gone)
 def c19(m=0):

@@ -310,8 +310,8 @@ def checks():
         total += r["n"]
         wrong += [key] if (cells, io, n) != (r["c"], r["io"], r["n"]) else []
     trip = [sorted(t["on"]) for t in x["trip"]]
-    meant = [[], ["ours 1 x depth"], ["time x ours 1"], ["time x depth"], ["time x depth"],
-             ["time x depth", "time x ours 1"], []]
+    meant = [[], ["time x ours 1"], ["time x ours 1"], ["time x depth"], ["time x depth"],
+             ["ours 1 x depth", "time x depth"], ["time x ours 1"], []]                 # the trip of CHECK-HOLDCAN-1069 since 1069
     add("m7", not wrong and total == 81 and len(x["reg"]) == 12 and trip == meant,
         "12 kinds x 36: mirrors, pushes and counts as mine, off: %s; regions %d; the trip lights %s" % (
             wrong or "none", total, "; ".join("+".join(t) or "-" for t in trip)))

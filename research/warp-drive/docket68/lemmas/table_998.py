@@ -331,7 +331,7 @@ class Graph:
                 big = lambda q: any(s.Z[x] > 1 < len(s.S[x]) for x in q)
                 if None not in (ca, cb) and ca + cb >= 1 or ca == 2 and big(B) or cb == 2 and big(A): out.append(("t2b", "s", a, b, A, B))
                 else: out.append(("t2", "c", a, b, A, B))
-            elif any(s.Z[e] in (8, 16) and not heavy(q) for e, q in ((a, A), (b, B))) and not (fa or fb): continue       # a hydroxyl swings free
+            elif any(s.Z[e] in (8, 16) and not heavy(q) for e, q in ((a, A), (b, B))) and not (fa or fb) and not (ba and bb and 16 in (s.Z[a], s.Z[b])): continue       # a hydroxyl swings free, but not on sulphur
             elif ba and bb: out.append(("t3", "s", a, b, A, B))
             elif fa or fb:
                 if fb: a, b, A, B = b, a, B, A                       # a is the flat end

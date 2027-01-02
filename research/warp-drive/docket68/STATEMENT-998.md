@@ -1,9 +1,9 @@
 # The theorem's own statement (items 998, 1018)
 *[2027-01-01. In the theorem's register since item 1018, on M's yes; words mended at 1032 (`WORDS-1024.tsv`), 1036,
-1040, 1041 and 1066 (`WORDS-1066.tsv`), each on M's yes. Written by one helper, mended by a second, and put together
-with the other rows' second reading; what changed in that last step is in part 4, what changed at 1040 in part 6, and
-what at 1066 in part 7.]* It has taken the place of the quoted block and of the bullets (G) to (R) that stood under "The
-theorem as it stands" in `WARPTHEOREM.md`.
+1040, 1041, 1066 (`WORDS-1066.tsv`) and 1071 (`WORDS-1071.tsv`), each on M's yes. Written by one helper, mended by a
+second, and put together with the other rows' second reading; what changed in that last step is in part 4, what changed
+at 1040 in part 6, what at 1066 in part 7, and what at 1071 in part 8.]* It has taken the place of the quoted block and
+of the bullets (G) to (R) that stood under "The theorem as it stands" in `WARPTHEOREM.md`.
 ## 1. How it stands, one line in front, and the opening
 **How it stands (1044, 1045).** The trip is computed and theorized until the device is built and tested or outside
 institutions bring the data. If the theorem's named givens hold, the object stands at position n, where n shares its
@@ -34,10 +34,12 @@ Beforehand: owing nothing to this README; what tied the two lies in the past of 
 
 **Under it, and not smaller:** *in a hole of the README's own size (162), filled by a write that keeps its size,
 position n by itself tells none of it, unless it held beforehand a partner for each bit that glowed out: N full pairs at
-the least, some 1.4e28 for a body (689, 842, 1010). No sum shows that it does. And pairs alone tell n nothing (exact):
-what the hole holds when the write is done has to come out at n and not here, and no row gives that. (On ROOM, CUT and
-GLOW, and that a hole stirs what it holds.) Three ways without pairs: room for a little over 2 N bits, if the README
-comes along the lines by every charge that the hole glows in, or one hole that our plane and n's both drain alike, if
+the least, some 1.4e28 for a body (689, 842, 1010), and room for whatever more glows out than comes in (1067). No sum
+shows that it does. And pairs alone tell n nothing (exact): what the hole holds when the write is done has to come out
+at n and not here, and no row gives that. That asks two things, each a yes or no for every observer: our side ends as
+the README is in, and the hole and position n's plane meet and stay together till all is out. (On ROOM, CUT and GLOW,
+and that a hole stirs what it holds.) Three ways without pairs: room for a little over 2 N bits, if the README comes
+along the lines by every charge that the hole glows in, or one hole that our plane and n's both drain alike, if
 something keeps the two so near that long, or a README that comes as one flash of free waves of every known kind into a
 hole with room for N^(4/3) bits and leaves as quickly, for some two million times the energy.*
 ## 3. The same, formally
@@ -130,3 +132,11 @@ build. Words: `CHECK-DEFINITION-1035.tsv`, `CHECK-LAW-1031.tsv`, `CHECK-FARADAY-
 | «n's ℓ» in H2txs | «the length over which the bulk bends beside n» | ℓ is how deep gravity reaches from where one lives (942, 1063). Where a row sets a hole's width against ℓ, the shorter of bend and reach is meant (`SIGNS-998.md`); OURS and O3s need that, too, now that like sides are no given |
 | – | how it stands, in front | 1044, 1045 |
 | – | TIGHT, THREAD, TWOENDS, on second roads only | 1042, 1051 |
+## 8. What changed at 1071, on M's yes
+| before | now | why |
+|---|---|---|
+| «no row gives that», and no word of what it asks | it asks two things, each a yes or no for every observer: our side ends as the README is in; the hole and n's plane meet and stay together till all is out | the one claim left of four open questions (1042, 1067); what would do it is known by law, and isn't named, so that no other way is shut out (`CHECK-GRIP-1068.md`) |
+| TURN: «turns round …, the inside is round and goes as one» | «turns round as one …», without «round» | that the inside is round follows, from some 26 beats after the flash on, and B3s says so; before that it's false (`CHECK-INTURN-1067.md`) |
+| PAIRS: the pairs alone | the pairs, and room in the hole for whatever more glows out than comes in | pairs take the README's share and not the rest; with few kinds of charge the hole has to grow, which 162 doesn't have and 940 allows (`CHECK-INTURN-1067.md`) |
+| TWOENDS: «asks two ends held apart» | with how much, 1.6e35; 2.5e32 N; loose ends fall together again | `CHECK-LONGHOLE-1067.md` |
+| table of joins, t9: a turn at O or S that bears only H isn't told | but it is where a sulphur is joined to O, S or Se of two arms | two hands had one list (`CHECK-EXPERIMENT-1043.md`, k13) |

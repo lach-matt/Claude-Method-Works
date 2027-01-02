@@ -176,7 +176,7 @@ def k12():
 
 def k13():
     """line t9 of the record's table: H-S-S-H and H-O-S-H have one string for two things; one line in the program parts them, peroxide stays one"""
-    d = "/home/user/Claude-Method-Works/research/warp-drive/docket68/lemmas"; src = open(d + "/table_998.py", encoding="utf-8").read(); old = "and not (fa or fb): continue       # a hydroxyl swings free"; assert src.count(old) == 1
+    d = "/home/user/Claude-Method-Works/research/warp-drive/docket68/lemmas"; src = open(d + "/table_998.py", encoding="utf-8").read(); old = "and not (fa or fb): continue       # a hydroxyl swings free"; now = "and not (fa or fb) and not (ba and bb and 16 in (s.Z[a], s.Z[b])): continue       # a hydroxyl swings free, but not on sulphur"; src = src.replace(now, old); assert src.count(old) == 1      # in the table's program since 1071
     import types
     def load(s, n):
         m = types.ModuleType(n); m.__file__ = d + "/table_998.py"; sys.modules[n] = m; sys.path.insert(0, d); exec(compile(s, n, "exec"), m.__dict__); return m

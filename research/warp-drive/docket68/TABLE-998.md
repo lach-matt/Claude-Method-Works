@@ -1,12 +1,12 @@
 # The table that row ENCODE was owed: what is joined, how near, which way turned (item 998, after S0)
-*[2027-01-01, its first edition.]* Second reader: `CHECK-TABLE-998.md`; what was found in both looks is mended since, or
-told (part 8; 0, 3). The table is data: `JOINS-998.tsv`, 157 lines. `lemmas/table_998.py` (own code, t01 to t18 in 50 s,
-26 broken copies caught) reads every number from it; `lemmas/Table998.lean` (core only, **[L]**). Labels: exact,
-computed, estimate, deduced, READ (at the source), recalled.
-*Trial*: my own runs, folder `work`. 441 and 901 hold. **Words.** *Join*: a chemical bond. *Tie*: what a hydrogen, or a
-big metal ion, leans on. *Arm*: a join or tie as seen from its atom. *Lie*: one of the ways a thing can stand. *Ridge*:
-where few are found, between two lies; it counts from 3 kT at a body's warmth. *kT*: what warmth gives a thing to shake
-with.
+*[2027-01-01, its first edition; since 2027-01-02 its second, for one slip on line t9 (1043, 1071).]* Second reader:
+`CHECK-TABLE-998.md`; what was found in both looks is mended since, or told (part 8; 0, 3). The table is data:
+`JOINS-998.tsv`, 157 lines. `lemmas/table_998.py` (own code, t01 to t18 in 50 s, 26 broken copies caught) reads every
+number from it; `lemmas/Table998.lean` (core only, **[L]**). Labels: exact, computed, estimate, deduced, READ (at the
+source), recalled. *Trial*: my own runs, folder `work`. 441 and 901 hold. **Words.** *Join*: a chemical bond. *Tie*:
+what a hydrogen, or a big metal ion, leans on. *Arm*: a join or tie as seen from its atom. *Lie*: one of the ways a
+thing can stand. *Ridge*: where few are found, between two lies; it counts from 3 kT at a body's warmth. *kT*: what
+warmth gives a thing to shake with.
 
 *Left and right (1047):* a list tells of each hand whether it is like the list's first one; which that is, is told once
 for the whole list, by the hand that the weak force takes in matter of the thing's own kind. *The moment:* a list is
@@ -14,13 +14,14 @@ taken at one moment of the thing's own.
 
 **The answer.** *The table is written, and row ENCODE can stand with no premise named: that hangs on no single line of
 it. This is its first edition, with the second look's seven lines in (the reach of aluminium and of lithium, h3, t2b,
-t8, t9, k2). A slip found later makes a new edition; the row stays.* It is a definition, of the look alone.
-How a thing behaves follows from its list and its place (1035). Two atoms are joined when
-nearer than a set share of their two reaches, and hands, sides and turns are told by signs. Nothing is refused for want
-of a line; but what lies right on a wall has no string, and the program stops aloud at some things. All the cases asked
-for come out alike or unlike as they should, and 24 of 24 drawings come back from the string alone. *The count of a
-body's README is 1.4e28 bits (1.2 to 1.6e28, estimate): 939's figure again, by 939's own coder at this table's walls.
-2.5e28 stays the top.*
+t8, t9, k2). A slip found later makes a new edition; the row stays. The second edition (1071) tells both hands where a
+sulphur of two arms is joined to an oxygen, a sulphur or a selenium of two: there the turn has a ridge of 7 to 9 kT. No
+body's count moves.* It is a definition, of the look alone. How a thing behaves follows from its list and its place
+(1035). Two atoms are joined when nearer than a set share of their two reaches, and hands, sides and turns are told by
+signs. Nothing is refused for want of a line; but what lies right on a wall has no string, and the program stops aloud
+at some things. All the cases asked for come out alike or unlike as they should, and 24 of 24 drawings come back from
+the string alone. *The count of a body's README is 1.4e28 bits (1.2 to 1.6e28, estimate): 939's figure again, by 939's
+own coder at this table's walls. 2.5e28 stays the top.*
 ## 0. What goes against it, strongest first
 1. **The program does less than the rule.** By the rule a thing is a *room*: all that can be reached without crossing a
    wall. The program knows a room by the table's words, and by links and knots.

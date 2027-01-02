@@ -107,6 +107,8 @@ def k04(D):
             continue
         if r["quotation or old text"].startswith("gravity's pull near and far beside our plane") and "gravity's pull near, within two ℓ, and far beside our plane" in flat(read(r["file"])):
             continue                                                     # said more closely since item 1066
+        if r["quotation or old text"].startswith("some 1.4e28 for a body, and none in one hole") and "some 1.4e28 for a body. Where more bits glow out than come in" in flat(read(r["file"])):
+            continue                                                     # two sentences since item 1071
         if flat(r["quotation or old text"]) not in flat(read(r["file"])):
             bad.append((r["file"], r["quotation or old text"][:50]))
     n = len(kind(D, "number"))

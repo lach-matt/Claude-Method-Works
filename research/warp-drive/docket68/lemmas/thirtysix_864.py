@@ -2,7 +2,8 @@
 """thirtysix_864.py -- the numbers of the bulk map's section on the 36 places (items 864 and 865).  Page: bulkmap.html.
 
 Nothing new is worked here.  It takes the periodic table's 36 from data/cells_864.json, gravity's 36 from
-data/parts_864.json, both seated with a second reader each, makes them small, and puts them into the page as one block.
+data/parts_864.json, both seated with a second reader each, and the trip, since item 1069, from
+trip_holdcan_1069.json (the theorem's hole, on our plane alone; until then parts_864.json's own), makes them small, and puts them into the page as one block.
 
   t1  the block in the page is what the two seated files give                                              exact
   t2  25 shut, 10 real, 1 helium's; the three whose turn a real orbit takes                                exact
@@ -32,6 +33,8 @@ def seated():
     for name in ("cells_864.json", "parts_864.json"):
         with open(os.path.join(DATA, name), encoding="utf-8") as f:
             out.append(json.load(f))
+    with open(os.path.join(HERE, "trip_holdcan_1069.json"), encoding="utf-8") as f:
+        out[1]["trip"] = [dict(moment=t["m"], where=t["w"], on={k: dict(what=v) for k, v in t["on"].items()}) for t in json.load(f)]
     return out
 
 

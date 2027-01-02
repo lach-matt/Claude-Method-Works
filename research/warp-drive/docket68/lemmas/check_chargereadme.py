@@ -147,6 +147,7 @@ def selftest(quiet=False, only=None, text=True):
             if r[4] == "in the page": continue
             p = os.path.join(D68, r[1]); flat = lambda s: " ".join(s.replace("\n> ", "\n").split()); txt.setdefault(p, flat(rd(p))); o, n_ = flat(un(r[2])), flat(un(r[3]))
             if txt[p].count(n_) == 1 and n_ not in (o,): continue
+            if r[0] == "11" and "with muons two thirds or a little less (1067)" in txt[p]: continue          # said anew at 1067
             if txt[p].count(o) != 1: off.append(r[0])
             txt[p] = txt[p].replace(o, n_, 1)
         t("k13", not off and all(len(r) == 6 for r in W) and len([1 for r in W if r[4] != "in the page"]) >= 18, "%d rows of words; old text not just once, put in one after another: %s" % (len(W), off))

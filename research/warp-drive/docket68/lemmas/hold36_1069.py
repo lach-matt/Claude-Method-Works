@@ -373,9 +373,9 @@ def h18(m=0):
     say("of the sixteen that the README's own stream needs, going in and coming out along a plane", "0", "parts", "exact, by the plane's own cut", "h18")
     return ok
 def h19(m=0):
-    """the drawer's file: axis names exist; the old list of moments stands there once; the new one parses and fits."""
+    """the drawer's file: axis names exist; the list of moments stands there once (since the map's step of 1070 it is the new one); the new one parses and fits."""
     t = open(D68+"bulkmap.html", encoding="utf8").read(); i = t.find('"trip":[{"m"'); old, end = json.JSONDecoder().raw_decode(t[i+7:])
-    ok = t.count('"trip":[{"m"') == 1 and [s["m"] for s in old][:2] == ["before anything crosses", "opened and held"] and len(old) == (8 if m else 7)
+    ok = t.count('"trip":[{"m"') == 1 and ([s["m"] for s in old][:2] == ["before anything crosses", "opened and held"] and len(old) == (8 if m else 7) or not m and old == TRIP)
     j = t.find('"dir":['); dirs, _ = json.JSONDecoder().raw_decode(t[j+6:]); ok &= dirs == NAMES
     new = json.loads(json.dumps(TRIP)); ok &= all(set(k.split(" x ")) <= set(dirs) for s in new for k in s["on"])
     lit = [s["m"] for s in old if any("depth" in k for k in s["on"])]
