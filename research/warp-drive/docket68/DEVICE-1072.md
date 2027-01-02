@@ -1,0 +1,67 @@
+# What the device must be able to do: the standing list (items 1052 and 1072)
+*[2027-01-02. Second reader: `CHECK-NOTLIGHT-1070.md`, last part, and `CHECK-DEVICE-1072.tsv`; its corrections are
+worked in.]* M, at 1072, on the end of a magnetic line at position n: «make a note of this for the device and what i
+must be able to do». This page keeps the whole list in one place from now on. **Amounts and conditions only.** How the
+device is built comes later (901), and what the work dictates, it has to fit (902). Nothing here is a design, and no way
+is shut out by it (746). Sources: `MAKERS-1051.md`, `CHECK-HOLES-1051.md`, `CHECK-GIVENS-1044.md`,
+`WHOLEPROTONS-1067.md`, `CHECK-INTURN-1067.md`, `GRIP-1068.md`, `CHECK-GRIP-1068.md`, `NOTLIGHT-1070.md`,
+`CHECK-NOTLIGHT-1070.md`. Pairs of numbers: ℓ = 0.667 nm, an example; 10.607 µm, the top of what is measured at 68 in
+100. A body's README, 1.4e28 bits. `lemmas/device_1072.py` (own code) makes every number of part 2 again from the
+sources' own.
+**Words.** *r, E*: radius and weight of the README's hole, 7.0e-18; 1.8e-16 m and 1.05e19; 4.2e17 J. *Beat*: light's
+time over r, 2.3e-26; 5.9e-25 s. Part 1 is read by clocks and rulers that rest relative to the hole, on our plane and
+many r from it. Part 2 by position n's own, on its plane near the spot; *push* and *pace* there are relative to the
+hole. *End*: the end of a magnetic line, where the line stops. Nobody has seen one.
+
+## 1. On our side (1052, as the warp map has it, for the first of its three ways)
+| what it must be able to do | amounts | what nobody knows |
+|---|---|---|
+| lay pairs beforehand, one half in what carries the README, the other at position n | 1.4e28 | what ties so many |
+| bring the hole's energy to one point of our plane, as light or as anything else that does the same | 1.06e19; 4.2e17 J, within 4.2e-18; 1.1e-16 m, all there within 4.7e-26; 1.2e-24 s, even to 1 in 100; distance times sideways speed under 2.1e-9; 5.3e-8 m² a second | what gathers it |
+| hold the hole till the README is in, and then let go, toward position n's side | 43,000 to 62,000; 8,600 to 12,400 magnetic lines across it, for 10 ms; 2 s | what keeps them there, what ends the hold on time, and what gives the side. *Or in place of the lines:* a bulk that bends within 3 to 6 nm, with our plane's two sides alike |
+| send the README in, as charge that runs along those lines | 3.5e18; 1.4e17 J by every kind of charge; 8.5e18; 2.7e17 J by electrons and muons, and then the hole has to grow to one and a half times its room | how every kind comes |
+| leave no mark of it here | none | how |
+
+*The other two ways of 1052:* one flash with twice the room and no pairs, 1.7e19; 6.7e17 J; or two ends of one thing,
+both in our sky, 2.2e19 to 2.4e19; 8.7e17 to 9.6e17 J, its ends pulled apart with 1.6e35; 2.5e32 N or more. *All energy
+together, in weights of the lightest hole:* 1.34, or 1.8; 1.7 with electrons and muons alone; 1.87 or 1.54; 2.4 to 2.6.
+*No maker meets three things* (1052): that our side ends as the README is in; that the hole and position n's plane stay
+together (part 2); that it turns, opens white there, and the matter of position n builds.
+
+## 2. At position n: the hold that the end of a magnetic line would give (1068, 1070, 1072)
+*What for:* our side lets go, the hole falls, and passes position n's plane with 0.71 of light's pace, relative to that
+plane, where gravity is half ours. Their universe is there and weighs enough (M, 1068). What is missing is a hold, by
+whatever way. **What any hold has to do:** pull the hole back with more than 1.41 times its weight on the slope there,
+6.7e28; 1.7e23 N on our slope, a third of that if n's plane is a top, till all is out. Magnetic lines of position n's
+own that *end* in the hole would be one.
+| what it must be able to do | amounts, where gravity at n is half ours | how sure |
+|---|---|---|
+| have ends there, all of one sign | 1.7e9; 6.6e7 of them on our slope, a third of that if n's plane is a top; by light's strength as 1005 has it in such fields 2.0e9; 7.6e7. On our slope no more than 1.2 times the least keeps n's plane smooth round the hole; beyond that it crumples, and the pull stays | computed; nobody has measured light there |
+| each heavy by itself | over some 35,000 to 37,000; 290 to 310 TeV, or the hold tears. Weightless ones don't do it by known law: their opposite comes out of empty space for nothing (1070) | estimate |
+| have them at the spot where the hole comes by | the first ones within 2.4 r of its way: 1.7e-17; 4.2e-16 m. Whoever comes later has to follow them down the piece of n's plane that they draw out | the first exact in five directions; the rest deduced |
+| in time | the first ones as the hole goes through, and before n's bare plane shuts behind it, 1.3 beats, 3e-26; 8e-25 s. The full number while it's still within a few r: each r farther asks of every end about 1.2 times as much push again as the last one needs to reach the hole. By the pull alone there would be more time: each ℓ of delay (light's time over it: 2.2e-18; 3.5e-14 s) asks 2.7 times as many | the first and the 1.2 computed; the 2.7 exact |
+| against the push of those already in, for like ends push each other | the last with some 36,000; 7,000 times its weight, relative to the hole, so within 4e-10; 1e-8 of light's pace till just before the edge; the first 60,000; 10,000 with less than their weight; all together 2e-8; 3e-11 of E, if they are in at once; a thousand r late some 2,400 times that | computed, one strength of light all through |
+| keep them in till all is out | 1e19 to 4e19; 5e20 to 2e21 beats: 2e-7 to 1e-6; 3e-4 to 1e-3 s | estimate |
+| then let them go | ends torn out as the hole shrinks; else one of 7e-6; 1e-7 of its weight stays for good, against 109 and 390 | computed; that they are torn out so isn't shown |
+
+*So this is what M's sentence asks of the device:* something that carries one over the charge, is heavy, and comes
+toward the hole so fast that it runs as light does; of one sign; in that number; at that spot and moment; and that lets
+go at the end.
+**What would do as well:** threads that pull as hard, 6.7e28; 1.7e23 N in all on our slope; a hole with two mouths in
+position n's sky, whose lines need no ends (1008). The theorem names none of them: it asks only that the hole and their
+plane meet and stay together till all is out (1071).
+
+## 3. What goes against part 2, strongest first
+1. **The device is here, and the ends are asked there.** An end of ours counts as none for position n's magnetism. So
+   either the device reaches their magnetism through what both have from the bulk (843, 844), or position n has such
+   ends by itself. No sum shows either. And nothing worked says what would set the spot, 1.7e-17; 4.2e-16 m, and the
+   moment there.
+2. Nobody has seen an end, and nothing known makes them, or parts north from south. Whoever brings one sign leaves the
+   other in the same sky (exact).
+3. Heavy enough to stay and light enough to go at last: both are asked of the same ends, and neither is known.
+4. The hole has to meet their plane first. Between the planes nobody holds it, for 7.5e7; 4.7e10 beats, and to which
+   side it falls is a toss.
+5. On our slope there's little room with n's plane smooth: 1.2 times from the least number to the most at half our
+   gravity, and none under 0.35 of ours. Beyond it the plane crumples, and the pull stays.
+6. How light behaves in lines so dense nobody has measured (1005).
+7. By 162 the corridor is there «at once»; this hold grows as the hole falls.

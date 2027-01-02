@@ -105,6 +105,7 @@ step.*
 - *Find:* the list doesn't tell peroxide's twist: a turn at an O or S that bears only H is left out (t9). For peroxide
   that is right, its ridge is 1.8 kT. For H-S-S-H it is 8.8 kT (1,887 per cm, READ, 2610.41782, p. 5), over the table's
   own 3.
+  *[2027-01-02, carried at 1071: the table's second edition tells both hands there; H-S-S-H's list names its hand.]*
 - *Names elsewhere:* no join at rest moves by more than 0.014 widths at any place (0.021 by the quick method). All 35
   keep their names with every atom moved by 0.02 (three tries each). Set down again *at home's place of rest* at light 1
   and 1.25, all but the turns of FCH₂-CH₂F at 0.3, those with iodine or bromine at 0.65, too: none left it by more than

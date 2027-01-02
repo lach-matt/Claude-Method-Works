@@ -78,7 +78,9 @@ LOADED, in its words, with one hope less and two stand-ins.
   radius; if it breaks as such vortices do it is gone in a tenth of a beat (estimate).
 
 **What the state does to the rest.** *To the README as charge:* through the mended room electrons pass "with no
-impediment" (READ 2004.06084, p. 8); through the state itself it isn't worked. *To HEAVY:* a line pulls less on an end
+impediment" (READ 2004.06084, p. 8); through the state itself it isn't worked *[1070: by count as many lanes of
+electrons run on behind it as before; each charge hands it a quarter of its lines in turning, and whether that leaves a
+mark is open]*. *To HEAVY:* a line pulls less on an end
 there, so an end must weigh 3 to 7 TeV and not 6 to 8; its words are safe. *Known law has half-ends* (record): 0.46 of a
 step, tied in pairs by a string; the field that parts them is just the first step (exact for a Higgs as heavy as the Z).
 They take no net line off. *To 739 and 755:* in any such state, cold, lines pull just as hard as they weigh.

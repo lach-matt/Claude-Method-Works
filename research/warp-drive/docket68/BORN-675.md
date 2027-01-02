@@ -57,7 +57,9 @@ keep one cone. That goes against your 328. Lines that keep only to the outside d
 wouldn't help a mouth either.
 
 **A bulk filled with magnetic charge: yes.** Think of a superconductor. It is filled with free electric charge, and
-magnetism can't enter it. This is the same thing turned round: a bulk filled with free magnetic charge, which
+magnetism can't enter it. This is the same thing turned round: a bulk filled with free magnetic charge *[1070: free
+isn't enough, it has to be gathered in one state, as in that superconductor; loose ends let a still charge's electric
+lines creep in, as plain copper does a still magnet's]*, which
 electricity can't enter. It is the same everywhere, so it picks out no direction, and 328 stands.
 
 **It does a job the record had no answer for.** Something has to keep light on our plane, and the heavy field doesn't

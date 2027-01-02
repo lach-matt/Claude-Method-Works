@@ -1,0 +1,51 @@
+kind	what	value (0.667 nm; 10.607 um where two stand)	unit	how sure	where
+number	radius; weight; heat of the README's hole	7e-18; 1.76e-16 | 1.05e+19; 4.16e+17 | 4.49; 0.178	m | J | GeV	computed, as the record	n01
+number	magnetic field where the W's lowest step weighs nought; where the Higgs value goes	1.09e+20; 2.65e+20	T	exact on the weights; READ 2206.14008 p. 1	n02
+number	field at which the W's change begins, by numbers	7.4e+19	T	READ 2206.14008 p. 2: 0.68(5) of the plain sum	n31
+number	field at the hole's edge, fewest lines	2.89e+23; 9.14e+19	T	computed, as the record	n03
+number	bubble and belt reach out to, fewest lines	33; 51.4 | 0.587; 0.915	r	computed (lines as 1 over distance squared)	n04
+number	bubble and belt reach out to, most lines	9.42e+03; 1.47e+04 | 72.2; 112	r	computed (lines as 1 over distance squared)	n04
+number	bubble and belt reach out to, grip of 1068 lines	6.57e+03; 1.02e+04 | 51.5; 80.2	r	computed (lines as 1 over distance squared)	n04
+number	belt reaches out to, by numbers, fewest lines	62.4 to 74.9; 1.11 to 1.33	r	computed from that field	n31
+number	lanes of the W on N lines	N - 1 for each sign	-	exact; READ 2406.14357 p. 2; Lean	n06
+number	skin outside the belt in which the W's weight is under 8.7; 0.32 GeV	0.00591; 7.93e-06	of the belt's radius	computed	n07
+number	lines at which the belt begins on the edge, 10.607 um	1.03e+04; by numbers 6.99e+03	-	computed	n07
+number	what lines weigh of plain light's: at 1.2 times the first field; at the second; deep in	0.972; 0.869; 0.777	-	closed form, the first for a Higgs as heavy as the Z	n08
+number	lanes that get off the hole, the W counted	8; 5	a line	own count; record	n09, Lean three_lanes_a_family
+number	price by electrons; with muons; electrons and W; electrons, muons and W	0.943; 0.746 | 0.668; 0.566 | 0.942; 0.746 | 0.668; 0.566	E	exact on the lanes' law	n10, n11
+number	lanes a line: at the edge; roads far off	9; 9 | 10; 6	-	READ 2004.06084 p. 8; own count	n12
+number	least energy of the Higgs field's four parts at the edge, 0.667 nm	2.92e+03 GeV, 651 heats	GeV	computed; READ 2004.06084 p. 8 in form	n29
+number	W's in the glow far off, a roof	1e-10; 2e-193	of the glow's energy	estimate	n13
+number	way of a W of twice its weight	1.6e-16	m	known width	n14
+number	weightless waves a pattern for F kinds; the even pattern	F; F - 1	-	exact to first order in light's strength; Lean	n15
+number	patterns more light than charge, electrons, fewest lines	100; 20 (l to 9; 3)	lanes	computed; record 751 has the law	n16
+number	first charge on the hole	0.103; 0.00409	GeV	exact, plain light	n17
+number	weightless ends: a pair forms in; hold asked	4.7e-06; 2.35e-05 | 7e7; 4e10	beats	estimate, an order; asked: 1068	n18
+number	least weight of an end that lasts as long as the grip asks	3.53e+04; 289	TeV	computed, law for points; 1068 has 37,000; 310	n19
+number	push of the last end over its weight	3.6e+04; 7e+03	-	computed; 0.8 times the root of the lines, whatever the radius; light's strength 1/90; 1/95 (record)	n20
+number	push of all the ends that the grip asks	2.0e-8; 3.0e-11	E	computed	n20
+number	what one weightless end would add to light's strength, a tenfold of distance	0.122	-	estimate, one loop	n21
+number	distance that halves a weightless charge: an electron's; a magnetic end	e^646; 1.15	times	estimate, one loop	n30
+number	least end over the electron's charge; force over the electrons'	68.5; 4695	-	exact	n22
+number	answer to a still charge's electric lines: loose ends; gathered	0; the share that is gathered	-	exact for free ones	n23
+number	how deep a still charge's lines creep into loose ends: a year; since our sky began	1.48e-12; 1.27e-11 | 3.56e-09; 3.04e-08	m	estimate; filling as stiff as the bulk's own scale	n28
+number	time in which they creep as deep as light's own room, 1.6e-19 m	4e-14; 6e-17	s	estimate	n28
+number	pace of a thread's free end in its plane	1	of light's	exact	n24
+number	gap of the wave with one sign, crystal, 10 T; 40 T	0.041; 0.081	eV	estimate: pace 3e5 m/s, 20 for the crystal's own answer, 12 pairs of points	n25
+number	lines for the grip by light of 1/90; 1/95 (GRIP-1068 takes 1/126)	2.0e9; 7.6e7	-	exact in form; 1068's and 1005's numbers	n26
+number	a neutrino from afar that is to find a lane	9.2	TeV	deduced, even ball	n27
+source	2206.14008	p. 1	W's step; two smooth changes; structures as W and Z gather; the second change brings the weak force's order back	READ	
+source	1007.0435	p. 36	Weinberg and Witten's law for a charge, in words	READ	
+source	2004.06084	p. 4, 8	only hypercharge's lines are left; table of lanes; force free electrodynamics	READ	
+source	2406.14357	p. 1, 2, 3	up to 22 in 100 of the magnetic charge in the cloud; j = |n|/2 - 1; anti-Lenz law	READ	
+source	0804.4672	p. 7, 19	a tensor that looks alike to all and weightless twists; charge nought from three halves on; the IR charge is always zero	READ	
+source	hep-th/9407087	p. 27	weightless ends: the electric strength diverges	READ	
+source	1012.6026	p. 1, 9	the chiral wave, at light's pace in strong lines	READ	
+source	1209.0007	p. 1	charged vector mesons cannot be condensed	READ	
+source	hep-th/9708147	p. 1, 4	a charge on a plane is a thread's end; an end of a line is its twin's	READ	
+source	hep-th/9612128	p. 1	light kept to a wall by what locks outside	READ	
+source	0710.5515	p. 1, 3	ends in spin ice, 1/8000	READ	
+source	1204.1325	p. 1	its light, foretold	READ	
+source	cond-mat/0604323	p. 3	charge in graphene, c/300	READ	
+source	1209.2052	p. 1	light's own charge under 1e-14 e on a desk	READ	
+note	words to change	stand in CHECK-NOTLIGHT-1070.tsv	
