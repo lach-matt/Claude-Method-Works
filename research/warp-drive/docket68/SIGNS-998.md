@@ -8,7 +8,7 @@ these another sense.*
 | 𝒰; u ∈ 𝒰; us, n ∈ 𝒰 | universes by their amounts; us = ours; n = a position n |
 | G(u,s) ∈ Geo ∪ {⊥} | the geometry that s comes to in u, or none; W(s) ⊂ 𝒰 its walls: {u : G(u,s) ≠ ⊥ ∧ B(u,s) ≈ B*(s)} |
 | B(u,s), B*(s), ≈ | what s does next in u, with what odds, by its own clock, as warm as s tells; the same at the relations that s's own counts tell (where they tell none: at any with G(u,s) ≠ ⊥); alike as a whole (a body: it lives) |
-| G₄(u), ℓ(u), l_P(u) | a universe's gravity, depth of reach, Planck length; x(u) the pace of its clocks over ours (and nothing else) |
+| G₄(u), ℓ(u), l_P(u) | a universe's gravity, depth of reach, Planck length; b(u) the length over which the bulk bends beside u's plane, one with ℓ(u) at a top of an even way; where a row sets a hole's width against ℓ, the shorter of the two is meant; p(P) the pace of a clock standing at the place P over one far off in our sky, by gravity's one wave; x(u) := p far off in u's sky (and nothing else); μ(u) how many times as heavy as ours u's grains are, all in step |
 | D; G_D, l_D | number of directions (4 or 5); gravity and least length there; G₅, l₅ for five |
 | H; r, A, M, w, β | a hole: radius, area of its face, room in bits M = A/(4 ln 2 · l_D^(D−2)), weight w (energy), beat β = r/c |
 | E(N) | weight of the lightest hole with room for N bits; r_h(N) its radius; r₀ the wide hole's |

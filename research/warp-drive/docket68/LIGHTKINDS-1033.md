@@ -1,10 +1,11 @@
 # Every form of light in the project, and what makes it (item 1033, first part)
 Second reader: `CHECK-LIGHTKINDS-1033.md`; its corrections are worked in. *[2027-01-01.]* `lemmas/lightkinds_1033.py`
 (own code; 28 broken copies caught), `KINDS-1033.tsv` (40 forms; G4 and W6 are new, no code has changed its meaning),
-`LIGHTKINDS-1033.tsv` (numbers, makers, 33 sources, 100 rows, 35 premises). READ: opened by me or my second reader, page
-or abstract; *record*: docket68. 441, 820, 908, 971, 982 hold. Pairs: ℓ = 0.667 nm, an example; 10.607 µm. **Words.**
-*Form*: one kind of thing that our pages call light, or a wave. *Gap*: no maker known, so it has to be a premise with a
-name. *r, E*: radius and energy of a body's hole (8.5e-18; 2.1e-16 m; 1.5e19; 6.1e17 J). *Lean on*: the sum needs it.
+`LIGHTKINDS-1033.tsv` (numbers, makers, 33 sources, 100 rows, 35 premises; 38 since 1066). READ: opened by me or my
+second reader, page or abstract; *record*: docket68. 441, 820, 908, 971, 982 hold. Pairs: ℓ = 0.667 nm, an example;
+10.607 µm. **Words.** *Form*: one kind of thing that our pages call light, or a wave. *Gap*: no maker known, so it has
+to be a premise with a name. *r, E*: radius and energy of a body's hole (8.5e-18; 2.1e-16 m; 1.5e19; 6.1e17 J). *Lean
+on*: the sum needs it.
 
 **The answer.** *«Light» and «wave» stand for 40 things in the project: 11 forms of free light, 4 of light's field that
 stays with its charge or magnet, 2 of unrest, 3 heavy relatives, 6 of the bulk or of other universes, 4 of gravity, 4

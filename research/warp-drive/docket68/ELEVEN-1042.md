@@ -1,5 +1,6 @@
 # The eleven questions read whole again, after 994 to 1041 (item 1042, page B)
 Second reader: `CHECK-QUESTIONS-1042.md`; its corrections are worked in and marked Q2.
+*[1066, on M's yes: like sides are no given any more. LOADED takes them in, and the statement has fourteen.]*
 
 *[A helper's page, 2027-01-01.]* `lemmas/eleven_1042.py` (own code: k01 to k10, sums s1 to s9; 18 broken copies caught),
 `lemmas/Eleven1042.lean` (core, 10 theorems; 6 false copies refused; **[L]**), `ELEVEN-1042.tsv` (a row a question, a

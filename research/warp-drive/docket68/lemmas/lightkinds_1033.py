@@ -173,6 +173,7 @@ P = {
 "FLASH": ("N1","",0,"told","a flash of every known kind, set by one README; its maker is this premise"),
 "ASONE": ("N1","F1",0,"told","«a hole that is all light» should say free waves"),
 "FLAT": ("F3","F2",0,"",""), "DARK": ("F2 F3","",0,"",""), "CLASS": ("","",0,"",""), "STEADY": ("G2","",0,"",""),
+"TIGHT": ("","",0,"",""), "THREAD": ("","",0,"",""), "TWOENDS": ("B3","",0,"told","its lines come with a birth in two ends, which nothing known brings about"),                 # since item 1066
 }
 # the ten of item 1032's first thoughts, and the sixteen of LIGHTREC-823, part 3, each in its place here
 TEN = {"a":"F1 F4","b":"B1 B2 B3","c":"N1","d":"N2 F6","e":"N3","f":"H1 H2","g":"K1 H3","h":"K2 U2","i":"G1 G2","j":"W3 W4"}
@@ -323,7 +324,7 @@ def selftest(quiet=False):
       f"makers by law {[len(x) for x in law]}, seen {[len(x) for x in seen]}")
     rows, prem = register()
     names = [x[0] for x in rows[1:]]; pn = [x[0] for x in prem[1:]]
-    t("t17", set(names) == set(R) and len(names) == len(R) == 100 and set(pn) == set(P) and len(pn) == 35, "all 100 rows and 35 premises are in the list, no others")
+    t("t17", set(names) == set(R) and len(names) == len(R) == 100 and set(pn) == set(P) and len(pn) == 38, "all 100 rows and 38 premises (35 until item 1066) are in the list, no others")
     lit = [x[0] for x in rows[1:] if any(re.search("light|photon|flash|glow|\\brays?\\b", v, re.I) for v in x[1:])]
     lip = [x[0] for x in prem[1:] if re.search("light|flash|glow", " ".join(x), re.I)]
     cov = [x for x in lit if not (R[x][0] or R[x][1])] + [x for x in lip if not (P[x][0] or P[x][1])]

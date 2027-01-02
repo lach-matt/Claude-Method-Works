@@ -27,12 +27,14 @@ def hole(N, ell):
 push = lambda ell: 3 * c**4 / (4 * PI * G * ell**2)                       # our plane's push, like sides
 
 def g01(m=0):
-    """the register: 100 rows, 61 stand, 30 on named givens, 1 theorized, 8 names; 35 givens, 15 of them in the statement; each given's count of rows"""
+    """the register: 100 rows, 61 stand, 30 on named givens, 1 theorized, 8 names; 35 givens, 15 of them in the statement (38 and 14 since item 1066, when SIDES
+    went out of the rows and three second roads got a name); each given's count of rows"""
     R, P = reg(); k = [sum(v[1] == s for v in R.values()) for s in ("stands", "on named premises", "computed and theorized", "a name")]
     S = [p for p in P if P[p][3] == "yes"]; n = {p: sum(p in v[0] for v in R.values()) + (m if p == "LAW" else 0) for p in P}
     told = all(n[p] == int(P[p][2].split(":")[0]) for p in P); page = PAGE()
     on_page = all(re.search(r"\| \*\*%s;\*\* %d \|" % (p, n[p]), page) for p in S)
-    return k == [61, 30, 1, 8] and len(P) == 35 and len(S) == 15 and told and on_page, "%s, %d givens, %d in the statement" % (k, len(P), len(S))
+    late = P["SIDES"][3] == "no"
+    return k == [61, 30, 1, 8] and (len(P), len(S)) == ((38, 14) if late else (35, 15)) and told and on_page, "%s, %d givens, %d in the statement" % (k, len(P), len(S))
 
 def g02(m=0):
     """rows by steps of section 7; 19 of 31 leaning rows on the hole's outside alone, 22 with LOADED, SIDES, THIN"""

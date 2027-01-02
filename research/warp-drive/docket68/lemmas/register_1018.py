@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""register_1018.py -- is the theorem's register what M said yes to (items 1018, 1032, 1036, 1040 and 1041)?  Own code; it reads and adds nothing.
+"""register_1018.py -- is the theorem's register what M said yes to (items 1018, 1032, 1036, 1040, 1041 and 1066)?  Own code; it reads and adds nothing.
 
 It holds five places against one another: ROWS-998.md (the page M saw), ROWS-998.tsv and PREMISES-998.tsv (the tables),
 STATEMENT-998.md, WARPTHEOREM.md ("The theorem now", "The register now") and warptheorem.py (REGISTER_1018), and sees that
@@ -7,13 +7,13 @@ the register as it stood from 331 to 1017 is still there word for word.
   r01 names     the 99 names of before and OURS, none twice, in the page's tables and in the program
   r02 counts    61, 30, 1, 8 of 100; 40, 21, 1, 7 of 69 laws, by own count of the pairs
   r03 premises  every premise a row names is in the table, which counts its rows rightly; "stands" and a name name none
-  r04 fifteen   the statement's hypotheses are the same in all four places, and each is used in its formal table
+  r04 fourteen  the statement's hypotheses (fifteen until 1066) are the same in all four places, and each is used in its formal table
   r05 page      the table in WARPTHEOREM.md is the one the program prints, and each row's words are those M saw
   r06 words     the statement and its opening: one text in three places; the opening is 999's, word for word
   r07 old       LEMMAS_NOW's 99 rows are as pinned, and every old word quoted in the table is there
   r08 kept      the old sections of WARPTHEOREM.md stand as they did at 1017, but for the two notes of 1018
   r09 yes       item 1018 is in the record with M's words, and the pages say "in the register"
-  r10 approved  the six sentences beside the statement are in M's record
+  r10 approved  the seven sentences beside the statement are in M's record
   r11 lean      Statement998.lean has the statement and its four neighbours, and runs clean where Lean is at hand
   r12 mended    1032 is in the record with M's yes; each of its changes of words stands in its file, and no old word is left
   r13 light     1036 is in the record with M's yes; its changes stand too, in the theorem's own page as well; the table «The light in
@@ -21,7 +21,9 @@ the register as it stood from 331 to 1017 is still there word for word.
   r14 defines   1040 is in the record with M's yes; its changes stand, each once, in the theorem's own page as well; the README is
                 told as a definition, and LOADED claims no maker
   r15 two       1041 is in the record with M's yes; HEAVY has both numbers, R5 says "where n shares it", and no change of the lists waits
-The page that M saw at 1018 is kept as it was sent. So r05 and r06 put the words of 1041, 1040, 1036 and 1032 back (the lists say which) before
+  r16 seven     1066 is in the record with M's yes; each of its changes stands, no row and no clause takes like sides as given, LOADED says
+                how hard the lines hold, and the statement says how it stands; three second roads have a name
+The page that M saw at 1018 is kept as it was sent. So r05 and r06 put the words of 1066, 1041, 1040, 1036 and 1032 back (the lists say which) before
 they hold the tables and the statement against it.
 Run: --selftest | --mutants | nothing: the selftest.  Some 15 s, Lean and the loading of warptheorem.py included.
 """
@@ -63,35 +65,37 @@ def load():
             "state": rd("STATEMENT-998.md"), "wt": rd("WARPTHEOREM.md"), "rec": rd("M-RULINGS-2026-10-03.md"),
             "lean": rd("lemmas/Statement998.lean"), "signs": rd("SIGNS-998.md"), "premtext": rd("PREMISES-998.tsv"),
             "rowstext": rd("ROWS-998.tsv"), "mend": mended("1032"), "mend2": mended("1036"), "mend3": mended("1040"), "mend4": mended("1041"),
+            "mend5": mended("1066"),
             "waits": [(k, r["n"]) for k in LISTS["1040"] for r in table(rd(k)) if r["became"] == "waits for M"]}
 
 
 LISTS = {"1032": ("WORDS-1024.tsv", "WORDS-1015.tsv", "CHECK-KNOWNHOLE-1017.tsv", "CHECK-EMLINES-1020.tsv"),
          "1036": ("WORDS-1033-R.tsv", "CHECK-CANSHARE-1030.tsv", "WORDS-1027.tsv", "WORDS-1028.tsv"),
          "1040": ("CHECK-DEFINITION-1035.tsv", "CHECK-LAW-1031.tsv", "CHECK-FARADAY-1038.tsv", "WORDS-1040.tsv"),
-         "1041": ("CHECK-FARADAY-1038.tsv", "WORDS-1040.tsv")}
+         "1041": ("CHECK-FARADAY-1038.tsv", "WORDS-1040.tsv"),
+         "1066": ("WORDS-1066.tsv",)}
 
 
 def mended(item):
-    """the changes of words of item 1032, 1036, 1040 or 1041: (file, old, new), from their lists"""
+    """the changes of words of item 1032, 1036, 1040, 1041 or 1066: (file, old, new), from their lists"""
     out = []
     for f in LISTS[item]:
         for c in csv.reader(rd(f).splitlines(), delimiter="\t", quoting=csv.QUOTE_MINIMAL if f == "WORDS-1028.tsv" else csv.QUOTE_NONE):
             if c[-1] == "carried (%s)" % item and not c[1].endswith(".html"):                # the map has its own audit
-                out.append((c[1], c[2].replace("⏎", "\n").replace("⇥", "\t"), c[3].replace("⏎", "\n").replace("⇥", "\t")))
+                out.append((c[1], c[2].replace("⏎", "\n").replace("⇥", "\t").replace("¦", "\t"), c[3].replace("⏎", "\n").replace("⇥", "\t").replace("¦", "\t")))
     return out
 
 
 def back(text, s, name):
     """the text as it stood at 1018: each new word of that file turned back into the old one, the latest first"""
-    for f, old, new in s["mend4"] + s["mend3"] + s["mend2"] + s["mend"]:
-        if f == name and one(new) in text:
+    for f, old, new in s["mend5"][::-1] + s["mend4"] + s["mend3"] + s["mend2"] + s["mend"]:
+        if f == name and one(new) and one(new) in text:
             text = text.replace(one(new), one(old))
     return text
 
 
-def later(text, s, name, lists=("mend2", "mend3", "mend4")):
-    """a text of 1032 as 1036, 1040 and 1041 left it, or one of 1036 as the later two did"""
+def later(text, s, name, lists=("mend2", "mend3", "mend4", "mend5")):
+    """a text of 1032 as 1036, 1040, 1041 and 1066 left it, or one of 1036 as the later three did"""
     for f, old, new in [c for k in lists for c in s[k]]:
         f = name if name == "WARPTHEOREM.md" and f in ("ROWS-998.tsv", "PREMISES-998.tsv", "STATEMENT-998.md") else f       # the theorem's page has their words too
         if f == name and one(old) in text and one(new) not in text:
@@ -136,7 +140,7 @@ def r03(s):
             return False
         for x in p:
             used[x] = used.get(x, 0) + 1
-    return {k: v for k, v in by.items() if v} == used and len(used) == 23
+    return {k: v for k, v in by.items() if v} == used and len(used) == 22
 
 
 def r04(s):
@@ -149,7 +153,7 @@ def r04(s):
         if len(cells) != 7 or set(re.findall(r"\b[A-Z]{4,}\b|\bLAW\b|\bEND\b", " ".join(cells))) != yes:
             return False
     saw = set(re.findall(r"^\| ([A-Z]+) \|.*\| S \|$", s["page"], re.M))
-    return len(yes) == 15 and saw == yes
+    return len(yes) == 14 and saw == yes | {"SIDES"}                     # the page that M saw had it
 
 
 def r05(s):
@@ -201,7 +205,7 @@ def r10(s):
     q = [x.rstrip(".") for x in re.findall(r'"([^"]{60,})"', one(t))]
     rec = one(s["rec"]).replace("«", "").replace("»", "")
     old = one(s["wt"][s["wt"].index("## The theorem as it stands (item 331)"):]).replace("**", "")
-    return len(q) == 6 and all(x in rec or x in old for x in q)
+    return len(q) == 7 and all(x in rec or x in old for x in q)
 
 
 def r11(s):
@@ -227,7 +231,7 @@ def r13(s):
     wt = one(s["wt"][:s["wt"].index("## The theorem as it stands (item 331)")])
     text = {"ROWS-998.tsv": one(s["rowstext"]), "PREMISES-998.tsv": one(s["premtext"]), "STATEMENT-998.md": one(s["state"]),
             "SIGNS-998.md": one(s["signs"]), "WARPTHEOREM.md": wt, "ROWS-998.md": one(s["page"])}
-    left = [(f, old[:50]) for f, old, new in s["mend2"] if text[f].count(later(one(new), s, f, ("mend3", "mend4"))) != 1 or (one(old) not in one(new) and one(old) in text[f])]
+    left = [(f, old[:50]) for f, old, new in s["mend2"] if text[f].count(later(one(new), s, f, ("mend3", "mend4", "mend5"))) != 1 or (one(old) not in one(new) and one(old) in text[f])]
     # what the theorem's own page has word for word from the tables and the statement is mended there too
     left += [("wt", old[:50]) for f, old, new in s["mend2"] if f in ("ROWS-998.tsv", "PREMISES-998.tsv", "STATEMENT-998.md") and one(old) not in one(new) and one(old) in wt]
     a = one(cut(s["state"], "### The light in the theorem (1033)", "## 4. What changed")); b = one(cut(s["wt"], "### The light in the theorem (1033)", "### What stands beside it"))
@@ -247,9 +251,9 @@ def r14(s):
         text[f] = one(rd(f))
     flat = lambda t: one(t.replace("\n> ", " "))
     now = lambda t, f: one(flat(t))
-    left = [(f, old[:50]) for f, old, new in s["mend3"] if now(new, f) not in text[f] or (flat(old) not in flat(new) and flat(old) in text[f])]
+    left = [(f, old[:50]) for f, old, new in s["mend3"] if later(now(new, f), s, f, ("mend5",)) not in text[f] or (flat(old) not in flat(new) and flat(old) in text[f])]
     left += [("wt", old[:50]) for f, old, new in s["mend3"] if f in ("ROWS-998.tsv", "PREMISES-998.tsv", "STATEMENT-998.md") and flat(old) not in flat(new) and flat(old) in wt]
-    a = [re.search(r"\*README: the definition of a thing.*?and behave as defined\.\*", t).group(0) for t in (text["STATEMENT-998.md"], wt)]
+    a = [re.search(r"\*README: the definition of a thing.*?and behave as defined\.(?: Beforehand: [^*]*)?\*", t).group(0) for t in (text["STATEMENT-998.md"], wt)]
     loaded = next(p for p in s["prem"] if p["name"] == "LOADED")
     return "Yes, put both changes into the register and both maps" in it and len(s["mend3"]) == 35 and not left and a[0] == a[1] \
         and "is its geometry, written" not in cut(wt, "## The theorem now", "## The register now") and "something puts" not in str(loaded) \
@@ -260,11 +264,25 @@ def r15(s):
     it = one(s["rec"][s["rec"].index("\n1041. "):])
     wt = one(s["wt"][:s["wt"].index("## The theorem as it stands (item 331)")])
     text = {"ROWS-998.tsv": one(s["rowstext"]), "PREMISES-998.tsv": one(s["premtext"])}
-    good = all(t.count(one(new)) == 1 and one(old) not in t for f, old, new in s["mend4"] for t in (text[f], wt))
+    good = all(t.count(later(one(new), s, f, ("mend5",))) == 1 and one(old) not in t for f, old, new in s["mend4"] for t in (text[f], wt))
     return "Yes, put both small changes into the register and warp map" in it and len(s["mend4"]) == 2 and good and not s["waits"]
 
 
-CHECKS = [r01, r02, r03, r04, r05, r06, r07, r08, r09, r10, r11, r12, r13, r14, r15]
+def r16(s):
+    it = one(s["rec"][s["rec"].index("\n1066. "):])
+    wt = one(s["wt"][:s["wt"].index("## The theorem as it stands (item 331)")])
+    text = {"ROWS-998.tsv": one(s["rowstext"]), "PREMISES-998.tsv": one(s["premtext"]), "STATEMENT-998.md": one(s["state"]),
+            "SIGNS-998.md": one(s["signs"]), "WARPTHEOREM.md": wt, "TABLE-998.md": one(rd("TABLE-998.md"))}
+    left = [(f, old[:50]) for f, old, new in s["mend5"] if later(one(new), s, f, ("mend5",)) not in text[f] or (one(old) not in one(new) and one(old) in text[f])]
+    sides = [r["row"] for r in s["rows"] if "SIDES" in names(r["premises"])]
+    by = {p["name"]: p for p in s["prem"]}
+    how = "The trip is computed and theorized until the device is built and tested or outside institutions bring the data."
+    return "Yes, put all seven changes into the register and both maps" in it and len(s["mend5"]) == 87 and not left and not sides \
+        and "drawn back harder than our plane's thickness" in str(by["LOADED"]) and how in text["STATEMENT-998.md"] and how in wt \
+        and all(by[x]["rows"].startswith("0: on second roads only") for x in ("SIDES", "TIGHT", "THREAD", "TWOENDS"))
+
+
+CHECKS = [r01, r02, r03, r04, r05, r06, r07, r08, r09, r10, r11, r12, r13, r14, r15, r16]
 
 
 def selftest(s=None):
@@ -327,7 +345,7 @@ def mutants():
          ("the README is light once more", r12, sub("state", "the README itself is sent in", "the README is sent in as light")),
          ("the W isn't named", r12, sub("premtext", "but one: the weak force's own W, 0.08 TeV.", "")),
          ("M's third yes isn't there", r13, sub("rec", "carry them onto both maps? - yes", "carry them onto both maps?")),
-         ("the pairs are shares again", r13, sub("state", "enough pairs with the hole", "enough shared with the hole")),
+         ("the pairs are shares again", r13, sub("state", "enough pairs beforehand with", "enough shared beforehand with")),
          ("the two tables of light differ", r13, sub("wt", "short-lived particles that fall apart", "short-lived particles")),
          ("the table of light names a row there isn't", r13, lambda s: [s.__setitem__(k, s[k].replace("OURS B3s B4ds", "OURS B3z B4ds", 1)) for k in ("state", "wt")]),
          ("M's fourth yes isn't there", r14, sub("rec", "Yes, put both changes into the register", "Put both changes into the register")),
@@ -336,6 +354,10 @@ def mutants():
          ("a change of the lists still waits", r15, lambda s: s.__setitem__("waits", [("CHECK-FARADAY-1038.tsv", "80")])),
          ("HEAVY's old number alone", r15, sub("premtext", "with the fewest lines some 180 to 230; 4 to 5 TeV", "with more")),
          ("M's fifth yes isn't there", r15, sub("rec", "Yes, put both small changes into the register", "Put both small changes into the register")),
+         ("M's sixth yes isn't there", r16, sub("rec", "Yes, put all seven changes into the register", "Put all seven changes into the register")),
+         ("a row takes like sides as given", r16, lambda s: s["rows"][0].update(premises=s["rows"][0]["premises"] + " SIDES")),
+         ("LOADED doesn't say how hard", r16, lambda s: [p.update(**{k: v.replace("drawn back harder", "drawn back") for k, v in p.items()}) for p in s["prem"]]),
+         ("the head doesn't say how it stands", r16, sub("state", "The trip is computed and theorized until", "The trip stands until")),
          ("the warmth left out of TAKER", r14, sub("premtext", "defines, as warm as its list tells.", "defines.")),
          ("a word mended that no list has", r05, row(at["RL"], "plain", "In a quiet sky nearly all of it gets out."))]
     bad = 0

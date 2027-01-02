@@ -87,11 +87,13 @@ def k03(D):
             if reg in P or rows:
                 bad.append(nm)
             continue
+        if reg == "SIDES" and P[reg][2] == "no" and not rows:
+            continue                                                     # since item 1066 no row takes like sides as given
         if reg not in P or int(told.group(1)) != len(rows) or P[reg][0] != len(rows) or set(n["what hangs on it in the register"].split(": ")[1].split()) != set(rows):
             bad.append((nm, len(rows)))
     for q in kind(D, "question"):
         for a, b in re.findall(r"([A-Z]{3,}): ((?:[A-Z][A-Za-z0-9]*[ ;.]?)+)", q["what hangs on it in the register"] + ";"):
-            if a in P:
+            if a in P and not (a == "SIDES" and P[a][2] == "no"):
                 for x in re.findall(r"[A-Z]+[0-9a-zA-Z]*", b):
                     if x in R and a not in R[x]["premises"].split():
                         bad.append((a, x))
@@ -103,6 +105,8 @@ def k04(D):
     for r in kind(D, "number"):
         if "arxiv" in r["file"]:
             continue
+        if r["quotation or old text"].startswith("gravity's pull near and far beside our plane") and "gravity's pull near, within two ℓ, and far beside our plane" in flat(read(r["file"])):
+            continue                                                     # said more closely since item 1066
         if flat(r["quotation or old text"]) not in flat(read(r["file"])):
             bad.append((r["file"], r["quotation or old text"][:50]))
     n = len(kind(D, "number"))
@@ -134,7 +138,8 @@ def k07(D):
     P = premises(); st = {k for k, v in P.items() if v[2] == "yes"}; used = {k for k, v in P.items() if v[0] > 0}
     asked = {{"LANDS": "PAIRS"}.get(n["id"], n["id"]) for n in kind(D, "name")} & st
     rest = st - asked
-    ok = len(st) == 15 and len(used) == 23 and len(asked) == 6 and rest == set("WORLD LAW ROOM THIN HEAVY GLOW EDGE NOLOSS END".split())
+    late = P["SIDES"][2] == "no"                                         # since item 1066: 14, 22 and 5
+    ok = len(st) == 15 - late and len(used) == 23 - late and len(asked) == 6 - late and rest == set("WORLD LAW ROOM THIN HEAVY GLOW EDGE NOLOSS END".split())
     return ok, "15 premises in the statement: six asked by the eleven, nine by none (%s); 23 in all with a row, another list than 829's 23" % " ".join(sorted(rest))
 
 
@@ -337,7 +342,7 @@ def mutants():
     L = [("a file that isn't there", change(D, "number", "charges", "file", "CHARGEREADME-9999.md"), [k01]),
          ("an item that isn't there", change(D, "question", "1", "come in since 993", lambda t: t.replace("1030", "1199")), [k02]),
          ("a row under the wrong premise", change(D, "name", "TURN", "what hangs on it in the register", "5: OURS H2 O1a B3s G1"), [k03]),
-         ("a wrong count of rows", change(D, "name", "SIDES", "what hangs on it in the register", "4: OURS O3s B3s E1us E1u"), [k03]),
+         ("a wrong count of rows", change(D, "name", "LOADED", "what hangs on it in the register", "3: OURS O3s E1us E1u"), [k03]),
          ("a quotation changed by a word", change(D, "number", "each bit late", "quotation or old text", lambda t: t.replace("one and a half", "two")), [k04]),
          ("a heading that isn't the map's", change(D, "question", "8", "what", lambda t: t.replace("own ", "")), [k05]),
          ("a thing struck that is still asked", change(D, "thing of 829", "to_n", "name", "not asked any more"), [k06]),

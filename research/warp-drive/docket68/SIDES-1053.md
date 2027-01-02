@@ -1,5 +1,6 @@
 # Every way in which our plane's two sides come out alike (item 1053)
 Second reader: `CHECK-SIDES-1053.md`; its corrections are worked in. *[A helper's page, 2027-01-01.]*
+*[1066, on M's yes: like sides are no given any more. LOADED takes them in, and the statement has fourteen.]*
 `lemmas/sides_1053.py` (own code, k01 to k30; 30 broken copies caught; 3 s), `lemmas/Sides1053.lean` (core, 14 theorems;
 6 false copies refused; **[L]**), `SIDES-1053.tsv` (a row a way). READ: opened by me, page of the pdf. *Record*:
 docket68. 441, 459, 746, 847, 908, 971, 982, 1044 to 1053 hold. ℓ = 0.667 nm, an example; 10.607 µm.

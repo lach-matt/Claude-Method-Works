@@ -129,6 +129,9 @@ def c11():
     R = rows(); need = {k for k, r in R.items() if re.search(r"≪ ?ℓ|/ℓ\((us|n)\)", r['formal'])}
     like = {k for k in need if 'SIDES' in r_prem(R[k]) or 'alike on both sides' in R[k]['formal'] or k == 'GMID'}
     left = sorted(need - like); want = ['CLOSEs', 'G1', 'G3', 'H2txs'] if not m("rows") else ['H2txs']
+    if R['H2txs']['formal'].count('b(n)') == 2:                                                            # since item 1066: H2txs names the bend; SIDES is no given, so OURS and O3s need the line in the signs
+        signs = open(D68 + "/SIGNS-998.md", encoding="utf8").read()
+        return say("c11", left == (['CLOSEs', 'G1', 'G3', 'O3s', 'OURS'] if not m("rows") else ['G1']) and "the shorter of the two is meant" in signs, f"1066: H2txs names the bend; the rows that still set a width against l without asking for like sides, {left}, go by the line in the signs: the shorter of bend and reach")
     return say("c11", left == want and R['H2txs']['formal'].count('ℓ(n)') == 2, f"rows whose law needs the bend where the register writes the reach, and that don't ask for like sides: {left}; with like sides {sorted(like)}; H2txs has l(n) twice in its formal half, too")
 def r_prem(r): return r['premises'].split()
 def c12():

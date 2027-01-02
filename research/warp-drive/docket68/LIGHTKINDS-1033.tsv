@@ -210,3 +210,6 @@ premise	FLAT	leans on it	F3	F2
 premise	DARK	leans on it	F2 F3			
 premise	CLASS	has none in it				
 premise	STEADY	leans on it	G2			
+premise	TIGHT	has none in it				
+premise	THREAD	has none in it				
+premise	TWOENDS	leans on it	B3		told	its lines come with a birth in two ends, which nothing known brings about

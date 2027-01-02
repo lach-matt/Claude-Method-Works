@@ -143,7 +143,9 @@ def k18():
         n += 1
         if c[6].startswith("carried"):
             flat = lambda s: " ".join(s.replace("\n> ", "\n").split()); t = flat(open(REC + c[1], encoding="utf8").read())
-            if t.count(flat(c[3].replace("⏎", "\n")) + ("~" if m("k18") else "")) != 1: bad.append((c[0], "new text"))
+            if t.count(flat(c[3].replace("⏎", "\n")) + ("~" if m("k18") else "")) != 1:
+                sys.path.insert(0, HERE); import laterwords                                 # words changed once more since (1066)
+                if m("k18") or not laterwords.stands(c[1], c[3]): bad.append((c[0], "new text"))
             continue
         t = txt.setdefault(c[1], open(REC + c[1], encoding="utf8").read()); old = c[2].replace("⏎", "\n") + ("~" if m("k18") else ""); new = c[3].replace("⏎", "\n")
         if t.count(old) != 1:                                                        # lines may have been filled anew since (1036)

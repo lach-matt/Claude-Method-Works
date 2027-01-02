@@ -200,10 +200,10 @@ def rows():
 def k19():
     R = rows(); N = [r for r in R if "ℓ" in r['plain'] + r['formal']]; num = [r['row'] for r in N if re.search(r"ℓ(\(\w+\))? ?= ?[0-9]", r['plain'] + r['formal'])]
     every = [r['row'] for r in N if "∀ ℓ > 0" in r['formal'] or "where ℓ > 0" in r['formal']]
-    return say("k19", len(R) == 100 and len(N) == (24 if not m("rows") else 23) and num == ["E1us"] and len(every) == 5, f"{len(N)} of {len(R)} rows name l: as the other side of a comparison, or «for every l» ({', '.join(every)}); a number for it stands in {num} alone, as two examples; no row asks for its value")
+    return say("k19", len(R) == 100 and len(N) == (24 - ("b(n)" in {r["row"]: r for r in R}["H2txs"]["formal"]) if not m("rows") else 20) and num == ["E1us"] and len(every) == 5, f"{len(N)} of {len(R)} rows name l: as the other side of a comparison, or «for every l» ({', '.join(every)}); a number for it stands in {num} alone, as two examples; no row asks for its value")
 def k20():
     P = open(D68 + "/PREMISES-998.tsv", encoding="utf8").read().split("\n"); H = [l.split("\t")[0] for l in P if re.search(r"10\.607|0\.667", l)]
-    return say("k20", sorted(H) == (["CARRIERS", "HEAVY", "LOADED"] if not m("prem") else ["HEAVY"]), f"premises whose amounts go by l: {sorted(H)}; how heavy they are does hang on it")
+    return say("k20", sorted(set(H) - {"THREAD"}) == (["CARRIERS", "HEAVY", "LOADED"] if not m("prem") else ["HEAVY"]), f"premises whose amounts go by l: {sorted(H)}; how heavy they are does hang on it")
 def k21():
     v = [(r, extra(r / 10.607), force(r / 10.607)) for r in (25., 50.)]; q = v[0][1] / v[1][1]
     return say("k21", near(v[0][1], .074, .02) and near(v[1][1], .024, .05) and (2.5 < q < 3.6) != m("fore"), f"forecast, if l were at its roof: extra at 25 and 50 um by energy {v[0][1]:.3f}, {v[1][1]:.3f}; by force {v[0][2]:.3f}, {v[1][2]:.3f}, whoever weighs")
@@ -231,7 +231,9 @@ def k28():
     R = {r['row']: r for r in rows()}; need = {k for k, r in R.items() if re.search(r"≪ ?ℓ|/ℓ\((us|n)\)", r['formal'])}
     safe = {k for k in need if 'SIDES' in R[k]['premises'] or 'alike on both sides' in R[k]['formal']}
     left = sorted(need - safe); b6 = R['B6']['stands'] == 'stands' and 'no one depth serves for all' in R['B6']['plain']
-    return say("k28", b6 and left == (['CLOSEs', 'G1', 'G3', 'H2txs'] if not m("four") else ['H2txs']), f"rows whose law needs the bend, that are set against l (the reach) and don't ask for like sides: {left}; safe by like sides: {sorted(safe)}; and B6 stands with no premise")
+    late = "b(n)" in R['H2txs']['formal']                                     # 1066: H2txs names the bend; SIDES is no given, so OURS and O3s go by the signs' line (the shorter of bend and reach)
+    four = ['CLOSEs', 'G1', 'G3', 'O3s', 'OURS'] if late else ['CLOSEs', 'G1', 'G3', 'H2txs']
+    return say("k28", b6 and left == (four if not m("four") else ['H2txs']), f"rows whose law needs the bend, that are set against l (the reach) and don't ask for like sides: {left}; safe by like sides: {sorted(safe)}; and B6 stands with no premise")
 
 CHECKS = [v for k, v in sorted(globals().items()) if re.fullmatch(r"k\d\d", k)]
 MUT = {"hill": k01, "six": k02, "count": k03, "stretch": k04, "threehalf": k05, "bits": k06, "own": k07, "third": k08, "w": k09, "world": k10, "room": k11, "shear": k12, "named": k13, "unit": k14,

@@ -1,5 +1,6 @@
 # What the theorem begins with, and the support that each of its givens has (items 1044, 1045)
 Second reader: `CHECK-GIVENS-1044.md`; its corrections are worked in.
+*[1066, on M's yes: like sides are no given any more. LOADED takes them in, and the statement has fourteen.]*
 
 *[A helper's page, 2027-01-01.]* `lemmas/givens_1044.py` (g01 to g16; 23 broken copies caught; 6 s),
 `lemmas/Givens1044.lean` (core, 14 theorems; **[L]**), `GIVENS-1044.tsv` (a row a piece of support, with its source and

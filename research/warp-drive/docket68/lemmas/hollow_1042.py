@@ -356,7 +356,7 @@ def h12(m=0):
     aside = len(re.findall(r"one hole that our plane and n's both drain alike", re.sub(r"\s+", " ", st)))
     inst = sum(1 for p in prem if p[3] == "yes")
     world = [p for p in prem if p[0] == "WORLD"][0]
-    ok = [h[0] for h in hits] == ["PAIRS"] and len(rows) == 100 and inst == 15 and aside == 1
+    ok = [h[0] for h in hits] == ["PAIRS"] and len(rows) == 100 and inst == (14 if any(p[0] == "SIDES" and p[3] == "no" for p in prem) else 15) and aside == 1
     ok &= "empty near it" in world[1] and world[2].startswith("12:") and "empty near it" in re.sub(r"[\s>]+", " ", st)
     return ok, "%d rows, %d premises (%d in the statement): none asks for two planes near each other; one aside under the "\
         "statement does, and PAIRS counts nought pairs for that aside (%s). WORLD, under 12 rows, has in and out empty near "\

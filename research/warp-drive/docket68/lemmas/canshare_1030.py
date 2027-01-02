@@ -440,22 +440,23 @@ def c18(m=0):
     M = BITS[1] ** (4 / 3); E = (M / BITS[1]) ** (2 / 3); face = math.log(180 * L2 * M / KINDS)
     now = premises(); drop = {"LOADED", "SIDES", "THIN", "HEAVY", "GLOW", "END", "PAIRS"}; flash = (now - drop) | {"FLASH", "ASONE"}
     OUT["flash"] = E, face, sorted(flash); bad = sum(1 for k in (2.1, 6.6) if k > face)
-    return near(E, 2.0e6, .07) and near(face, 87, .01) and not bad and len(flash) == 10 - m and drop <= now, "%.2g E, face %.0f beats, %d names: %s" % (E, face, len(flash), " ".join(sorted(flash)))
+    return near(E, 2.0e6, .07) and near(face, 87, .01) and not bad and len(flash) == 10 - m and drop - {"SIDES"} <= now, "%.2g E, face %.0f beats, %d names: %s" % (E, face, len(flash), " ".join(sorted(flash)))
 
 
 def premises():
     """the statement's hypotheses, read off the register's page"""
     t = " ".join(open(os.path.join(D68, "STATEMENT-998.md"), encoding="utf8").read().split())
-    s = t.split("**Hypotheses, each a claim on the world (15):**")[1].split("Each is used below")[0]
+    s = re.split(r"\*\*Hypotheses, each a claim on the world \(1[45]\):\*\*", t)[1].split("Each is used below")[0]
     return set(re.findall(r"\b[A-Z]{3,}\b", s)) - {"README"}
 
 
 def c19(m=0):
-    """the count of premises: 15 now, PAIRS among them; with LANDS in its place 15 again. In the register's 23 that the rows name PAIRS goes, LANDS comes"""
+    """the count of premises: 15 at 1030, 14 since SIDES went at 1066, PAIRS among them; with LANDS in its place as many again. In the register's
+    23 (22 since 1066) that the rows name PAIRS goes, LANDS comes"""
     now = premises(); new = (now - {"PAIRS"}) | ({"LANDS"} if not m else {"LANDS", "EXTRA"}); OUT["premises"] = len(now), len(new)
     rows = list(csv.reader(open(os.path.join(D68, "PREMISES-998.tsv"), encoding="utf8"), delimiter="\t", quoting=csv.QUOTE_NONE))
     main = [r[0] for r in rows[1:] if not r[2].startswith("0:")]; OUT["register"] = len(main)
-    return len(now) == len(new) == 15 and len(main) == 23 and "PAIRS" in main and "LANDS" not in [r[0] for r in rows], "%d, %d; register %d" % (len(now), len(new), len(main))
+    return len(now) == len(new) == 15 - ("SIDES" not in now) and len(main) == 23 - ("SIDES" not in now) and "PAIRS" in main and "LANDS" not in [r[0] for r in rows], "%d, %d; register %d" % (len(now), len(new), len(main))
 
 
 def c20(m=0):

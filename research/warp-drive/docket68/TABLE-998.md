@@ -8,6 +8,10 @@ big metal ion, leans on. *Arm*: a join or tie as seen from its atom. *Lie*: one 
 where few are found, between two lies; it counts from 3 kT at a body's warmth. *kT*: what warmth gives a thing to shake
 with.
 
+*Left and right (1047):* a list tells of each hand whether it is like the list's first one; which that is, is told once
+for the whole list, by the hand that the weak force takes in matter of the thing's own kind. *The moment:* a list is
+taken at one moment of the thing's own.
+
 **The answer.** *The table is written, and row ENCODE can stand with no premise named: that hangs on no single line of
 it. This is its first edition, with the second look's seven lines in (the reach of aluminium and of lithium, h3, t2b,
 t8, t9, k2). A slip found later makes a new edition; the row stays.* It is a definition, of the look alone.

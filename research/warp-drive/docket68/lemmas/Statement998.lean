@@ -6,7 +6,7 @@ namespace Statement998
 /-- What is at position n in the end tells README `s` by itself: no other README leaves n alike. -/
 def Tells {State : Type} (atN : Nat → State) (s : Nat) : Prop := ∀ s', atN s = atN s' → s = s'
 
-/-- `gather` GATHER. `arrival` WORLD, LAW, ROOM. `hold` LOADED, with SIDES, THIN, HEAVY. `write` GATHER: the README is
+/-- `gather` GATHER. `arrival` WORLD, LAW, ROOM. `hold` LOADED, with THIN, HEAVY (until item 1066 SIDES, too). `write` GATHER: the README is
     sent in, as many bits as it has; LAW, GLOW, ROOM: at least as many glow out. `kept` NOLOSS, END: in the end what
     is here and what is at n together tell it. `pairs` PAIRS: n held enough pairs beforehand and gets what the hole holds,
     so that it has all of it by itself. `taker` TAKER. Then: a hole with room, held; the glow; all of it out; and

@@ -1,14 +1,20 @@
 # The theorem's own statement (items 998, 1018)
-*[2027-01-01. In the theorem's register since item 1018, on M's yes; words mended at 1032 (`WORDS-1024.tsv`), 1036, 1040
-and 1041, each on M's yes. Written by one helper, mended by a second, and put together with the other rows' second
-reading; what changed in that last step is in part 4, and what changed at 1040 in part 6.]* It has taken the place of
-the quoted block and of the bullets (G) to (R) that stood under "The theorem as it stands" in `WARPTHEOREM.md`.
-## 1. One line in front, and the opening
+*[2027-01-01. In the theorem's register since item 1018, on M's yes; words mended at 1032 (`WORDS-1024.tsv`), 1036,
+1040, 1041 and 1066 (`WORDS-1066.tsv`), each on M's yes. Written by one helper, mended by a second, and put together
+with the other rows' second reading; what changed in that last step is in part 4, what changed at 1040 in part 6, and
+what at 1066 in part 7.]* It has taken the place of the quoted block and of the bullets (G) to (R) that stood under "The
+theorem as it stands" in `WARPTHEOREM.md`.
+## 1. How it stands, one line in front, and the opening
+**How it stands (1044, 1045).** The trip is computed and theorized until the device is built and tested or outside
+institutions bring the data. If the theorem's named givens hold, the object stands at position n, where n shares its
+README. The givens have support, not proof.
+
 *README: the definition of a thing, written as a list of bits. Behave: what the thing does next, and with what odds,
 by its own clock, as warm as its list tells; where that tells nothing, at any warmth that leaves it whole.
 Its hole: a small hole in space with room for that list.
 Position n: the place where that hole opens again. It shares a README if the geometry that the README defines can
-form there, under n's conditions and from n's stock, and behave as defined.*
+form there, under n's conditions and from n's stock, and behave as defined.
+Beforehand: owing nothing to this README; what tied the two lies in the past of both, for every observer.*
 > **Space has more axes than those we walk along. One of them, in and out, is far wider than the README's hole, and
 > empty near it. Light and all we are made of keep to one place on it. Gravity runs along it as one wave, and still
 > reaches far in our sky.** *(Item 999, word for word.)*
@@ -21,25 +27,25 @@ form there, under n's conditions and from n's stock, and behave as defined.*
 > again), and at least as many bits glow out, nearly all of them on our side. What is in the hole turns round and stands
 > behind a white face at position n; but for its glow, it goes one way. In a quiet sky under 2 in 1,000 of it gets out
 > while that face is white. In the end all of it is out: here, in the bulk and at position n together. Where n held
-> enough pairs with the hole beforehand and gets what the hole then holds, so that it has all of it by itself (PAIRS),
-> where position n shares the README, and where n's own matter and what has come there turn into the geometry that it
-> defines, as warm as its list tells (TAKER), it stands there as the object: the same geometry, behaving the same way,
-> of n's own matter, whatever its grains weigh, in n's own lengths and by n's own clocks.**
+> enough pairs beforehand with what brings the README in, and gets what the hole then holds, so that it has all of it by
+> itself (PAIRS), where position n shares the README, and where n's own matter and what has come there turn into the
+> geometry that it defines, as warm as its list tells (TAKER), it stands there as the object: the same geometry,
+> behaving the same way, of n's own matter, whatever its grains weigh, in n's own lengths and by n's own clocks.**
 
 **Under it, and not smaller:** *in a hole of the README's own size (162), filled by a write that keeps its size,
 position n by itself tells none of it, unless it held beforehand a partner for each bit that glowed out: N full pairs at
 the least, some 1.4e28 for a body (689, 842, 1010). No sum shows that it does. And pairs alone tell n nothing (exact):
 what the hole holds when the write is done has to come out at n and not here, and no row gives that. (On ROOM, CUT and
 GLOW, and that a hole stirs what it holds.) Three ways without pairs: room for a little over 2 N bits, if the README
-comes along the lines by every charge that the hole glows in, or one hole that our plane and n's both drain alike, or a
-README that comes as one flash of free waves of every known kind into a hole with room for N^(4/3) bits and leaves as
-quickly, for some two million times the energy.*
+comes along the lines by every charge that the hole glows in, or one hole that our plane and n's both drain alike, if
+something keeps the two so near that long, or a README that comes as one flash of free waves of every known kind into a
+hole with room for N^(4/3) bits and leaves as quickly, for some two million times the energy.*
 ## 3. The same, formally
 **Given:** s a README, N = N(s) ≥ 1e17 (half a microgram; under some 2e14; 2e16 bits no lines can hold the hole, an
 estimate); o : Obj, name(o) = s; n the place in whose sky the hole opens white; at(s) what is at n when the hole has
 ended, ours(s) what is then here and in the bulk; tells(s) :⇔ ∀ s′ ≠ s, at(s′) and at(s) have nothing in common. *Near
-n's face the sky is quiet; n ∈ W(s).* Signs: `SIGNS-998.md`. **Hypotheses, each a claim on the world (15):** WORLD, LAW,
-ROOM, GATHER, LOADED, SIDES, THIN, HEAVY, GLOW, TURN, EDGE, NOLOSS, END, and PAIRS: ∀ s, tells(s) (n held enough pairs
+n's face the sky is quiet; n ∈ W(s).* Signs: `SIGNS-998.md`. **Hypotheses, each a claim on the world (14):** WORLD, LAW,
+ROOM, GATHER, LOADED, THIN, HEAVY, GLOW, TURN, EDGE, NOLOSS, END, and PAIRS: ∀ s, tells(s) (n held enough pairs
 beforehand and gets what the hole holds); TAKER: ∀ s, n ∈ W(s) ∧ tells(s) → name(turn(at(s))) = s, as warm as s tells.
 Each is used below, and no other.
 
@@ -47,7 +53,7 @@ Each is used below, and no other.
 |---|---|---|---|
 | (N) | ∀ a a′ : Obj, name(a) = name(a′) ⇔ ¬(TABLE ⊢dist a,a′); no amount of any u ∈ 𝒰 occurs in name(a) | none | ENCODE R1 R2 RECON |
 | (H) | light of energy 1.01·E(N), even, within a ≪ r_h(N) of one point, in τ ≤ 2β → ∃ H on our plane, M(H) ≥ N, round to 1/100 from 10β on | WORLD LAW ROOM GATHER | SOURCEs ARRIVALs SETTLEs |
-| (K) | H stays on our plane while the write lasts | WORLD LAW SIDES THIN LOADED HEAVY | O3s MB, OURS in its second clause |
+| (K) | H stays on our plane while the write lasts | WORLD LAW THIN LOADED HEAVY | O3s MB, OURS in its second clause |
 | (W) | while A is kept, N ≤ bits in ≤ bits out, so T_w ≥ 0.24 N β by free waves if no line crosses H's edge | LAW GLOW ROOM; that N bits are sent in: GATHER | WRITEs |
 | (O) | what is in H turns and then stands behind the white face at n; before quanta nothing comes back by ours | TURN | QB O1a M1P2xs |
 | (L) | bits out as free waves while that face is white ≤ (0.26 g L)^¼·M^¾; at the end ∀ s ≠ s′, (ours, at)(s) and (ours, at)(s′) have nothing in common | LAW EDGE NOLOSS END | FACE2s RL (told of a hole without lines; with the most lines this one bears, charges that run out along them add 1e-8 of a body's README, an estimate) |
@@ -114,3 +120,13 @@ here, once.
 
 *Against it:* the gap isn't closed by either change. Something has to keep the lines there, and something at n has to
 build. Words: `CHECK-DEFINITION-1035.tsv`, `CHECK-LAW-1031.tsv`, `CHECK-FARADAY-1038.tsv`, `WORDS-1040.tsv`.
+## 7. What changed at 1066, on M's yes
+| before | now | why |
+|---|---|---|
+| fifteen givens, SIDES among them | fourteen; LOADED says how hard the lines have to hold | the hole only has to be drawn back harder than it is drawn off; quite unlike sides do, with some ten thousand times as many lines (1065, `CHECK-HOME-1061.md`) |
+| pairs «with the hole» | pairs «with what brings the README in» | a hole made at one go begins nearly empty (1044, 1051) |
+| «the hole that one flash makes» (OURS) | «by one flash of gamma rays or in any other way …» | no hole that anyone sees is known to come from a flash (1051) |
+| clocks and rulers unsaid in nine rows and givens | said; «beforehand» is told for every observer; left and right, and the moment of a list, in `TABLE-998.md` | 1046, 1047 |
+| «n's ℓ» in H2txs | «the length over which the bulk bends beside n» | ℓ is how deep gravity reaches from where one lives (942, 1063). Where a row sets a hole's width against ℓ, the shorter of bend and reach is meant (`SIGNS-998.md`); OURS and O3s need that, too, now that like sides are no given |
+| – | how it stands, in front | 1044, 1045 |
+| – | TIGHT, THREAD, TWOENDS, on second roads only | 1042, 1051 |

@@ -121,9 +121,9 @@ def h13(m=False):
 
 
 def h14(m=False):
-    """where NPLANE stands: in OURS, B1 and B7; OURS has eleven, in the order the page tells"""
+    """where NPLANE stands: in OURS, B1 and B7; OURS has ten: the eleven that the page tells, without SIDES since item 1066"""
     t = [x.rstrip("\n").split("\t") for x in open(D68 + "ROWS-998.tsv", encoding="utf8")]; i = t[0].index("premises"); has = [x[0] for x in t[1:] if "NPLANE" in x[i].split()]
-    ours = [x for x in t if x[0] == "OURS"][0][i].split(); return has == ["OURS", "B1", "B7"] and len(ours) == (11 if not m else 10)
+    ours = [x for x in t if x[0] == "OURS"][0][i].split(); return has == ["OURS", "B1", "B7"] and len(ours) == (10 if not m else 11)
 
 
 ALL = [h01, h02, h03, h04, h05, h06, h07, h08, h09, h10, h11, h12, h13, h14]
