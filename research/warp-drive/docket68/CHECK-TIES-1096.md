@@ -17,7 +17,7 @@ about edges sits on the very pairs that the page speaks for.
 ## Corrections
 | old text | new text | why |
 |---|---|---|
-| «Full of old ties it stays old until 1.5 s have come in and it has room 3 s (exact, k13)»; «11; 5e14; 5e16 bits»; «0.07 E»; the row «young first» | old only while its whole room is tied; a hundred known bits first are enough at any s, and cost nothing | k13 counts «half the room». Print: «half of its **initial** … entropy» given off (1207.3123, p. 5), the glow then holds «as many degrees of freedom as the **remaining** black hole» (1306.0533, p. 9). That is the whole room left. Fed at 3.0: s + g tied, room s + 4 g. The next bit's tie outside: 2 bits if full, 1.2, 0.59, 0.28, 0.14 with 1 to 4 blank (c08) |
+| «Full of old ties it stays old until 1.5 s have come in and it has room 3 s (exact, k13)»; «11; 5e14; 5e16 bits»; «0.07 E»; the row «young first» | old only while its whole room is tied; a hundred *[1102: some six hundred, one stirring time ahead]* known bits first are enough at any s, and cost nothing | k13 counts «half the room». Print: «half of its **initial** … entropy» given off (1207.3123, p. 5), the glow then holds «as many degrees of freedom as the **remaining** black hole» (1306.0533, p. 9). That is the whole room left. Fed at 3.0: s + g tied, room s + 4 g. The next bit's tie outside: 2 bits if full, 1.2, 0.59, 0.28, 0.14 with 1 to 4 blank (c08) |
 | «for a large old one, from some 2/3 N on, M is right in effect»; verdict «or from some 2/3 N on: yes» | a hole that may grow: no, at any s | leaned on the 1.5 s alone |
 | law: «h the hole's room in the end» | at each moment; never less than none | record, 1073. Same end sums, room late: 2.0 of 4 bits in place of 3.2 (c05). Without a floor the law goes under nought (c01) |
 | «What n lacks lies in the glow and the old halves *together*» | as likeness; as a text the two have max(0, g + s − h − p) | c02: n lacks 2 of 3 bits, glow and old halves read 0.3 by chance. But for a bit where the two counts meet, they read only when n reads none |
@@ -67,5 +67,6 @@ than 11,000 is in print (one search, none found).
 - *Pairs, full, with n:* 1.4e28 at one size; 5.8e27, and 1.29 for each old tie, grown to own size; none by the count
   grown past it. Poor ones: 1.1 times as many at 99 in 100 right, 5.2 at 86.
 - *Kept good* till used, as many as lie waiting. In a stream 7e27 to 1.4e30 a second; 546 a second is done.
-- *Room* at each moment for README, glow and old ties, less the pairs; a hundred known bits in before the README.
+- *Room* at each moment for README, glow and old ties, less the pairs; a hundred *[1102: some six hundred]* known bits
+  in before the README.
 - *Condition:* what ties the pairs has to have reached n.
