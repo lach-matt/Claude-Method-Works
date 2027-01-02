@@ -69,7 +69,8 @@ since 971. So "five" turns up in one of seven counts, and two of those five lie 
 ## 3. The g shell
 **What has 25 parts** (w05, w06): two d's alike, 45 = 1 + 9 + 25 + 10; four p's alike, 35 = 1 + 9 + 25; the order-4
 wave of any field round a middle; the hill's crossing part, one member of 25 (V's page). *Gravity's own bend: no*
-(exact). It has 336 numbers and stops at d. Two bends multiplied have a g. Einstein's law holds the bend singly.
+(exact). It has 336 numbers and stops at d. Two bends multiplied have a g. Einstein's law holds the bend singly. *[1069:
+and multiplied as the law does it, gravity's own numbers leave no g where the bulk is empty (exact).]*
 
 **Own spin four, what print proves**
 | a g that is | word | conditions | source |

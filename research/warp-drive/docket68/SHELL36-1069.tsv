@@ -1,0 +1,45 @@
+id	what	value	label	where
+C01	gravity's 36 by turning of the hidden four	11 s + 4 p + 1 d = 11 + 16 + 9	exact; record (1055)	g01; Lean sizes
+C02	kinds that two of the 36 make at one spot	s, p, d, f (p with d), g (d with d, once of 81); none past the g	exact; the d with d on record (WHICHFIELD-1054, w06)	g02; Lean g_only_from_two_ds, f_only_from_p_and_d, nothing_past_g
+C03	d with d	81 = 45 even (1+9+25+10) + 36 odd (3+3+15+15); that 36 is chance	exact	g02; Lean sizes
+C04	ways for one part alone to carry a g, as label with pattern	11 x 1 + 4 x 2 + 3 = 22	exact	g03
+C05	null marks z span the 9 by z z and the 25 by z z z z	ranks 9 and 25	exact	g04
+C06	second order of Einstein's law, one mark up, for the g of two d's, flat bulk of eight	nought, and no higher order	exact (modulo a prime, and by hand)	g05
+C07	the same in class F with turning fields' push, light's push, and the fields' own law	nought	exact	g06
+C08	the same with both marks down	1/2 F (z.F''.z) z z, which is the wave times the first-order law	exact	g07
+C09	the other kinds that two d's make	do act at second order	exact	g08
+C10	Gauss and Bonnet's law	no second order of the g either; nor any law with two slopes at most	exact; longer ones by hand	g09
+C11	a law with the whole bend squared	reads it: R_abcd R^abcd = (z.F''.z)^2	exact	g10
+C12	crooked bulk, empty (even bend and a hole's tide)	nought	exact	g11
+C13	crooked bulk with stuff, marks carried along unturned	-1/4 F^2 x stuff's own part along z z, times z z	exact	g11
+C14	three free waves, two marked alike	nought by print's formula; by count for any law: four z's, two marks to take them	exact	g33; Lean gravity_has_two, takes_four_marks
+C15	thin sheet's push by its area	-1/8 x push x sum of (h_aa)^2; its g is the box g for four alike sheets; four new names for the lengths across take it away	exact	g18
+C16	push labels of four alike sheets	add up to nought; label with label: round part 1, box g 2, of 3	exact	g12; Lean labels_make_the_box_g
+C17	places of the 81 where the labels of the sheets there cancel	17: sixteen rooms and ours	exact	g13; Lean cancel_where, seventeen
+C18	pace near our place, four alike sheets	F = 1 + (r/l)(16/3pi)[1 - (4/7) box g + finer]	exact	g14; second road g15 (computed, 2e-3)
+C19	g beside the round part, 1, 2, 3, 4 sheets off	-2/7, 0, 2/21, 1/7	exact	g14; Lean shares
+C20	a hundredth of a reach off (6.7 pm; 0.106 um)	round part 1.70 in 100 slower; the g gives back 0.49, 0; takes 0.16, 0.24	computed, for four alike sheets	report
+C21	walls far tighter than the depth, along the depth, beside the round part	d -3/5, g (mixed) -1/7	exact	g32
+C22	what a box g does to gravity's nine hidden parts	3 sizes by 2/3, 6 askew by -1/3; the cut g: 6 into 3 and 3; s and p untouched	exact; the 3 + 6 on record for sets of waves (973, 1054)	g16, g17; Lean cuts_three_and_six
+C23	the 36 moves of four pairs on four ways	3 s, 6 turnings, 3 d; steps of 0 or 2 shells, never 1	exact	g19
+C24	the same told in an atom's letters	4 up, 8 stay, 4 down, 20 break the dial	exact; record (870, 983)	g20; Lean atom_steps
+C25	spots that the dial's turning leaves where they are	the middle alone: so no hill with lone low spots keeps the dial; rings it allows	exact	g21; Lean dial_moves_every_room, other_hand_too
+C26	turnings that leave the box g, the cut g or a mixture alone	none	exact; lowest share by numbers	g22
+C27	share of the box g that can keep a dial	1/2 along an axis, 0 along (1,1,1), never more than 1/2	exact	g23
+C28	that half in the atom's own three ways	(3/8)(x3^2 - r^2/3): a d	exact	g24
+C29	numbers of the bend that four fields fill	27 of 36; the nine are our own ten less their mean	exact; record (1057)	g25; Lean marks
+C30	places for hidden marks at second order	ours 2, between 3, hidden 4; a g asks for 4	exact	g26; Lean marks
+C31	gaps, 18 columns, to 118; 120; 138; 168; 170; y(n); e(n)	36; 52; 52; 36; 52; 18; 52	exact (cypher.py's closure and own); 36, 52, 18 on record	g27, g28
+C32	gaps, every kind in line, the same charts	106; 136; 262; 232; 280; 90; 460	exact; 106, 232 on record	g27, g28
+C33	blanks that a kind leaves before it opens	2(2l-1)(2l+1): 6, 30, 70, 126	exact; form on record	g29; Lean charts
+C34	hidden g's own numbers 9, 25, 35, 45 among the gaps	none as a whole count; 25 of the 36 are shut, 11 not	exact: chance, no kinship	g28
+C35	the 232 blanks in 50 columns, named by row	139 shut, 92 open, 1 helium's	exact	g31; Lean ninety_two
+C36	open cells of the founding lattice 7 x 5 x 18	92, 54 of them the g's (5g, 6g, 7g)	READ, Register 11; exact	g31
+C37	Kerr-Schild form: bend with one mark up is linear	"the remarkable property that it is linear"	READ, arXiv 1410.0239, p. 6	section 1
+C38	three-wave strength as a square of light's	eq. 40, 41	READ, arXiv gr-qc/0206071, p. 24	g33
+id	file	old, standing once	new	where
+W1	M-RULINGS-2026-10-03.md	M's 36 may be one thing at two steps.	M's 36 may be one thing at two steps. *[As a count, yes. Where the bulk is empty Einstein's law doesn't read that g. The bulk's g is made at first order, by how a sheet pushes and where it lies: `SHELL36-1069.md`.]*	proposal
+W2	WHICHFIELD-1054.md	Two bends multiplied have a g. Einstein's law holds the bend singly.	Two bends multiplied have a g. Einstein's law holds the bend singly. *[1069: and multiplied as the law does it, gravity's own numbers leave no g where the bulk is empty (exact).]*	proposal
+W3	ALLPLACES-1055.md	at another, is the s: gravity's one held wave.	at another, is the s: gravity's one held wave. *[1069: its label is s and it has no cut; its pattern isn't round: with four alike sheets it has -4/7 x box g beside the round part, near us.]*	proposal
+W4	AXES36-983.md	*973's no stands: hydrogen's four are M's axes, not the hidden four.*	*973's no stands: hydrogen's four are M's axes, not the hidden four.* *[1069: from the fields' side, too: a hill with lone low spots can't keep an atom's dial.]*	proposal
+W5	CELLS-BOOKS-857.md	give 0, 6, **36**, 106, 232.	give 0, 6, **36**, 106, 232. *[1069: of the 232 92 are open, as many as in the founding cube.]*	proposal

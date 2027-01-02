@@ -73,7 +73,8 @@ books' kinds of missing cell are just what M's 851 and 852 need.*
 - *The cause:* the kind of orbit runs s, d, p along the wall (0, 2, 1). It rises and falls, so no limit can use it.
   "Naming the term does not help. Ordering it does" (Transitions 3.1). In the left-step table the rows are those where
   the d and f orbits really collapse, at elements 21, 57 and 89 (R 1188).
-- *As a family* (exact, c16): tables whose widest row is 2, 8, 18, 32, 50 give 0, 6, **36**, 106, 232.
+- *As a family* (exact, c16): tables whose widest row is 2, 8, 18, 32, 50 give 0, 6, **36**, 106, 232. *[1069: of the
+  232 92 are open, as many as in the founding cube.]*
 - **New here, as far as I found: the founding cube asks for other cells, and those are possible ones** (exact, c19). It
   asks for 38 (6f, 7d, 7f), every one allowed and empty. With the first 86 elements alone it asked for 38 as well, **and
   24 of those hold elements 89 to 112** (c20; by the n + l rule; N2). *In the wrong numbers closure asks for what can't

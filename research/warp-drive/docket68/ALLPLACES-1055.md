@@ -11,7 +11,9 @@ a wall. *Room*: one of the 16 open places. *Wave*: a shape on the round skin abo
 has its mirror, s, p, d and f can't tell regions 3, 4 and 6 from one another. The box g can, *at the regions' middles*;
 with a d all eight come apart there, and nothing past the g is needed (exact). For a place anywhere in its region the g
 isn't enough: that takes degree six (z24). **(2)** What runs through the positions, and turns an amount at one into that
-at another, is the s: gravity's one held wave. **(3)** The cut g is nought at 21 of the 24. Gravity holds no such
+at another, is the s: gravity's one held wave. *[1069: its label is s and it has no cut; its pattern isn't round: with
+four alike sheets it has −4/7 × box g beside the round part, near us.]* **(3)** The cut g is nought at 21 of the 24.
+Gravity holds no such
 wave, at any weight, and the hill can't have it if the sheets lie straight and stand still. **(4)** How deep a position
 lies in its region no set tells, only distance.
 ## What goes against it, strongest first
