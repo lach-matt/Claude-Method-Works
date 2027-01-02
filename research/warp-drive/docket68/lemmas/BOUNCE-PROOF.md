@@ -219,7 +219,9 @@ transition5q, the candidate theory's effective geometry, agrees at x_b = 1 (boun
   postulate the record already requires of the passage (418, 491); its holding at Planckian curvature is the
   theorized step.
 - **The minisuperspace off symmetry.** Within spherical symmetry the truncation is exact (L1). Off symmetry, the local
-  homogeneity of a generic spacelike singularity is the BKL conjecture (READ through 2409.03006).
+  homogeneity of a generic spacelike singularity is the BKL conjecture (READ through 2409.03006). *[1067: for a shape
+  that is round in our three ways no wall is open, and each place by itself turns whatever its rates
+  (`TURNPLANE-1067.md`, 4).]*
 - **The clock and the extension.** *[968: the step can be told more plainly: a watch that falls in never stops, and
   nothing is lost by it, for a round, empty inside without charge (`FIND-968-B.md`, 1; `CHECK-968-BN.md`). As worded at
   item 726:]* Time goes by a clock that belongs to one constant standing by itself in gravity's vacuum law, the bulk's

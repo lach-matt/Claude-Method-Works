@@ -112,7 +112,8 @@ last two lines differ. Only D decides, and D is small.
 - Computed for d = 3 to 11 space dimensions: the best that any exponents can do is 0 for d = 3 to 9, reached only by
   (0, …, 0, 1), which is flat space. It is positive first at d = 10 (0.049). That agrees with the published result
   (recalled: Demaret, Henneaux and Spindel, 1985: chaos up to ten spacetime dimensions).
-- **So empty 5D gravity is chaotic near a generic singularity. No stable Kasner region exists in d = 4.**
+- **So empty 5D gravity is chaotic near a generic singularity. No stable Kasner region exists in d = 4.** *[1067: if the
+  shape is round in our three ways no twist is left, and every open wall is shut (exact; `TURNPLANE-1067.md`, 4).]*
 - **The Schwarzschild-Tangherlini end is not stable either.** Its least wall is −2/d in every dimension: −1/2 here
   (exact). The wall that opens is the one a twist between z and the sphere feeds: spin, or any wave with l ≥ 1.
 - It reaches the singularity as a clean Kasner only because exact symmetry sets that wall's size to zero. The README

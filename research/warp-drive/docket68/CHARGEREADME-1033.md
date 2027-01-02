@@ -38,7 +38,8 @@ statement leans on a result of the light kind.*
    positrons alone 0.94; 0.75 E (0.82 with the fewest lines at the largest ℓ, where six kinds glow), with muons 0.67;
    0.53; with two planes 1.33; 1.05 (record, 850, with other lanes: 1.5; 1.2). And 2.8; 2.2 bits glow out for each one
    in, 4.0; 3.2 with two planes. *Whole protons and their opposites would bring quarks in and break up near the hole;
-   that isn't worked (877), so it is no «never».*
+   worked at 1067: they run in by themselves, but the hole's own glow meets them head on and knocks them to pieces
+   (estimate).*
 3. **A surplus of one sign meets a hill,** 78; 35 of the hole's heats high, and comes back whole (exact form, z05, z06;
    record, `CHECK-WRITE-877.md`; «one massive boson and one massless», READ 2306.07318, p. 33, for two lines). By the
    same rule the sums of colour and of weak charge count, too: **twelve sums in all,** nine where the weak force keeps

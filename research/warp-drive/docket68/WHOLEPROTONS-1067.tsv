@@ -1,0 +1,71 @@
+kind	name	at 0.667 nm	at 10.607 um	unit or words	label	check
+number	weight of the hole, E	1.05e19	4.16e17	J	computed	p01
+number	radius	7.0e-18	1.76e-16	m	computed	p01
+number	heat	4.49	0.178	GeV	computed	p01
+number	beat	2.3e-26	5.9e-25	s	computed	p01
+number	price, electrons	0.943	0.746	E	computed	p04
+number	price, electrons and muons	0.668	0.566	E	computed	p04
+number	price, electrons and protons	0.681	0.714	E	computed	p04
+number	price, electrons, muons, protons	0.555	0.560	E	computed; second road p19	p04 p19
+number	the same with six kinds of glow	-	0.608	E	computed	p04
+number	price, neutrons too	0.487	0.555	E	estimate	p07
+number	price, and the cores of hydrogen-2, -3, helium-3, -4	0.363	0.560	E	computed; on paper only	p09
+number	least price, whatever is sent	0.333	0.333	E	exact on the lanes' law; Lean a_third_at_least	p10
+number	least price by whole things, five quark lanes; three	0.356; 0.42	0.333	E	computed	p09
+number	heat of the file	7.33	0.273	GeV	computed	p11
+number	energy of the file	5.81e18	2.33e17	J	computed	p11
+number	time of the write, fewest lines	13.2 to 9.1 ms	2.67 to 1.85 s	43,000 to 62,000; 8,600 to 12,400 lines	computed	p11
+number	time, most lines	1.6e-7	1.8e-4	s	computed	p11
+number	electrons and positrons	1.4e27	2.1e27		computed	p11
+number	muons, both signs	1.4e27	1.6e27		computed	p11
+number	protons and antiprotons	1.3e27	9.6e25		computed	p11
+number	bits each: electron, muon, proton	3.4, 3.4, 3.6	3.4, 3.8, 7.9		computed	p11
+number	energy each	8.7, 8.8, 9.5	0.32, 0.42, 1.21	GeV	computed	p11
+number	share of the bits	0.34, 0.34, 0.32	0.51, 0.43, 0.05		computed	p11
+number	bits glowing out for each in	1.67	1.68		computed: three times the price	p04
+number	price on the one hole, glowing on two planes; electrons; with muons	0.78; 1.33; 0.94	0.77; 1.05; 0.79	E	computed	p17
+number	muons live, on the mean, for (67; 2.5 without protons)	55	2.6	km	computed; life recalled	p17
+number	orbit as wide as a proton, 0.11 GeV^2	8.7e-14	3.9e-14	m, fewest lines; most 2.5e-11; 4.8e-12	computed; radius 0.84 fm recalled	p08
+number	4 GeV^2; 9 GeV^2	1.4e-14; 9.6e-15	6.5e-15; 4.3e-15	m, fewest lines	computed	p08
+number	field times charge at the edge	1.7e7	5.4e3	GeV^2, fewest lines	computed	p08
+number	pace factor of a stretch of file; a proton's motion for who runs along	5.8; 1.97 GeV	1.1; 0.14 GeV		computed	p20
+number	knocks on a proton by other protons of the file, before it comes apart, fewest; most lines	230; 65,500	5.1; 625		estimate	p13
+number	first knock, fewest; most lines	2e-11; 2e-6	2e-13; 3e-9	m	estimate	p13
+number	protons over this are knocked once; the price	12.3 GeV; 0.629	1.03 GeV; 0.562	E	estimate	p18
+number	once in ten; the price	24 GeV; 0.656	1.37 GeV; 0.565	E	estimate	p18
+number	once, most lines; the price	44 GeV; 0.667	1.8 GeV; 0.566	E	estimate	p18
+number	once, no muons; the price	0.830	0.727	E	estimate	p18
+number	most of the protons' energy that can turn back; of the file's	0.011; 0.0036	0.42; 0.034		exact on even lines; Lean what_turns_back	p12
+number	lines hold what flies aside within	1.4e-12	2.8e-13	m, fewest lines	estimate	p14
+number	falls back to the lowest step, fewest; most lines	4; 1,240	15; 1,870	times	estimate	p14
+number	protons' rest weight far out	2.1 kg; 0.018 E	0.16 kg; 0.035 E		computed	p15
+number	one sort over by chance	6e-14	2e-14	kg	computed	p15
+number	hydrogen taken apart, no opposites: price; matter handed over	0.96; 3.4 kg	1.12; 2.5 kg	E	computed	p16
+number	knocks on a proton by the hole's own glow, head on, fewest; most lines	2,400; 7e5	25; 3e3		estimate, a least	p21
+number	room at the end, all energy: electrons, pairs 1.4e28	2.00; 2.18 E	1.67; 1.92 E	README's room; E	computed	p22
+number	the same, electrons and muons	1.54; 1.82 E	1.36; 1.67 E		computed	p22
+number	the same, with protons, on paper	1.35; 1.66 E	1.35; 1.65 E		computed	p22
+number	at most told by n in a hole kept at the README's own size: electrons; with muons; with protons	0.52; 0.67; 0.75	0.62; 0.74; 0.75	of the README	count, by even stirring	check_inturn_1067.py c21
+state	lowest step of a proton beside its rest weight	-1.79		eB/2m	measured moment	p06
+state	neutron	-1.91		eB/2m	measured moment	p06
+state	hydrogen-2, -3, helium-3 cores	-0.36, -2.64, -1.46		eB/2m	measured moments	p06
+state	helium-4 core, and every core without spin	+0.50		eB/2m; 30 MeV where the orbit is a proton wide	computed	p06
+state	charged pion	0.36		GeV, the same place	computed	p06
+source	2004.06084	p. 10		«once we get the baryons to this radius, they will get into the black hole without much difficulty»	READ	
+source	2111.11237	p. 1		melts at 98 +- 3 MeV at 4 GeV^2, 63 +- 5 at 9	READ	
+source	2109.07456	p. 1		what ties quarks along the line is a tenth at 9 GeV^2, «but is still non-vanishing»	READ	
+source	1607.08160	p. 1		carried on from weaker lines it would vanish from 4 GeV^2 on; 2109.07456 ran it and it doesn't	READ	
+source	1905.02103	p. 7, Fig. 3		least energies of proton and neutron fall up to 0.8 GeV^2	READ	
+source	1210.7074	p. 28, Table IV		proton on antiproton 311.2, 192.6, 149.8, 126.4 mb at 0.2, 0.4, 0.6, 0.8 GeV/c	READ	p13
+rulings	kept	386, 680, 752, 785		nothing with rest weight crosses; n's matter is its own	record	
+rulings	kept	746, 901, 908, 971, 1024, 1044		no door closed, no device, whose clocks are said, a premise stays a premise, no light, support isn't proof	record	
+words	chainmap.html	Loose quarks can&#x27;t be sent from afar, and electrons and positrons alone cost your one hole&#x27;s own energy again, or a third more.</p>	Loose quarks can&#x27;t be sent from afar, and whole protons are knocked to pieces by the hole&#x27;s own glow on the way (1067, estimate). Electrons and positrons alone cost your one hole&#x27;s own energy again, or a third more. With muons it is four fifths to nineteen twentieths of it, if they are made on the spot: they live for a few dozen kilometres at the most. And so few kinds ask the hole to grow while the README goes in, which your 162 doesn&#x27;t have.</p>	parts 2, 3	M's yes	--words
+words	chainmap.html	<p><i>What would add to it:</i> a sum on whole protons.</p></li>	<p><i>What would add to it:</i> anything seen that sends so many charges in order. The sum on whole protons is done (1067).</p></li>	done	M's yes	--words
+words	chainmap.html	By electrons and positrons alone it takes three quarters of the hole&#x27;s energy or more, not a third. One thing stands:	By electrons and positrons alone it takes three quarters of the hole&#x27;s energy or more, not a third; with muons two thirds or a little less. Whole protons don&#x27;t help (1067). One thing stands:	part 2	M's yes	--words
+words	chainmap.html	by electrons and positrons alone it takes three quarters of it or more. That chain is charge	by electrons and positrons alone it takes three quarters of it or more, with muons two thirds or a little less (1067). That chain is charge	part 2	M's yes	--words
+words	CHARGEREADME-1033.md	that isn't worked (877), so it is no «never».*	worked at 1067: they run in by themselves, but the hole's own glow meets them head on and knocks them to pieces (estimate).*	parts 2, 3	record	--words
+words	CHECK-HOLES-1051.md	| 3.5e18; 1.4e17 J | 2.8e18; 1.1e17 J | 3.4e18; 1.4e17 J | as many bits glow out as come in |	| 3.5e18; 1.4e17 J if every kind of charge comes that the hole glows in; 8.5e18; 2.7e17 J by electrons, muons and their opposites, 1.2e19; 3.8e17 J by electrons and positrons alone, and then the hole has to grow meanwhile to 1.5; 1.4, or 2.0; 1.7 times the room (1067) | 2.8e18; 1.1e17 J, every kind | 3.4e18; 1.4e17 J, every kind | as many bits glow out as come in |	part 5	record	--words
+words	KINDS-1033.tsv	loose quarks can't be sent from afar	loose quarks can't be sent from afar, and whole protons are knocked to pieces by the hole's glow (1067, estimate)	part 1	record	--words
+words	CHECK-HOLES-1051.md	| **all energy together** | 1.34 E | 1.87 E |	| **all energy together** | 1.34 E; with electrons and muons 1.8; 1.7 E, with electrons and positrons alone 2.2; 1.9 E (1067) | 1.87 E; 1.54 E if the hole grows while the README goes in; that way with electrons and muons 2.0; 1.9 E |	part 2	record	--words
+words	chainmap.html	<td>3.5×10¹⁸; 1.4×10¹⁷ J</td><td>2.8×10¹⁸; 1.1×10¹⁷ J</td>	<td>3.5×10¹⁸; 1.4×10¹⁷ J, if every kind of charge comes; with electrons and muons alone 8.5×10¹⁸; 2.7×10¹⁷ J, and the hole has to grow to about one and a half times its room</td><td>2.8×10¹⁸; 1.1×10¹⁷ J, every kind</td>	part 2	M's yes	--words
+words	chainmap.html	<td>1.34 times</td><td>1.87 times</td>	<td>1.34 times; with electrons and muons alone 1.8; 1.7 times</td><td>1.87 times; 1.54 if the hole grows meanwhile</td>	part 2	M's yes	--words
