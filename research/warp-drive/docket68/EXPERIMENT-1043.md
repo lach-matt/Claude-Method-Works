@@ -72,7 +72,9 @@ Small questions, one at a time, each with an answer known beforehand before the 
 alone (does it find a reading that was hidden?), then home with c(n) and the two positions in step (it must see no
 difference), then those with other light. Rows are positions, columns are relations and readings. Every box that it asks
 for is then worked out by real physics, and hits are held against luck, by the same table with its columns shuffled. *It
-can find what belongs in a table. It can't show that a thing exists (`CYPHER-FIELDS-885.md`).*
+can find what belongs in a table. It can't show that a thing exists (`CYPHER-FIELDS-885.md`).* *[2027-01-02:]* as laid
+down, rows being positions, the table could teach nothing: the places hold four pairs of amounts. Stage 2 asked a net of
+36 pairs, one yes or no to a table.
 ## 8. What this can't show, whatever comes out
 1. **That the premises hold.** GATHER, LOADED, TURN, PAIRS and TAKER are put in by hand. For TAKER the small run shows
    that the defined geometry is where n's matter comes to rest, if it is set free near it; not that anything sets it so.
@@ -89,3 +91,7 @@ places decide what those lists become. Then we measure what stands there and tur
 each step has to agree with what laboratories measure, or we don't use it. Two places are there to fail on purpose. The
 forecasts stand above, written before the first run. It can show what a shared README really keeps and what it changes.
 It can't show that the trip works, for four steps of it are taken as given.
+
+*[2027-01-02, second-read:]* wrong in the plan: «strength» and «length» don't say whether the cores' shaking counts;
+0.32 is 1.6 in 100 off its own rule; F4's order; iodine's core is 1.58 times as heavy at z(n), not 1.5; 5.1 has no plain
+hydrogen. F2's words were made clearer while E ran; no number moved.

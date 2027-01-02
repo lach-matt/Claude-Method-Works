@@ -88,8 +88,8 @@ K2's birth in the bulk and K3's «no net lines» don't clash; they say the same.
 | **flash, README on halves of pairs** | yes, by necessity | not its own: a field kept up | all, in what carries the README | lines kept at n, too | open once the field is taken away | 1.34 E; 1.4e28 pairs beforehand |
 | **flash, room for two** | yes, by necessity | the same | none asked | the same | the same | 1.87 E |
 | two ends torn out of a field, one sky | by chance only | net, for good | all its room | yes, by its net lines | harder: our end never lets go | 2.33 E, and a pull 1e7; 6e9 times over what our plane bears |
-| long hole that parts, one sky | necessity not shown | net, if it has ends and the last instant spares them | 0.86 at best | yes, the same | harder, the same | 2.42 to 2.62 E; its ends held apart |
-| long hole through the bulk, planes 8 to 12 r apart | the same | none | 0.86 at best | n's end begins there, and isn't held | open | the same, and planes that near |
+| long hole that parts, one sky | *[1067: yes, by necessity, if its ends are held or pulled apart]* | net, if it has ends and the last instant spares them | 0.86 at best | yes, the same | harder, the same | 2.42 to 2.62 E; its ends held apart |
+| long hole through the bulk, planes 8 to 12 r apart | the same | none | 0.86 at best | n's end begins there, and isn't held *[1067: drawn off by the next piece within some 80 own beats; a hold of n's (1068) could only bring the whole back]* | open | the same, and planes that near |
 | an old hole, and a second one made of its glow | yes, each step | none | 0.79 to all | as the flash | open | 1.45 E, then 1.2 to 1.4 E |
 
 **Answer:** hole, lines, pairs and «stays with n's plane» at once come only from two ends in *one sky*, so only for an n
@@ -105,7 +105,7 @@ birth (READ 1306.0533, p. 34), the dressed hole and the string as others than ou
 | **1. pairs laid beforehand** | 1.4e28; one half of each here, in what carries the README, the other at n | none | none; the birth ties 1.1e28 to 1.3e28, enough in holes with room for 1.24 to 1.08 README | the count of bits | the number derived; that they are there given | what ties so many |
 | **2. energy for the hole,** on our plane | 1.06e19; 4.2e17 J | 1.7e19; 6.7e17 J | 2.2e19 to 2.4e19; 8.7e17 to 9.6e17 J | Einstein's: so much in so little room shuts itself in | derived, by numbers | what gathers it |
 | **3. how narrow** | 4.2e-18; 1.1e-16 m round one point | 5.3e-18; 1.3e-16 m | a thread 4.1e-18; 1.0e-16 m in radius, 5.9e-17; 1.5e-15 m long or longer | the same | derived | – |
-| **4. how quick, how even** | all there within 4.7e-26; 1.2e-24 s; even to 1 in 100 | 5.9e-26; 1.5e-24 s; the same | even to 1 in 50,000; its ends held apart for some 1.6e-24; 4e-23 s, and then parting with 0.14 of light's pace | the same; for (iii) runs without ends | (i), (ii) derived; (iii) estimates | whether one with ends parts; its last instant |
+| **4. how quick, how even** | all there within 4.7e-26; 1.2e-24 s; even to 1 in 100 | 5.9e-26; 1.5e-24 s; the same | even to 1 in 50,000; its ends held apart for some 1.6e-24; 4e-23 s, and then parting with 0.14 of light's pace | the same; for (iii) runs without ends | (i), (ii) derived; (iii) estimates | *[1067: what pulls its ends, 1.6e35; 2.5e32 N or more]*; its last instant |
 | **5. how quiet sideways:** distance times sideways speed, m² a second | under 2.1e-9; 5.3e-8 | 2.6e-9; 6.6e-8 | 2.5e-9; 6.2e-8 round its line | what is left to itself keeps that amount | derived; not for stuff that is fed or calmed on its way | – |
 | **6. a hold on our plane** till the README is in | 43,000 to 62,000; 8,600 to 12,400 magnetic lines across the hole, for some 10 ms; 2 s | 54,000 to 78,000; 11,000 to 16,000, for 8 ms; 1.6 s | as (i), running through the neck as it parts; then they stay by themselves | lines on a hole draw it back | the hold derived; the lines given | what keeps them there; none so strong is known |
 | *or instead of 6* | a bulk that bends within 3 to 6 nm, and our plane's two sides alike, by whatever combination of its constants | the same | the same | the bulk's own pull | derived; the bend given | the bend; gravity weighed close up could refuse it |
@@ -113,7 +113,7 @@ birth (READ 1306.0533, p. 34), the dressed hole and the string as others than ou
 | **all energy together** | 1.34 E; with electrons and muons 1.8; 1.7 E, with electrons and positrons alone 2.2; 1.9 E (1067) | 1.87 E; 1.54 E if the hole grows while the README goes in; that way with electrons and muons 2.0; 1.9 E | 2.42 to 2.62 E | | | |
 | *Not met by any maker:* | | | | | | |
 | 8. our side ends as the README is in | may, when the field is gone (largest ℓ) | the same | can't: its own lines hold it | known law has it glow on | given, known law against it | what ends it |
-| 9. hole and n's plane stay together | lines at n, too | the same | n's end has its own | none joins them | given | what brings them to rest beside each other |
+| 9. hole and n's plane stay together | lines at n, too | the same | n's end has its own | none joins them | given | what brings them to rest beside each other *[1067, 1068: a hold of n's own; weight enough is there]* |
 | 10. it turns, opens white at n, and n's own matter builds | the same | the same | the same | one law in print turns round matter | given | both |
 
 **Needed whichever way:** 2, 3, 5, 6, 7. **Spared:** pairs by (ii) and (iii); a field kept up by (iii). The light of the
@@ -126,7 +126,8 @@ of equal, the seven tellings that fit, the lending rule; GLOW's young half; ROOM
 TWOENDS, on second roads only. *The line for `ONE-798.md`:* yes, with the order said. *OURS without «flash»:* yes, for
 M; its formal line has to go along, and the map has the row twice. All in the .tsv.
 
-*Least sure:* whether a long hole with ends parts in five directions; that a hole stirs; what 1,000 times stronger lines
+*Least sure:* whether a long hole with ends parts in five directions *[1067: loose, only for a while; held, yes]*; that
+a hole stirs; what 1,000 times stronger lines
 do at a neck.
 ## For the maps
 **What makes a hole, and what ours asks.** *Every hole that has been seen can be explained by something heavy that fell
@@ -144,7 +145,7 @@ twice the room.*
 | a flash | no | by itself | yes, on paper |
 | two bodies at nearly light's pace | no | by itself | yes, for half as much energy again |
 | cold, heavy, unseen stuff | no | by itself | if there is such stuff |
-| a long hole that parts | no | not shown with two ends | two, tied to each other |
+| a long hole that parts | no | by itself, if its two ends are pulled apart *[1067]* | two, tied to each other |
 | a small hole that is fed | great ones, yes | by itself | yes, from a first one |
 | a very strong field | no | by chance | never by itself |
 

@@ -161,7 +161,7 @@ the hole is bend alone (b17). What made it stood on the right side: the flash, a
 | the next order | apart, as s³ | apart | computed, b23; record |
 | the bulk's own bend, when cut | together, if s is under 1.2 r √(r/ℓ) | **never for an n on the one wide way with us:** a bend alike on both its sides, whatever makes it so, would need the pace to rise again there (exact, Q2; `TOPS-953.md`). Only for an n that is a top itself, behind a face, and only under 4e-4; 2e-8 m/s | record, two readers; not redone |
 | what the hole swallows of the push | brakes: 4πr²σ times the speed | brakes | exact at small speed, b15 |
-| magnetic lines | together (LOADED) | together, if n's place keeps lines to itself as ours does; no row says so. *They hold, they don't stop: the fewest catch it under some 4e4; 2e3 m/s (estimate, Q2)* | record |
+| magnetic lines | together (LOADED) | together, if n's place keeps lines to itself as ours does; no row says so. *They hold, they don't stop: the fewest catch it under some 4e4; 2e3 m/s (estimate, Q2); so for lines that only run through. Lines of n's that end in the hole do stop it, from 1.7e9; 6.6e7 on at half our gravity (1068, `GRIP-1068.md`)* | record |
 
 - **Hole let go by our place, before quanta.** On an even slope it is off in π ℓ/2c by its own clock, 3.5e-18; 5.6e-14 s
   for the whole way (exact, b14). By our clocks it never gets to an end. *Relative to our place it never comes back:* the
@@ -174,7 +174,8 @@ the hole is bend alone (b17). What made it stood on the right side: the flash, a
 - **What else could, tried by the second reader (Q2):** *n's matter:* it would have to be as dense as 8e52; 2e47 kg/m³.
   *n's place falling beside the hole:* both reach the end in 3.5e-18; 5.6e-14 s of own time, and the README takes 9e-8;
   2e-6 s at the least. *A thick place of turning fields:* no valley in it, so it drives the hole off. *A cosmic string
-  through both* (THREAD): holds as the fewest lines do, and never lets go. *A rope that lets the hole down:* takes up
+  through both* (THREAD): holds as the fewest lines do, and never lets go. *A rope that lets the hole down* (1067: no
+  line of even pull has a steady place, `CATCH-1067.md`)*:* takes up
   0.41 of its weight at half our gravity; then lines or a string can hold it. *One hole on both places:* then the places
   part (938).
 - **So 1046's question has this answer:** nothing in the equations joins hole and n's place. That they stay together is
@@ -205,4 +206,5 @@ where the walls stood, and it prefers no clock. Each universe gets its own law o
 Part of it comes in from the bulk, and nobody living there can foresee that part. Since our matter is there, somebody
 always sees something move. But the law by itself allows a bulk that stands still by some clocks; your "never" needs
 quantum rules. Against us: a hole that we let go runs past the other universe's place. Nothing in the law keeps them
-together. Lines could hold one there, not stop one. All this takes the bulk and its law as given.
+together. Lines could hold one there, not stop one. *[1068: if they end in the hole they stop it, too.]* All this takes
+the bulk and its law as given.

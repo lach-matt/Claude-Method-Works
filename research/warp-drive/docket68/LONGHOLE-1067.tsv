@@ -1,0 +1,46 @@
+kind	what	value (0.667 nm; 10.607 um)	how sure	source
+number: loose end	pace of a loose end, of light's	0.7071	exact	energy and push kept; q02; record h07
+number: swells	own beats to grow by e, at best	10.83	computed	own sum q01; small ones as READ 1003.3636
+number: swells	fastest one, own radii long	18	computed	q01
+number: swells	none under, own radii	7.17	computed	q01; record h05
+number: print	endless one through after, own beats	116; 124; 128; 148; 190	READ	1006.5960 p. 3 (231 M, r0 = 2 M); 2210.13501 Table III (L = 12, 10, 16, 8)
+number: print	pace at which the neck thins, of light's	0.0045 to 0.0058	READ	2210.13501 Table III
+number: race	moment the ends meet over moment an endless one parts, at the line	1.10 to 1.15	computed	thin equations of many directions, and fit to five; q04
+number: race	parts for sure from, own radii, even to 1 in 100	241 to 312	deduced	twice print's time and a swell; Lean sure_if_long; q05
+number: race	parts likely from, the same	113 to 241	estimate	q05
+number: race	as even as quanta leave it: sure; likely	861 to 911; 599 to 727	estimate	q05
+number: ends	smooth, 342 own radii long: least neck before the ends meet	0.76	computed	q03; the ends are no seed
+number: after	250 own radii: each great end's share; small ones; one hole after own beats	0.35; 4; 177	estimate	q06
+number: two skies	the next piece's draw on n's piece, in weights on the slope; the most that n's lines could hold	2.2e5; 1.4e8; 5.1	computed (second reader)	check_longhole_1067.py k06
+number: hold	ends held: unsteady from, own radii; with the neck in the middle; for sure from	7.2; 10.3; 14.3	computed (second reader)	a change that leaves both ends alone and keeps the weight; check_longhole_1067.py k03
+number: hold	pull of one end, N	1.86e35; 2.9e32	exact on LAW	r0 c^4/(4 G5); q07
+number: hold	least pull that draws a round hole out, N	1.59e35; 2.5e32	exact for a thin thread	r c^4/(8 G5) = 0.106 E/r; q08; Lean draw_asks
+number: hold	most that the whole hole asks, drawn, E/r	0.141	computed	room kept; q08
+number: hold	most lines our plane bears, over the pull	9.6e-6; 1.5e-8	computed	b = 1.41, lines drunk for 130 own beats; q09
+number: hold	plane's own hold over the pull	2.5e-8; 3.9e-11	estimate	q13
+number: hold	as a cosmic string, G mu	1.3e-9 to 1.5e-9; 2.1e-12 to 2.4e-12	computed	q07 q09
+number: hold	print leaves cosmic strings under, G mu	5.1e-10	READ (abstract)	2205.07194
+number: ties	pace at which halves get tied, of light's	0.3248	exact by print's rule	sqrt(27/256); READ 1303.1080 p. 8; Lean tie_pace
+number: ties	halves of 7.2 own radii full after, own beats	22	computed	q10
+number: lines	each end's, at b = 1	2.7e10; 1.0e9	computed	record's law 2 pi r0 b0 a beat; q11
+number: lines	slip through the thin neck	0.07	estimate	q11
+number: two skies	own radii between the planes	N = (l/r0)(1/x - 1)	exact for an even bend	q12
+number: two skies	one that ends on both planes parts from N	3.59 to 4.33	computed	lightest heavy wave of gravity between them; q12; READ gr-qc/0408032 eq. (4)
+number: two skies	at half our gravity, weight, kg; E	1.3e16; 2.1e20; 1.1e14; 4.4e19	computed	q12
+number: two skies	clocks at n differ from ours by at most, for a README's	1.3e-7; 2.0e-10	computed	q12
+number: two skies	n's part drawn off within, s by clocks beside it	1.1e-24; 2.8e-23	computed	82 own beats, two bodies in five directions; q13
+number: two skies	the write over that	9e21; 7e22	computed	10 ms; 2 s (record)
+number: instant	least length, m; weight of the last of the neck, J	5.6e-27; 1.4e-25; 5.7; 0.23	computed	q14
+number: instant	known law speaks till, s before	4e-33; 9e-32	computed	q14
+number: instant	room of the last of the neck, bits	7	computed	q14
+number: instant	lines matter before it from	8e7	estimate	q15
+kind	file	old, standing once	new	whose yes
+words	PREMISES-998.tsv	a long hole that parts asks two ends held apart	a long hole parts for good only if its ends are held or pulled apart with 1.6e35 N at 0.667 nm, 2.5e32 N at 10.607 µm, or more, which a cosmic string would do and no lines that our plane bears; then it must, up to the last instant of its neck. Loose ends fall together again. Through the bulk n's end is drawn off (1067)	register (M's yes)
+words	chainmap.html	with two ends nobody has worked it out.	with two ends it leaves two for good only if something pulls them apart, far harder than any magnetism on our plane; loose ends fall together again (1067).	map (M's yes)
+words	chainmap.html	<td>not shown with two ends</td>	<td>by itself, if its two ends are pulled apart; loose, its pieces run together again (1067)</td>	map (M's yes)
+words	chainmap.html	<td>whether a thread with two ends parts</td>	<td>what pulls the two ends apart, with 1.6×10³⁵; 2.5×10³² N or more (1067); the last instant of its neck</td>	map (M's yes)
+words	CHECK-HOLES-1051.md	| long hole that parts, one sky | necessity not shown |	| long hole that parts, one sky | *[1067: yes, by necessity, if its ends are held or pulled apart]* |	record
+words	CHECK-HOLES-1051.md	n's end begins there, and isn't held	n's end begins there, and isn't held *[1067: drawn off by the next piece within some 80 own beats; a hold of n's (1068) could only bring the whole back]*	record
+words	CHECK-HOLES-1051.md	| whether one with ends parts; its last instant |	| *[1067: what pulls its ends, 1.6e35; 2.5e32 N or more]*; its last instant |	record
+words	CHECK-HOLES-1051.md	*Least sure:* whether a long hole with ends parts in five directions;	*Least sure:* whether a long hole with ends parts in five directions *[1067: loose, only for a while; held, yes]*;	record
+words	CHECK-HOLES-1051.md	| a long hole that parts | no | not shown with two ends |	| a long hole that parts | no | by itself, if its two ends are pulled apart *[1067]* |	record

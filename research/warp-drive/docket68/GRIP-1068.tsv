@@ -1,0 +1,96 @@
+kind	what	value (0.667 nm; 10.607 um where two stand)	unit	how sure	where
+number	radius; radius over l	7e-18; 1.8e-16; 1e-08; 1.7e-11	m; -	computed	grip_1068.py g01
+number	weight on a slope of l, held still	1.6e+28; 3.9e+22	N	computed	grip_1068.py g01
+number	pull of one line of n's that ends in the hole	4e+19; 2.5e+15	N	exact for plain light; push like ours	grip_1068.py g01
+number	such lines that bear the hole once	3.9e+08; 1.5e+07	-	the same	grip_1068.py g01
+number	depth past n's plane at 1.05; 1.5; 2; 4 times the least pull, half our gravity	1.9; 0.46; 0.26; 0.093	l	exact	grip_1068.py g02
+number	n's clocks till it stops, the same	14; 1.4; 0.71; 0.24	l/c	exact	grip_1068.py g02
+number	n's clocks till it stops, at twice the least pull	1.6e-18; 2.5e-14	s	exact	grip_1068.py g02
+number	the same in beats	6.7e+07; 4.3e+10	beats	exact	grip_1068.py g02
+number	swing out on our side at twice the least pull	0.1027	l	exact	grip_1068.py g03
+number	least pull if n's lines take hold only 0.1; 0.5; 1; 2 l past its plane	1.6; 2.3; 3.8; 10	times the hole's weight there	exact	grip_1068.py g04
+number	least pull with something of weight 0; 0.5; 1 swallowed there, half our gravity	1.4; 1.9; 2.4	M c^2/l	exact	grip_1068.py g05
+number	width (radius) of the tie for a pull of 1; 1.41; 2.83 weights, push like ours	0.44; 0.53; 0.75	r	exact, plain light	grip_1068.py g06
+number	lengths at which the pull is within 1 in 10; 100; 1,000; 10,000 of its full	2.5; 3.8; 5; 6.1	widths of the tie	computed	grip_1068.py g06
+number	pull of a bare tube as wide as the hole	2.546	M c^2/l	exact; record FIELD-742 the same	grip_1068.py g07
+number	the same on our slope, push like ours; however strong the push	0.85; 1.3	weights on the slope	exact	grip_1068.py g07
+number	it shuts after	1.311	beats, n's clocks	exact (thin plane, let go at rest)	grip_1068.py g07
+number	most it takes off the hole's speed	11; 0.017	m/s	cap; record 16 to 27; 0.03 to 0.04	grip_1068.py g07
+number	so the hold is too short by	2.9e+07; 1.8e+10	times	cap	grip_1068.py g07
+number	gravity at n down to which its pull alone would do, a top	0.1542	of ours	exact, if it stayed open	grip_1068.py g07
+number	depth of gravity l at which n's plane alone might catch it	4.4e-21; 1.3e-20	m	estimate; WORLD (in and out far wider than the hole) shuts it out	grip_1068.py g07
+number	a field with no net count fades along the tie in	0.7071	widths of the tie	exact	grip_1068.py g08
+number	least lines that end in the hole, half our gravity, n a top of its own like ours	5.5e+08; 2.2e+07	-	exact law, plain light	grip_1068.py g09
+number	the same, n on our slope, push like ours	1.7e+09; 6.6e+07	-	exact law, plain light	grip_1068.py g09
+number	the same, the best push (half of ours)	1.6e+09; 6.2e+07	-	exact law, plain light	grip_1068.py g09
+number	the same, push 1 in 100 of ours	5.6e+09; 2.2e+08	-	exact law, plain light	grip_1068.py g09
+number	least pull, half our gravity: a top; on our slope, push like ours	2.2e+28; 5.5e+22; 6.7e+28; 1.7e+23	N	exact	grip_1068.py g09
+number	gravity 0.9 of ours: least pull over the weight on the slope	1.054	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.9 of ours: least lines, n a top of its own	4.1e+08; 1.6e+07	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.9 of ours: least lines, on our slope, push like ours	1.2e+09; 4.9e+07	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.9 of ours: how dense on the edge, a top; on our slope	0.29; 0.88	b, 1.41 the most a smooth plane bears	exact law, plain light	grip_1068.py g10
+number	gravity 0.9 of ours: width of the tie, a top; on our slope	0.45; 0.79	r	exact law, plain light	grip_1068.py g10
+number	gravity 0.5 of ours: least pull over the weight on the slope	1.414	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.5 of ours: least lines, n a top of its own	5.5e+08; 2.2e+07	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.5 of ours: least lines, on our slope, push like ours	1.7e+09; 6.6e+07	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.5 of ours: how dense on the edge, a top; on our slope	0.39; 1.2	b, 1.41 the most a smooth plane bears	exact law, plain light	grip_1068.py g10
+number	gravity 0.5 of ours: width of the tie, a top; on our slope	0.53; 0.91	r	exact law, plain light	grip_1068.py g10
+number	gravity 0.1 of ours: least pull over the weight on the slope	3.162	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.1 of ours: least lines, n a top of its own	1.2e+09; 4.9e+07	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.1 of ours: least lines, on our slope, push like ours	3.7e+09; 1.5e+08	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.1 of ours: how dense on the edge, a top; on our slope	0.88; 2.6	b, 1.41 the most a smooth plane bears	exact law, plain light	grip_1068.py g10
+number	gravity 0.1 of ours: width of the tie, a top; on our slope	0.79; 1.4	r	exact law, plain light	grip_1068.py g10
+number	gravity 0.01 of ours: least pull over the weight on the slope	10	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.01 of ours: least lines, n a top of its own	3.9e+09; 1.5e+08	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.01 of ours: least lines, on our slope, push like ours	1.2e+10; 4.6e+08	-	exact law, plain light	grip_1068.py g10
+number	gravity 0.01 of ours: how dense on the edge, a top; on our slope	2.8; 8.3	b, 1.41 the most a smooth plane bears	exact law, plain light	grip_1068.py g10
+number	gravity 0.01 of ours: width of the tie, a top; on our slope	1.4; 2.4	r	exact law, plain light	grip_1068.py g10
+number	gravity at n down to which the plane round the hole stays smooth, a top; on our slope	0.039; 0.35	of ours	exact on b = 1.41 (record)	grip_1068.py g10
+number	n stronger, 1.1; 2; 10 times: motion to be given to the hole as it leaves us	0.049; 0.41; 2.2	M c^2, by our clocks	exact	grip_1068.py g10
+number	least pull of a tie that is there from the first beat, half our gravity, a top	2.414	M c^2/l	exact	grip_1068.py g11
+number	gravity at n under which no such tie stops it at the first go, a top; on our slope	0.25; 0.56	of ours	exact, nothing lost on the way	grip_1068.py g11
+number	own watch past n's plane if tied too weakly: no pull; 0.5; 0.92 of the least	0.79; 1.1; 2.3	l/c	computed, first exact	grip_1068.py g12
+number	the last in beats	2.2e+08; 1.4e+11	beats	computed	grip_1068.py g12
+number	the README's leaving along the least lines, 0.667 nm	4e+19; 1.3e+19	beats: n a top; on our slope	estimate (lanes: record)	grip_1068.py g13
+number	the README's leaving along the least lines, 10.607 um	1.6e+21; 5.3e+20	beats: n a top; on our slope	estimate (lanes: record)	grip_1068.py g13
+number	share of the README that is out when the hole is stopped	1.7e-12; 2.7e-11	-	estimate	grip_1068.py g13
+number	most that goes as free waves of any kind, bulk or plane	1e-08; 4.1e-07	of the README	estimate, cap (record: 0.28 N beats)	grip_1068.py g13
+number	times through n's plane till it is calm: a top; on our slope, at twice the least pull	8.4e+06; 1.5e+06; 5.3e+09; 9.8e+08	-	estimate	grip_1068.py g14
+number	how long that takes, the same order	3.5e+14; 2.3e+13; 1.4e+20; 9.2e+18	beats	estimate	grip_1068.py g14
+number	what has to be calmed	0.4142	M c^2, n's clocks	exact	grip_1068.py g14
+number	electrons' worth of charge for the least pull, half our gravity, a top	3.6e+10; 1.4e+09	-	exact law, plain light	grip_1068.py g15
+number	its field over the one that makes pairs	2.9e+18; 1.8e+14	-	computed	grip_1068.py g15
+number	time for one width of the tie to make as many pairs	2.7e-06; 6.8e-05	beats	estimate (print's law, far from weak fields)	grip_1068.py g15
+number	charge that chance leaves on the hole	4.67	electrons	computed	grip_1068.py g16
+number	how far 30 charges fall short	1.2e+09; 4.8e+07	times	computed	grip_1068.py g16
+number	hole's radius over light's room	44; 1.1e+03	-	record 1016	grip_1068.py g16
+number	a thing at rest on n's plane is swallowed if it lies within, half our gravity	1.7e-17; 4.2e-16	m from the spot	exact (flat room far off)	grip_1068.py g17
+number	the same in radii, gravity 0.9; 0.5; 0.1; 0.01	4.2; 2.4; 2.1; 2	r	exact	grip_1068.py g17
+number	least weight of a hole that waits with these lines in it, smooth plane: n a top; on our slope	0.35; 2	M	exact on b = 1.41	grip_1068.py g18
+number	energy that holds so many like ends within the reach	8.9e+09; 5.6e+05	J	computed	grip_1068.py g18
+number	the same over the hole's	8.5e-10; 1.3e-12	-	computed	grip_1068.py g18
+number	so many single ends of the record's least weight (32,000; 260 TeV)	3.1e-11; 1e-14	kg	computed	grip_1068.py g18
+number	lightest hole that bears them if the plane may crumple round it	1.6e-06; 2.2e-08	M	estimate	grip_1068.py g18
+number	bare plane within light's reach when the hole stops, over the hole's weight	2.7e+15; 1.1e+21	-	exact, push like ours	grip_1068.py g19
+number	how far n's plane gives way at the rim, at the least pull	0.5554	r	exact, small slopes	grip_1068.py g19
+number	scale of one thread that stops it, half our gravity, a top	1.7e+11; 2.6e+08	GeV	computed	grip_1068.py g20
+number	the bulk's own scale in five directions	1.2e+10; 4.8e+08	GeV	computed	grip_1068.py g20
+number	threads of that strength	1.9e+02; 0.3	-	estimate, to a factor of ten	grip_1068.py g20
+number	pull of a string that lies across under the hole	1.1e+28; 2.8e+22	N	computed	grip_1068.py g20
+number	least weight of a loose end of n's lines, so that the tie lasts the leaving	3.7e+04; 3.1e+02	TeV	estimate (the record's number, scaled by print's law for points)	grip_1068.py g21
+number	most lines over the least with the plane smooth, half our gravity, a top; on our slope	3.6; 1.2	-	exact on b = 1.41	grip_1068.py g23
+number	times as many lines if light softens as in print's spike	1.414	-	exact for that light	grip_1068.py g23
+number	energy that holds so many like ends within the reach, on our slope	8e+10; 5.1e+06	J	computed	grip_1068.py g23
+number	the same over the hole's	7.7e-09; 1.2e-11	-	computed	grip_1068.py g23
+number	weight at which it stops glowing if no end is torn out, on our slope	7e-06; 9.5e-08	M	estimate	grip_1068.py g23
+source	hep-th/9708147	printed p. 2: a charge on a plane gives it a 'spike' with 'a constant energy per unit length', an 'infinitely long string attached to the brane'	-	READ	-
+source	2004.06084	p. 3: 'one wire per flux quantum'; p. 1: 'order Q massless two dimensional fermions moving along the magnetic field lines'	-	READ	-
+source	hep-th/0703019	p. 1: 'above a critical value of the velocity, the black hole has no chance to perforate the wall'	-	READ (p. 1)	-
+source	hep-th/0604139	p. 1: 'it is not clear if the pinching of the brane occurs before the black hole is pulled back'; abstract: lowest order in the plane's push; no critical speed for a plane	-	READ (p. 1, 2)	-
+source	record	items 109, 162, 390, 696, 764, 766, 785, 788, 798, 850, 851, 1008, 1016, 1028, 1038, 1042, 1067, 1068; PREMISES-998, MIDHOLD-994, CHECK-CHARGES-1005, CHECK-FARADAY-1038, CHECK-RELATIVITY-1047, BULKLAW-1047, CATCH-1067 with its program	-	read whole; items 1044 to 1066, CHECK-QUESTIONS-1042, CHECK-HOLES-1051, STATEMENT-998 part 7, TOPS-953, CHARGEREADME-1033, FIELD-742, CHECK-772, HANDOVER-735 in part	-
+words, record	CHECK-RELATIVITY-1047.md	| magnetic lines of n's own on the hole | hold, and don't stop: only under some 4e4; 2e3 m/s | estimate; no row gives them |	| magnetic lines of n's own on the hole | that only run through it: hold, and don't stop: only under some 4e4; 2e3 m/s. *[1068: that end in it: stop it from 0.71 of light's pace, from 1.7e9; 6.6e7 on: `GRIP-1068.md`]* | estimate; the second exact for plain light; no row gives them |	stands once	g02, g06, g09
+words, record	BULKLAW-1047.md	*They hold, they don't stop: the fewest catch it under some 4e4; 2e3 m/s (estimate, Q2)*	*They hold, they don't stop: the fewest catch it under some 4e4; 2e3 m/s (estimate, Q2); so for lines that only run through. Lines of n's that end in the hole do stop it, from 1.7e9; 6.6e7 on at half our gravity (1068, `GRIP-1068.md`)*	stands once	g02, g06, g09
+words, record	BULKLAW-1047.md	Lines could hold one there, not stop one.	Lines could hold one there, not stop one. *[1068: if they end in the hole they stop it, too.]*	stands once	g02
+words, record	M-RULINGS-2026-10-03.md	in lines, by the record's own sum for a tube, some 5e8; 2e7 of n's	in lines, by the record's own sum for a tube, some 5e8; 2e7 *[1068, G: if n's plane is a top; on our own slope 1.7e9; 6.6e7]* of n's	stands once	g09; [L] slope_price
+words, page (C's)	CATCH-1067.md	6. The numbers 1,600; 21,000 hang on how fast n's lines catch.	6. The numbers 1,600; 21,000 hang on how fast n's lines catch, and on lines that only run through (with lines of n's that end in the waiting hole 0.35 to 2.0 E is enough, 1068).	stands once	g18
+words, map, for M's yes	chainmap.html	The other half has none: that the hole and position n&#x27;s plane stay together till all is out.</p>	The other half is that the hole and position n&#x27;s plane stay together till all is out. Their universe is there and weighs enough (your answer, 1068); what nothing we know gives is a hold. If enough of its own magnetic lines end in the hole, or threads that pull as hard, they stop it and bring it back to their plane (by known law, 1068).</p>	stands once	g02, g06, g19

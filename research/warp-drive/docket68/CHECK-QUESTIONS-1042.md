@@ -79,7 +79,8 @@ theorem still takes the pairs as given, and one pole sets one bit, no README.
 keeps the hole and n's plane together from the first beat on would give both* (`one_law_would_do_both`).
 **The smallest list.** *Every road:* GATHER, LOADED, TURN, SIDES, LANDS, TAKER, and that n shares the README. *And one
 of three, so that the README fits beside its glow:* pairs beforehand (the theorem now), a little over twice the room, or
-NEAR. LANDS stands in the statement as PAIRS' second half. **Questions 3, 4, 8 and 9 are then two claims, NEAR and
+NEAR. LANDS stands in the statement as PAIRS' second half. *[1067: as one sentence, «whatever leaves the hole after the
+write leaves it where n's plane runs through it».]* **Questions 3, 4, 8 and 9 are then two claims, NEAR and
 LANDS.**
 ## B's other claims, each by my own sum
 | B says | my sum |

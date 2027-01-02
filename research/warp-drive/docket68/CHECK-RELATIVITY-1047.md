@@ -88,13 +88,14 @@ the densest stuff.
 | what | does it hold? | how sure |
 |---|---|---|
 | a crossing by itself | no: takes 16 to 19; 0.03 m/s by my sum for a slow one, at most 27; 0.04 by A's for a fast one, of 2.1e8 | estimate (k08) |
-| magnetic lines of n's own on the hole | hold, and don't stop: only under some 4e4; 2e3 m/s | estimate; no row gives them |
+| magnetic lines of n's own on the hole | that only run through it: hold, and don't stop: only under some 4e4; 2e3 m/s. *[1068: that end in it: stop it from 0.71 of light's pace, from 1.7e9; 6.6e7 on: `GRIP-1068.md`]* | estimate; the second exact for plain light; no row gives them |
 | a cosmic string through both (THREAD) | as the fewest lines, and it never lets go | record |
 | the bend itself (TIGHT): it has to be the same beside the plane on both sides, whatever makes it so | not for an n on our wide way; else under 4e-4; 2e-8 m/s | exact; computed |
 | n's matter | no: needs 8e52; 2e47 kg/m³ | computed (k10) |
+| a hole of n's own that waits on n's plane (1067) | yes: what falls in stays, if it weighs some 1,600; 21,000 times as much as ours and n's lines hold it | the book exact, the hold an estimate; nobody makes it (`CATCH-1067.md`) |
 | turning fields, a thick place | no: no valley in it | exact (k09) |
 | n's plane falling beside the hole | both reach the end in 3.5e-18; 5.6e-14 s of own time; the way out takes 9e-8; 2e-6 | exact on an even slope |
-| a rope that lets it down | brings it there at rest, taking up 0.41 of its weight; then lines or a string can hold | exact; nobody has one |
+| a rope that lets it down | brings it there at rest, taking up 0.41 of its weight; then lines or a string can hold *[1067: the only rope of known law is our own plane, drawn out by the hole's net lines, and it keeps our side open: `CATCH-1067.md`]* | exact; nobody has one |
 | one hole on both places at once | yes, but then the planes part (938) | record |
 | it is so from the start | nothing forbids it, nothing gives it | a given, in PAIRS |
 

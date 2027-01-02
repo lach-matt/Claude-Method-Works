@@ -1,0 +1,71 @@
+part	what	value	label
+s1	ammonia's ridge, cm-1 (2,020)	(1615, 1682)	computed
+s1	its split (0.79)	(4.11, 3.47)	computed
+s1	its first swing (968 and 932)	(1054, 888)	computed
+s1	with heavy hydrogen, split (0.053)	0.292	computed
+s1	home's ridge and split put in (after the miss): split, heavy split (0.053), first swings (968, 932); two shapes	[(0.79, 0.034, 1058, 1002), (0.79, 0.033, 1064, 1005)]	computed
+s1	peroxide's two ridges, own sums (387 to 395; 2,460 to 2,532)	(382, 2548, 454, 2628)	computed
+s1	its split (11.4), from the ridges in print	11.8	computed
+s1	heavy (1.9)	1.88	computed
+s1	its next steps (254.5; 370.9)	(260.0, 378.8)	computed
+s1	H2, eV (4.478)	4.419	computed
+s1	its first step, cm-1 (4,161)	4166	computed
+s1	heavy H2, eV (4.556)	4.498	computed
+s1	two waters, depth, cm-1 (1,756)	1616	computed
+s1	shaking's share (651)	706	computed
+s1	two heavy waters (1,244)	1265	computed
+s1	HI, Å (1.609)	[1.622, 1.616]	computed
+s1	H2S, Å, degrees (1.336; 92.1)	[1.34, 92.46]	computed
+s1	H2Te, Å, degrees (1.658; 90.3)	[1.67, 90.37]	computed
+s2	a1	{'yes': 22, 'plan': {'1.1': 79.7, '2.1': 33.7, '5.1': 269.0, '7.1': 22.5}, 'grid': '...... ....YY ...YYY .YYYYY YYYYYY YYYYYY'}	computed
+s2	a2	{'yes': 29, 'plan': {'1.1': 168.0, '2.1': 70.8, '5.1': 584.0, '7.1': 50.0}, 'grid': '....YY ..YYYY .YYYYY YYYYYY YYYYYY YYYYYY'}	computed
+s2	a3	{'yes': 36, 'plan': {'1.1': 79.7, '2.1': 79.7, '5.1': 74.9, '7.1': 71.6}, 'grid': 'YYYYYY YYYYYY YYYYYY YYYYYY YYYYYY YYYYYY'}	computed
+s2	b1	{'yes': 18, 'plan': {'1.1': 649.0, '2.1': 625.0, '5.1': 26.6, '7.1': 9.0}, 'grid': 'YYY... YYY... YYY... YYY... YYY... YYY...'}	computed
+s2	b2	{'yes': 8, 'plan': {'1.1': 391.0, '2.1': 29.0, '5.1': 26.6, '7.1': 5.97}, 'grid': '...... ...... ...... .YY... YYY... YYY...'}	computed
+s2	b3	{'yes': 14, 'plan': {'1.1': 391.0, '2.1': 375.0, '5.1': 26.2, '7.1': 8.99}, 'grid': 'YY.... YY.... YY.... YY.... YYY... YYY...'}	computed
+s2	b4	{'yes': 12, 'plan': {'1.1': 13.3, '2.1': 13.3, '5.1': 4.03, '7.1': 2.88}, 'grid': 'YY.... YY.... YY.... YY.... YY.... YY....'}	computed
+s2	b5	{'yes': 1, 'plan': {'1.1': 4.03, '2.1': 1.76, '5.1': 4.02, '7.1': 1.5}, 'grid': '...... ...... ...... ...... ...... .Y....'}	computed
+s2	b5 same	{'yes': 0, 'plan': {'1.1': 4.03, '2.1': 4.03, '5.1': 3.09, '7.1': 2.63}, 'grid': '...... ...... ...... ...... ...... ......'}	computed
+s2	c1	{'yes': 29, 'plan': {'1.1': 5.13, '2.1': 2.17, '5.1': 12.8, '7.1': 0.787}, 'grid': '...... .YYYYY YYYYYY YYYYYY YYYYYY YYYYYY'}	computed
+s2	c2	{'yes': 20, 'plan': {'1.1': 5.13, '2.1': 2.17, '5.1': 12.8, '7.1': 0.787}, 'grid': '...... ...... ...YY. YYYYYY YYYYYY YYYYYY'}	computed
+s2	c3 once	{'yes': 36, 'plan': {'1.1': 5.13, '2.1': 5.13, '5.1': 3.57, '7.1': 2.5}, 'grid': 'YYYYYY YYYYYY YYYYYY YYYYYY YYYYYY YYYYYY'}	computed
+s2	c3	{'yes': 24, 'plan': {'1.1': 5.13, '2.1': 5.13, '5.1': 3.57, '7.1': 2.5}, 'grid': 'YYYY.. YYYY.. YYYY.. YYYY.. YYYY.. YYYY..'}	computed
+s2	d1	{'yes': 0, 'plan': {'1.1': 0.0, '2.1': 0.172, '5.1': 0.157, '7.1': 0.277}, 'grid': '...... ...... ...... ...... ...... ......'}	computed
+s2	d2	{'yes': 18, 'plan': {'1.1': 0.0, '2.1': 0.0, '5.1': 1.76, '7.1': 3.07}, 'grid': '...YYY ...YYY ...YYY ...YYY ...YYY ...YYY'}	computed
+s3	a1	{'yes': 22, 'shown_yes': 6, 'right': 11, 'wrong': 0, 'silent': 13, 'score': 17.5, 'geometry': 17.0, 'nearest': 20.67, 'sorted by': [(2, 1), (3, 1), (3, 2)], 'sorting': 23.0, 'nearest wrong': 3.33, 'spreading: right, wrong, silent': (19, 0, 5), 'shuffled as good, in 100': 7.8}	computed
+s3	a2	{'yes': 29, 'shown_yes': 11, 'right': 18, 'wrong': 0, 'silent': 6, 'score': 21.0, 'geometry': 21.0, 'nearest': 20.0, 'sorted by': [(1, 1), (1, 2), (1, 3), (2, 1), (2, 3), (3, 1), (3, 2)], 'sorting': 19.29, 'nearest wrong': 4.0, 'spreading: right, wrong, silent': (18, 0, 6), 'shuffled as good, in 100': 7.4}	computed
+s3	b1	{'yes': 18, 'shown_yes': 6, 'right': 14, 'wrong': 0, 'silent': 10, 'score': 19.0, 'geometry': 16.5, 'nearest': 21.67, 'sorted by': [(0, 1), (1, 1), (1, 2), (1, 3), (2, 3)], 'sorting': 20.6, 'nearest wrong': 2.33, 'spreading: right, wrong, silent': (20, 0, 4), 'shuffled as good, in 100': 0.4}	computed
+s3	b2	{'yes': 8, 'shown_yes': 2, 'right': 18, 'wrong': 6, 'silent': 0, 'score': 18, 'geometry': 19.5, 'nearest': 22.0, 'sorted by': [(1, -2), (1, -1), (2, -1)], 'sorting': 19.2, 'nearest wrong': 2.0, 'shuffled as good, in 100': 33.0}	computed
+s3	b3	{'yes': 14, 'shown_yes': 5, 'right': 13, 'wrong': 0, 'silent': 11, 'score': 18.5, 'geometry': 17.0, 'nearest': 20.67, 'sorted by': [(0, 1), (1, -2), (1, -1), (1, 2), (1, 3)], 'sorting': 20.4, 'nearest wrong': 3.33, 'spreading: right, wrong, silent': (16, 0, 8), 'shuffled as good, in 100': 0.7}	computed
+s3	b4	{'yes': 12, 'shown_yes': 5, 'right': 13, 'wrong': 0, 'silent': 11, 'score': 18.5, 'geometry': 17.0, 'nearest': 21.67, 'sorted by': [(0, 1), (1, -2), (1, -1), (1, 2), (1, 3)], 'sorting': 20.8, 'nearest wrong': 2.33, 'spreading: right, wrong, silent': (16, 0, 8), 'shuffled as good, in 100': 1.7}	computed
+s3	c1	{'yes': 29, 'shown_yes': 9, 'right': 13, 'wrong': 0, 'silent': 11, 'score': 18.5, 'geometry': 17.0, 'nearest': 21.0, 'sorted by': [(1, 0), (3, 1)], 'sorting': 23.0, 'nearest wrong': 3.0, 'spreading: right, wrong, silent': (21, 0, 3), 'shuffled as good, in 100': 27.9}	computed
+s3	c2	{'yes': 20, 'shown_yes': 7, 'right': 11, 'wrong': 1, 'silent': 12, 'score': 17.0, 'geometry': 16.5, 'nearest': 21.67, 'sorted by': [(2, 1), (3, 1)], 'sorting': 20.5, 'nearest wrong': 2.33, 'spreading: right, wrong, silent': (19, 1, 4), 'shuffled as good, in 100': 9.1}	computed
+s3	c3	{'yes': 24, 'shown_yes': 8, 'right': 12, 'wrong': 0, 'silent': 12, 'score': 18.0, 'geometry': 16.5, 'nearest': 21.0, 'sorted by': [(0, 1), (1, -2)], 'sorting': 22.0, 'nearest wrong': 3.0, 'spreading: right, wrong, silent': (15, 0, 9), 'shuffled as good, in 100': 8.5}	computed
+s3	d2	{'yes': 18, 'shown_yes': 6, 'right': 14, 'wrong': 0, 'silent': 10, 'score': 19.0, 'geometry': 16.5, 'nearest': 21.67, 'sorted by': [(0, 1), (1, 1), (1, 2), (1, 3), (2, 3)], 'sorting': 20.6, 'nearest wrong': 2.33, 'shuffled as good, in 100': 0.4}	computed
+s4	length at rest, H2, our metre	{'turned pairs of 630': [(0, (1, 1)), (37, (2, 3))], 'wrong boxes (1000: two readings at one cause)': [(0, (1, 1)), (92, (2, 3))]}	computed
+s4	H2's join, our joule	{'turned pairs of 630': [(5, (2, 1)), (22, (3, 1))], 'wrong boxes (1000: two readings at one cause)': [(11, (2, 1)), (60, (3, 1))]}	computed
+s4	shaking over join, H2	{'turned pairs of 630': [(0, (0, 1)), (102, (1, 3))], 'wrong boxes (1000: two readings at one cause)': [(0, (0, 1)), (16, (1, 3))]}	computed
+s4	ammonia's beats, cold	{'turned pairs of 630': [(30, (1, -2)), (87, (1, -1))], 'wrong boxes (1000: two readings at one cause)': [(100, (1, -2)), (276, (1, 3))]}	computed
+s4	peroxide's beats, cold	{'turned pairs of 630': [(0, (0, 1)), (102, (1, 3))], 'wrong boxes (1000: two readings at one cause)': [(0, (0, 1)), (16, (1, 3))]}	computed
+s4	HI's length, own units	{'turned pairs of 630': [(0, (1, 0)), (131, (3, 1))], 'wrong boxes (1000: two readings at one cause)': [(0, (1, 0)), (40, (3, 1))]}	computed
+s4	two waters' tie over home's warmth	{'turned pairs of 630': [(33, (3, 1)), (56, (2, 1))], 'wrong boxes (1000: two readings at one cause)': [(112, (3, 1)), (213, (2, 1))]}	computed
+s4	ammonia's beats, home's warmth	{'turned pairs of 630': [(132, (2, -1)), (148, (1, -1))], 'wrong boxes (1000: two readings at one cause)': [(503, (2, -1)), (667, (3, 1))]}	computed
+s5	weight up, ammonia 100 beats cold	1.546	computed
+s5	weight up, peroxide 10 beats cold	1.161	computed
+s5	weight up, two waters three times warmth, same part	2.906	computed
+s5	weight up, two waters once	5.602	computed
+s5	weight up, H2's mean length 1 in 100	1.682	computed
+s5	weight down, the same	0.486	computed
+s5	warmth over join up, peroxide's O-O 50 times	1.595	computed
+s5	warmth over join up, H2	3.308	computed
+s5	warmth over join up, two waters three times	1.71	computed
+s5	H2 at weight 1.0: first step over depth, over home's; depth with the shaking in, over home's	(np.float64(1.0), np.float64(1.0))	computed
+s5	H2 at weight 2.3: first step over depth, over home's; depth with the shaking in, over home's	(np.float64(1.522), np.float64(0.969))	computed
+s5	H2 at weight 3.5: first step over depth, over home's; depth with the shaking in, over home's	(np.float64(1.887), np.float64(0.947))	computed
+s5	weight up, peroxide's split, heavy over light (print 1.88/11.44)	0.159	computed
+s5	warmth over join up, ammonia 100 beats	1.603	computed
+s5	HI's length, in 100, at each strength (b3lyp; pbe0)	({0.3: 0.28, 0.45: 0.24, 0.65: 0.17, 1.0: 0.0, 1.25: -0.16, 1.6: -0.41}, {0.3: 0.34, 1.0: 0.0, 1.6: -0.51})	computed
+s5	H2O: angle, H-H over arm, ridge to straight kJ/mol	{0.3: (105.227, 1.589, 127.439), 1.0: (105.16, 1.588, 128.117), 1.6: (105.047, 1.587, 129.289)}	computed
+s5	H2S: angle, H-H over arm, ridge to straight kJ/mol	{0.3: (92.538, 1.445, 297.723), 1.0: (92.457, 1.444, 300.546), 1.6: (92.319, 1.443, 305.479)}	computed
+s5	ammonia's ridge, over home's	{0.3: 0.9875, 1.0: 1.0, 1.6: 1.0206}	computed
+s5	methane flat; its C-H let go, kJ/mol	[563, 464]	computed

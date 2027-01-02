@@ -1,0 +1,62 @@
+kind	what	value (0.667 nm; 10.607 um where two stand)	unit	how sure	where
+number	radius of the hole	7e-18; 1.8e-16	m	computed	catch_1067.py c01
+number	weight of the hole	1.2e+02; 4.6	kg	computed	catch_1067.py c01
+number	l over r	9.5e+07; 6e+10	-	computed	catch_1067.py c01
+number	beat	2.3e-26; 5.9e-25	s	computed	catch_1067.py c01
+number	what it takes to hold it on an even slope	1.6e+28; 3.9e+22	N	computed	catch_1067.py c01
+number	price at half our gravity, in its own weight by n's clocks; by ours	0.41; 0.29	E, the hole's weight	exact	catch_1067.py c02
+number	speed in passing	0.7071	c	exact	catch_1067.py c02
+number	own time of the fall to x = 0.71; to the end	1.7e-18; 2.8e-14; 3.5e-18; 5.6e-14	s	exact	catch_1067.py c03
+number	the quickest leaving, 4e18 beats	9.3e-08; 2.3e-06	s	record	catch_1067.py c03
+number	most of its weight that is left at rest if it is stopped by throwing things off	0.4142	E, the hole's weight	exact	catch_1067.py c04
+number	least weight that has to lie there beforehand, at x = 0.9; 0.71; 0.5; 0.1	0.37; 0.59; 0.73; 0.95	E, the hole's weight	exact	catch_1067.py c05
+number	reach within which n's bare plane weighs enough	4e+02; 3.5e+03	r	exact (flat room, a push like ours)	catch_1067.py c06
+number	how far past the plane the hole is by then, at least	2.1e+02; 1.8e+03	r	computed	catch_1067.py c06
+number	the same reach for stuff as dense as what bends the bulk	8.5e+03; 2.1e+05	r	computed	catch_1067.py c06
+number	what the plane's push within one radius weighs	8.9e-09; 1.4e-11	E, the hole's weight	computed	catch_1067.py c06
+number	room of a hole that swallowed its own fall	1.682	N	exact	catch_1067.py c07
+number	net lines at which the tube of our plane bears the hole at every depth	3.9e+08; 1.5e+07	-	exact law; the unit of lines: record	catch_1067.py c08
+number	the same, in r^2	0.2777	r^2	exact	catch_1067.py c08
+number	width of that tube	0.4431	r	exact	catch_1067.py c08
+number	energy in the stretched rope at the fit, by our clocks	0.2929	E, the hole's weight	exact	catch_1067.py c09
+number	slowest feeding time (own weight gained in) that n's lines can still catch	1.1e-06; 2.8e+02	s	estimate	catch_1067.py c10
+number	speed in arriving if the last of it is fed at the pace of the charge write (12 ms; 2.4 s)	1.4e+03; 6e+03	m/s	estimate	catch_1067.py c10
+number	fastest that n's lines can catch	3.1e+04; 1.2e+03	m/s	estimate; record has 4e4; 2e3 for the fewest lines	catch_1067.py c11
+number	so n's gravity may differ from ours by at most	1e-08; 1.7e-11	-	estimate	catch_1067.py c11
+number	which is a depth of	0.5; 0.5	r	estimate	catch_1067.py c11
+number	most push n's plane may have, over ours, to be the lowest place itself	1e-08; 1.7e-11	-	estimate	catch_1067.py c12
+number	weight lost to waves in a crossing	1.5e-13; 5.2e-19	E, the hole's weight	estimate	catch_1067.py c13
+number	speed lost to a push like ours in a slow crossing	5.3e-08; 8.4e-11	c	estimate	catch_1067.py c13
+number	time to come to rest within a radius, by waves alone	0.00083; 5.3e+06	s	estimate	catch_1067.py c13
+number	leaving by free waves, 0.28 N beats	91; 2.3e+03	s	record's law	catch_1067.py c13
+number	least weight of a hole that waits at n	1.6e+03; 2.1e+04	E, the hole's weight	estimate (the hold's strength); the book exact	catch_1067.py c14
+number	the same	1.8e+05; 9.5e+04	kg	estimate (the hold's strength); the book exact	catch_1067.py c14
+number	its radius	39; 1.4e+02	r	estimate (the hold's strength); the book exact	catch_1067.py c14
+number	its energy by n's clocks	1.6e+22; 8.5e+21	J	estimate (the hold's strength); the book exact	catch_1067.py c14
+number	least weight at gravity 0.9 of ours	6.4e+02; 8.4e+03	E, the hole's weight	estimate (the hold's strength); the book exact	catch_1067.py c14
+number	least weight at gravity 0.01 of ours	9.8e+03; 1.3e+05	E, the hole's weight	estimate (the hold's strength); the book exact	catch_1067.py c14
+number	its own life by free waves, 0.28 N beats of its own	2.2e+08; 9.7e+11	s	record's law	catch_1067.py c14
+number	own beats with n's plane in it, in passing	2.828	-	exact	catch_1067.py c15
+number	most of a body's README that a white face lets out	5.991e-07	N	record's law	catch_1067.py c15
+number	gravity at n from which 1000's quick README (2.1; 6.6 beats) is out in one pass	0.093; 0.91	of ours	exact, on the record's beats	catch_1067.py c15
+number	beats of that wide hole's own till it is there: so finely the turn has to be timed	5.6e+04; 3.5e+07	-	exact	catch_1067.py c15
+number	share of the bits still inside at 0.9; 0.5; 0.1; 0.01 of its weight	0.85; 0.35; 0.032; 0.001	-	exact (room)	catch_1067.py c17
+number	bits still inside when a rope that isn't let go lifts it off n's plane, at the best hold	0.1013	N	estimate	catch_1067.py c18
+number	scale of one thread that bears it	1.4e+11; 2.2e+08	GeV	computed	catch_1067.py c19
+number	threads of 10 TeV that bear it	1.9e+14; 4.8e+08	-	computed	catch_1067.py c19
+number	most that n's bare plane, with a push like ours, can take off while the hole is in it	87; 0.14	m/s	exact cap (flat room); record's estimate 27; 0.04	catch_1067.py c21
+number	so the least number of passes	2.4e+06; 1.5e+09	-	exact cap	catch_1067.py c21
+number	net lines of n's own with which its half plane takes the hole along	7.8e+08; 3e+07	-	estimate; 2 c^2/l and the unit: record	catch_1067.py c22
+source	1512.04607	p. 12, 14: a mass that goes through a wall in five directions; eq. 5.11 and 5.21 (scalar waves; here a stand-in for gravity's)	-	READ	-
+source	hep-th/0604139	p. 2, 8: 'there is no barrier in the potential for co-dimension one branes'; lowest order in the push	-	READ	-
+source	1411.0122	p. 15: 'no free momenta of colliding objects can be defined'; 'contribution of the field stresses'	-	READ	-
+source	1312.7760	a wave along the wall starts as it is pierced	-	READ (abstract)	-
+source	hep-th/0703019	p. 1: above a critical speed 'the black hole has no chance to perforate the wall': the wall closes behind it	-	READ (p. 1)	-
+source	record	CHECK-QUESTIONS-1042, CHECK-RELATIVITY-1047, READINGS-1047, BULKLAW-1047, POSITIONLAW-1047, MAGOPEN-1038, CHECK-FARADAY-1038, HOLLOW-1042, KEEPER-1042, MIDHOLD-994, NEAR-938, TOPS-953, CHECK-HOLES-1051	-	read whole; STATEBORN-1051, WAYOUT-1000, CHECK-WAYOUT-1000, WORMHOLE-LASTS-735, HANDOVER-735, BULKWAY-722 in part	-
+words, record	CHECK-RELATIVITY-1047.md	| a rope that lets it down | brings it there at rest, taking up 0.41 of its weight; then lines or a string can hold | exact; nobody has one |	| a rope that lets it down | brings it there at rest, taking up 0.41 of its weight; then lines or a string can hold *[1067: the only rope of known law is our own plane, drawn out by the hole's net lines, and it keeps our side open: `CATCH-1067.md`]* | exact; nobody has one |	stands once	c08, c09; [L] our_own_rope_keeps_us_open
+words, record	CHECK-RELATIVITY-1047.md	| n's matter | no: needs 8e52; 2e47 kg/m³ | computed (k10) |	| n's matter | no: needs 8e52; 2e47 kg/m³ | computed (k10) |⏎| a hole of n's own that waits on n's plane (1067) | yes: what falls in stays, if it weighs some 1,600; 21,000 times as much as ours and n's lines hold it | the book exact, the hold an estimate; nobody makes it (`CATCH-1067.md`) |	stands once	c14
+words, record	BULKLAW-1047.md	*A rope that lets the hole down:* takes up	*A rope that lets the hole down* (1067: no line of even pull has a steady place, `CATCH-1067.md`)*:* takes up	stands once	c09; [L] no_steady_place
+words, record	CHECK-HOLES-1051.md	| none joins them | given | what brings them to rest beside each other |	| none joins them | given | what brings them to rest beside each other *[1067, 1068: a hold of n's own; weight enough is there]* |	stands once	c05, c14
+words, record	CHECK-QUESTIONS-1042.md	LANDS stands in the statement as PAIRS' second half.	LANDS stands in the statement as PAIRS' second half. *[1067: as one sentence, «whatever leaves the hole after the write leaves it where n's plane runs through it».]*	stands once	c16; [L] lands_in_one
+words, map, for M's yes	chainmap.html	by known law the hole then falls, and runs through theirs. Whatever ends up elsewhere, position n lacks (965). No sum derives it (971).</p>	by known law the hole then falls, and runs through theirs. No wave or light can stop it, however strong (exact, 1067). Their universe weighs enough to (1068), if something of theirs takes hold of the hole. Whatever ends up elsewhere, position n lacks (965). No sum derives it (971).</p>	stands once	c04, c05; [L] nothing_thrown_off_stops_it
+words, map, for M's yes	chainmap.html	For the first half there&#x27;s a road on paper. For the second nothing we know does it.</li>	For the first half there&#x27;s a road on paper. For the second their universe has to take hold of the hole; by known law some things of theirs would, and nobody has seen them (1068).</li>	stands once	c14

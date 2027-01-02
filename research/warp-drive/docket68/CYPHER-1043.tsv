@@ -1,0 +1,134 @@
+part	what	value	label
+c0	comparisons	2068	exact (a count)
+c0	differ	0	exact (a count)
+c0	order differs from algebra	0	exact (a count)
+c1	1a length	order [60, 9, 3.11], geometry [60, 21, 2.48], statistics [60, 0, 0.0], gone with their row 2, readings 9	exact (a count)
+c1	1b strength	order [74, 9, 3.78], geometry [74, 19, 3.16], statistics [30, 0, 0.0], gone with their row 4, readings 13	exact (a count)
+c1	1c sum	order [60, 9, 3.11], geometry [60, 21, 2.48], statistics [60, 0, 0.0], gone with their row 2, readings 9	exact (a count)
+c1	1d pace	order [60, 9, 3.11], geometry [60, 21, 2.48], statistics [60, 0, 0.0], gone with their row 2, readings 9	exact (a count)
+c1	1e pace, even steps	order [144, 5, 6.8], geometry [152, 5, 7.6], statistics [24, 0, 0.0], gone with their row 16, readings 19	exact (a count)
+c1	1f ridge over warmth	order [0, 9], geometry [0, 12], statistics ['silent', 'silent'], rows 15	exact (a count)
+c1	1g three by pairs	order [0, 28], geometry [0, 31], statistics [0, 22], rows 35	exact (a count)
+c1	1h three together	order [53, 72], geometry [19, 66], statistics [19, 63], rows 72	exact (a count)
+c1	1h, one scale turned	order [28, 66], geometry [19, 66], statistics [19, 63], rows 72	exact (a count)
+c1	1h, put in one column	order [0, 19], geometry [0, 21], statistics ['silent', 'silent'], rows 25	exact (a count)
+c1i	order, some turning	31	exact (a count)
+c1i	one cause alone, and only rising or only falling	31	exact (a count)
+c1i	both the same tables	31	exact (a count)
+c1i	geometry	31	exact (a count)
+c1i	statistics	267	exact (a count)
+c1i	statistics, both causes count	216	exact (a count)
+c1j	length, logs	[23, 21, 21, 23]	exact (a count)
+c1j	length, plain	[23, 0, 0, 23]	exact (a count)
+c1j	strength, logs	[21, 19, 19, 21]	exact (a count)
+c1j	strength, plain	[21, 13, 13, 21]	exact (a count)
+c1j	sum, plain	[23, 21, 21, 23]	exact (a count)
+c1j	pace, plain	[23, 10, 4, 0]	exact (a count)
+c1j	pace, its log	[23, 15, 15, 23]	exact (a count)
+c1j	its word on the middle row of the length	('UNDECIDED', 3)	exact (a count)
+c20	lengths, angles checked	[46, 12]	computed (B3LYP) against READ and recalled
+c20	worst	[('Br2', 1.6, 'length'), ('BrCl', 1.4, 'length'), ('Cl2', 1.3, 'length'), ('IBr', 1.3, 'length')]	computed (B3LYP) against READ and recalled
+c20	over 3 in 100 or 2 degrees	[]	computed (B3LYP) against READ and recalled
+c20	worst angle	0.8	computed (B3LYP) against READ and recalled
+c20	where from	len {'R': 11, 'r': 39}, ang {'e': 4, 'R': 3, 'r': 5}	computed (B3LYP) against READ and recalled
+c2w	A length: best of all voices, order in the best turning, nearest row	[(0.56, 0.56, 0.59), (0.56, 0.56, 0.64), (0.56, 0.56, 0.51), (0.56, 0.56, 0.54), (0.38, 0.38, 0.33), (0.62, 0.62, 0.49)]	exact (a count)
+c2w	B angle: best of all voices, order in the best turning, nearest row	[(0.54, 0.67, 0.67), (0.49, 0.58, 0.72), (0.38, 0.47, 0.56), (0.35, 0.46, 0.65), (0.29, 0.39, 0.38), (0.35, 0.46, 0.65)]	exact (a count)
+c2w	C shaking: best of all voices, order in the best turning, nearest row	[(0.5, 0.5, 0.6), (0.62, 0.62, 0.67), (0.45, 0.45, 0.51), (0.43, 0.43, 0.58), (0.33, 0.33, 0.39), (0.38, 0.38, 0.46)]	exact (a count)
+c2w	D ridge: best of all voices, order in the best turning, nearest row	[(0.2, 0.22, 0.26), (0.41, 0.5, 0.56), (0.13, 0.14, 0.0), (0.19, 0.19, 0.17), (0.1, 0.1, 0.0), (0.19, 0.19, 0.15)]	exact (a count)
+c2w	wide: best voice, nearest row	[(0.56, 0.79), (0.56, 0.74), (0.41, 0.56), (0.47, 0.6), (0.56, 0.72), (0.53, 0.61)]	exact (a count)
+c2g	rows	10	exact (a count)
+c2g	wrong	order 0, geometry 0	exact (a count)
+c2g	back	order 7, geometry 6	exact (a count)
+c2g	gone	1	exact (a count)
+c3	home's answer, the four's answer	order (145, 580), geometry (127, 508), statistics (47, 188)	exact (a count)
+c3	versions of 6 with one answer at all four, pure numbers	order 6, geometry 6, statistics 6	exact (a count)
+c3	versions of 6 with one answer at all four, our metre	order 0, geometry 0, statistics 0	exact (a count)
+c3	one number moved	tries 276, right one asked back there 276, moved one asked at the three others 276	exact (a count)
+c3	one row hidden	rows 176, back 176, other readings asked beside it 188	exact (a count)
+c4a	rows	51	exact (a count)
+c4a	rule and search differ	0	exact (a count)
+c4a	by counts, order	asked 413, can be 170, odd number of hands 224, can't be 19	exact (a count)
+c4a	by counts, geometry	asked 94, can be 10, odd number of hands 70, can't be 14	exact (a count)
+c4a	by counts, statistics	asked 24, can be 10, odd number of hands 0, can't be 14	exact (a count)
+c4a	by pairs of hydrogens missing, order	asked 205, can be 182, odd number of hands 0, can't be 23	exact (a count)
+c4a	by pairs of hydrogens missing, geometry	asked 29, can be 12, odd number of hands 0, can't be 17	exact (a count)
+c4a	by pairs of hydrogens missing, statistics	asked 29, can be 12, odd number of hands 0, can't be 17	exact (a count)
+c4b	lists on the shelf, come back whole	(34, 34)	exact (a count)
+c4b	allowed by valence	23	exact (a count)
+c4b	on the shelf	18	exact (a count)
+c4b	on the shelf, not allowed	[]	exact (a count)
+c4b	missing	[('C', 4, 0), ('N', 2, 0), ('N', 2, 1), ('N', 3, 0), ('N', 3, 1)]	exact (a count)
+c4b	shelf, by hands, order	asked 9, open hand 5, valence 4	exact (a count)
+c4b	shelf, by hands, geometry	asked 9, open hand 5, valence 4	exact (a count)
+c4b	shelf, by hands, statistics	asked 4, open hand 3, valence 1	exact (a count)
+c4b	shelf, by place, order	asked 23, no such thing in small 4, open hand 6, print: CO 1, valence 4, with a charge 8	exact (a count)
+c4b	shelf, by place, geometry	asked 11, open hand 6, print: CO 1, valence 4	exact (a count)
+c4b	shelf, by place, statistics	asked 4, open hand 3, valence 1	exact (a count)
+c4b	shelf, by place, down, order	asked 22, a bridge 3, no such thing in small 8, open hand 6, print: CO 1, valence 4	exact (a count)
+c4b	shelf, by place, down, geometry	asked 11, open hand 6, print: CO 1, valence 4	exact (a count)
+c4b	shelf, by place, down, statistics	asked 4, open hand 3, valence 1	exact (a count)
+c4b	all 23, by hands, order	asked 5, open hand 5	exact (a count)
+c4b	all 23, by hands, geometry	asked 5, open hand 5	exact (a count)
+c4b	all 23, by hands, statistics	asked 5, open hand 5	exact (a count)
+c4b	shelf, by hands, the boxes	order [('C', 2, 2), ('C', 3, 3), ('N', 1, 1), ('N', 2, 0), ('N', 2, 1), ('N', 2, 2), ('N', 3, 0), ('N', 3, 1), ('O', 1, 1)], geometry [('C', 2, 2), ('C', 3, 3), ('N', 1, 1), ('N', 2, 0), ('N', 2, 1), ('N', 2, 2), ('N', 3, 0), ('N', 3, 1), ('O', 1, 1)], statistics [('C', 2, 2), ('C', 3, 3), ('N', 3, 0), ('O', 1, 1)]	exact (a count)
+c4c	helium with five hydrogens, old code: read back	True	exact (a count)
+c4c	939's code	True	exact (a count)
+c4d	stand NH4	['13.6610', '1.0552', 'whole']	computed (B3LYP, def2-SVPD)
+c4d	stand OH3	['-0.7060', '2.9328', 'apart']	computed (B3LYP, def2-SVPD)
+c4d	stand CH5	['-0.1955', '3.5394', 'apart']	computed (B3LYP, def2-SVPD)
+c4d	stand CH5+	['-215.0391', '1.1793', 'whole']	computed (B3LYP, def2-SVPD)
+c4d	stand CH3	['-489.7434', '1.0886', 'whole']	computed (B3LYP, def2-SVPD)
+c4d	stand NH2	['-418.9855', '1.0314', 'whole']	computed (B3LYP, def2-SVPD)
+c4d	stand OH	['-452.4626', '0.9783', 'whole']	computed (B3LYP, def2-SVPD)
+c4d	stand CO	['-1071.7004', '1.1309', 'whole']	computed (B3LYP, def2-SVPD)
+c4d	stand NH4+	['-881.3365', '1.0295', 'whole']	computed (B3LYP, def2-SVPD)
+c4d	stand OH3+	['-711.1945', '0.9827', 'whole']	computed (B3LYP, def2-SVPD)
+c5	pairs of amounts	4	exact (a count)
+c5	gone with their row	['2.1', '5.1', '7.1']	exact (a count)
+c5	net 4 by 4	places 64, hold 35, asked back 21, asked wrongly 0, right, program 0.78, right, nearest row 0.79	exact (a count)
+c5	net 6 by 6	places 144, hold 77, asked back 57, asked wrongly 0, right, program 0.86, right, nearest row 0.87	exact (a count)
+c5b	strength of a join	4 by 4 [(2, 1)], 6 by 6 [(2, 1)]	exact (a count)
+c5b	length	4 by 4 [(1, 1)], 6 by 6 [(1, 1)]	exact (a count)
+c5b	shaking over strength	4 by 4 [(0, 1), (1, 3)], 6 by 6 [(0, 1)]	exact (a count)
+c2	A length; 3, equal numbers	boxes: 16; gone: 0; marks: geometry 0.44, statistics 0.0, order 0.56, order, mean 0.42, information 0.38, information, mean 0.24; best: 0.562; nearest row: 0.594; plain sum: 0.938; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 8, geometry 8, statistics 8; tries: 300	computed on measured values
+c2	A length; 3, equal steps	boxes: 16; gone: 0; marks: geometry 0.44, statistics 0.0, order 0.56, order, mean 0.41, information 0.38, information, mean 0.26; best: 0.562; nearest row: 0.635; plain sum: 0.875; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 8, geometry 8, statistics 6; tries: 300	computed on measured values
+c2	A length; 4, equal numbers	boxes: 16; gone: 0; marks: geometry 0.44, statistics 0.0, order 0.56, order, mean 0.38, information 0.38, information, mean 0.2; best: 0.562; nearest row: 0.51; plain sum: 0.875; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 8, geometry 8, statistics 4; tries: 300	computed on measured values
+c2	A length; 4, equal steps	boxes: 16; gone: 1; marks: geometry 0.44, statistics 0.0, order 0.56, order, mean 0.37, information 0.38, information, mean 0.23; best: 0.562; nearest row: 0.542; plain sum: 0.938; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 8, geometry 8, statistics 5; tries: 300	computed on measured values
+c2	A length; 5, equal numbers	boxes: 16; gone: 0; marks: geometry 0.31, statistics 0.0, order 0.38, order, mean 0.26, information 0.25, information, mean 0.14; best: 0.375; nearest row: 0.333; plain sum: 0.875; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 14, geometry 14, statistics 10; tries: 300	computed on measured values
+c2	A length; 5, equal steps	boxes: 16; gone: 1; marks: geometry 0.53, statistics 0.0, order 0.62, order, mean 0.39, information 0.47, information, mean 0.23; best: 0.625; nearest row: 0.49; plain sum: 0.812; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 7, geometry 7, statistics 2; tries: 300	computed on measured values
+c2	B angle; 3, equal numbers	boxes: 12; gone: 0; marks: geometry 0.54, statistics 0.0, order 0.32, order, mean 0.44, information 0.12, information, mean 0.25; best: 0.542; nearest row: 0.667; plain sum: 0.417; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 18, geometry 4, statistics 0; tries: 300	computed on measured values
+c2	B angle; 3, equal steps	boxes: 12; gone: 0; marks: geometry 0.46, statistics 0.0, order 0.46, order, mean 0.49, information 0.25, information, mean 0.27; best: 0.49; nearest row: 0.715; plain sum: 0.833; readings shuffled, as good, in 100: 14; all columns shuffled: 4; second readings asked: order 9, geometry 6, statistics 6; tries: 300	computed on measured values
+c2	B angle; 4, equal numbers	boxes: 12; gone: 0; marks: geometry 0.36, statistics 0.0, order 0.38, order, mean 0.38, information 0.21, information, mean 0.18; best: 0.378; nearest row: 0.562; plain sum: 0.583; readings shuffled, as good, in 100: 5; all columns shuffled: 2; second readings asked: order 15, geometry 10, statistics 8; tries: 300	computed on measured values
+c2	B angle; 4, equal steps	boxes: 12; gone: 1; marks: geometry 0.33, statistics 0.0, order 0.24, order, mean 0.35, information 0.17, information, mean 0.24; best: 0.347; nearest row: 0.646; plain sum: 0.583; readings shuffled, as good, in 100: 13; all columns shuffled: 2; second readings asked: order 21, geometry 10, statistics 3; tries: 300	computed on measured values
+c2	B angle; 5, equal numbers	boxes: 12; gone: 0; marks: geometry 0.29, statistics 0.0, order 0.16, order, mean 0.27, information 0.08, information, mean 0.12; best: 0.292; nearest row: 0.382; plain sum: 0.25; readings shuffled, as good, in 100: 6; all columns shuffled: 1; second readings asked: order 27, geometry 12, statistics 8; tries: 300	computed on measured values
+c2	B angle; 5, equal steps	boxes: 12; gone: 1; marks: geometry 0.33, statistics 0.0, order 0.24, order, mean 0.35, information 0.17, information, mean 0.24; best: 0.347; nearest row: 0.646; plain sum: 0.417; readings shuffled, as good, in 100: 13; all columns shuffled: 2; second readings asked: order 21, geometry 10, statistics 3; tries: 300	computed on measured values
+c2	C shaking; 3, equal numbers	boxes: 16; gone: 0; marks: geometry 0.41, statistics 0.0, order 0.5, order, mean 0.39, information 0.44, information, mean 0.23; best: 0.5; nearest row: 0.604; plain sum: 0.938; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 10, geometry 10, statistics 10; tries: 300	computed on measured values
+c2	C shaking; 3, equal steps	boxes: 16; gone: 0; marks: geometry 0.53, statistics 0.0, order 0.62, order, mean 0.45, information 0.34, information, mean 0.3; best: 0.625; nearest row: 0.667; plain sum: 0.875; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 7, geometry 7, statistics 5; tries: 300	computed on measured values
+c2	C shaking; 4, equal numbers	boxes: 16; gone: 0; marks: geometry 0.35, statistics 0.0, order 0.45, order, mean 0.32, information 0.34, information, mean 0.19; best: 0.448; nearest row: 0.505; plain sum: 0.812; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 14, geometry 14, statistics 7; tries: 300	computed on measured values
+c2	C shaking; 4, equal steps	boxes: 16; gone: 1; marks: geometry 0.34, statistics 0.0, order 0.43, order, mean 0.31, information 0.24, information, mean 0.24; best: 0.427; nearest row: 0.578; plain sum: 0.812; readings shuffled, as good, in 100: 1; all columns shuffled: 1; second readings asked: order 13, geometry 16, statistics 8; tries: 300	computed on measured values
+c2	C shaking; 5, equal numbers	boxes: 16; gone: 0; marks: geometry 0.28, statistics 0.0, order 0.33, order, mean 0.24, information 0.22, information, mean 0.13; best: 0.333; nearest row: 0.391; plain sum: 0.688; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 19, geometry 19, statistics 9; tries: 300	computed on measured values
+c2	C shaking; 5, equal steps	boxes: 16; gone: 1; marks: geometry 0.31, statistics 0.0, order 0.38, order, mean 0.26, information 0.15, information, mean 0.17; best: 0.375; nearest row: 0.464; plain sum: 0.812; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 17, geometry 17, statistics 9; tries: 300	computed on measured values
+c2	D ridge; 3, equal numbers	boxes: 9; gone: 1; marks: geometry 0.13, statistics 0.0, order 0.2, order, mean 0.18, information 0.17, information, mean 0.12; best: 0.204; nearest row: 0.259; plain sum: 0.222; readings shuffled, as good, in 100: 57; all columns shuffled: 49; second readings asked: order 15, geometry 12, statistics 4; tries: 300	computed on measured values
+c2	D ridge; 3, equal steps	boxes: 9; gone: 2; marks: geometry 0.39, statistics 0.0, order 0.41, order, mean 0.36, information 0.11, information, mean 0.17; best: 0.407; nearest row: 0.556; plain sum: 0.333; readings shuffled, as good, in 100: 2; all columns shuffled: 2; second readings asked: order 10, geometry 5, statistics 3; tries: 300	computed on measured values
+c2	D ridge; 4, equal numbers	boxes: 9; gone: 1; marks: geometry 0.13, statistics 0.0, order 0.12, order, mean 0.12, information 0.0, information, mean 0.05; best: 0.13; nearest row: 0.0; plain sum: 0.111; readings shuffled, as good, in 100: 89; all columns shuffled: 75; second readings asked: order 24, geometry 12, statistics 8; tries: 300	computed on measured values
+c2	D ridge; 4, equal steps	boxes: 9; gone: 2; marks: geometry 0.17, statistics 0.0, order 0.19, order, mean 0.15, information 0.15, information, mean 0.09; best: 0.185; nearest row: 0.167; plain sum: 0.111; readings shuffled, as good, in 100: 37; all columns shuffled: 36; second readings asked: order 19, geometry 13, statistics 3; tries: 300	computed on measured values
+c2	D ridge; 5, equal numbers	boxes: 9; gone: 2; marks: geometry 0.09, statistics 0.0, order 0.1, order, mean 0.08, information 0.0, information, mean 0.02; best: 0.104; nearest row: 0.0; plain sum: 0.111; readings shuffled, as good, in 100: 44; all columns shuffled: 37; second readings asked: order 30, geometry 18, statistics 7; tries: 300	computed on measured values
+c2	D ridge; 5, equal steps	boxes: 9; gone: 2; marks: geometry 0.17, statistics 0.0, order 0.19, order, mean 0.16, information 0.11, information, mean 0.08; best: 0.185; nearest row: 0.148; plain sum: 0.111; readings shuffled, as good, in 100: 30; all columns shuffled: 28; second readings asked: order 19, geometry 13, statistics 5; tries: 300	computed on measured values
+c2	E length, two atoms; 3, equal numbers	boxes: 30; gone: 1; marks: geometry 0.45, statistics 0.33, order 0.57, order, mean 0.44, information 0.37, information, mean 0.31; best: 0.567; nearest row: 0.633; plain sum: 0.882; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 14, geometry 18, statistics 14; tries: 300	computed on measured values
+c2	E length, two atoms; 3, equal steps	boxes: 29; gone: 1; marks: geometry 0.57, statistics 0.4, order 0.62, order, mean 0.46, information 0.41, information, mean 0.33; best: 0.621; nearest row: 0.724; plain sum: 0.912; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 12, geometry 12, statistics 12; tries: 300	computed on measured values
+c2	E length, two atoms; 4, equal numbers	boxes: 29; gone: 1; marks: geometry 0.31, statistics 0.28, order 0.5, order, mean 0.35, information 0.33, information, mean 0.24; best: 0.5; nearest row: 0.557; plain sum: 0.941; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 24, geometry 35, statistics 24; tries: 300	computed on measured values
+c2	E length, two atoms; 4, equal steps	boxes: 29; gone: 1; marks: geometry 0.38, statistics 0.26, order 0.48, order, mean 0.35, information 0.36, information, mean 0.24; best: 0.483; nearest row: 0.555; plain sum: 0.971; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 20, geometry 27, statistics 20; tries: 300	computed on measured values
+c2	E length, two atoms; 5, equal numbers	boxes: 30; gone: 1; marks: geometry 0.3, statistics 0.18, order 0.4, order, mean 0.28, information 0.24, information, mean 0.19; best: 0.397; nearest row: 0.445; plain sum: 0.706; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 34, geometry 38, statistics 30; tries: 300	computed on measured values
+c2	E length, two atoms; 5, equal steps	boxes: 32; gone: 1; marks: geometry 0.32, statistics 0.21, order 0.33, order, mean 0.27, information 0.25, information, mean 0.18; best: 0.333; nearest row: 0.403; plain sum: 0.794; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 29, geometry 29, statistics 28; tries: 300	computed on measured values
+c2	F shaking, two atoms; 3, equal numbers	boxes: 29; gone: 1; marks: geometry 0.48, statistics 0.26, order 0.52, order, mean 0.42, information 0.45, information, mean 0.3; best: 0.517; nearest row: 0.666; plain sum: 0.853; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 18, geometry 18, statistics 18; tries: 300	computed on measured values
+c2	F shaking, two atoms; 3, equal steps	boxes: 29; gone: 1; marks: geometry 0.47, statistics 0.43, order 0.62, order, mean 0.5, information 0.52, information, mean 0.42; best: 0.621; nearest row: 0.834; plain sum: 0.912; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 12, geometry 19, statistics 9; tries: 300	computed on measured values
+c2	F shaking, two atoms; 4, equal numbers	boxes: 29; gone: 1; marks: geometry 0.38, statistics 0.25, order 0.54, order, mean 0.38, information 0.4, information, mean 0.24; best: 0.54; nearest row: 0.619; plain sum: 0.794; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 23, geometry 34, statistics 23; tries: 300	computed on measured values
+c2	F shaking, two atoms; 4, equal steps	boxes: 31; gone: 1; marks: geometry 0.39, statistics 0.38, order 0.54, order, mean 0.4, information 0.45, information, mean 0.36; best: 0.538; nearest row: 0.706; plain sum: 0.853; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 21, geometry 28, statistics 11; tries: 300	computed on measured values
+c2	F shaking, two atoms; 5, equal numbers	boxes: 29; gone: 1; marks: geometry 0.32, statistics 0.14, order 0.39, order, mean 0.3, information 0.25, information, mean 0.18; best: 0.391; nearest row: 0.483; plain sum: 0.824; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 41, geometry 45, statistics 33; tries: 300	computed on measured values
+c2	F shaking, two atoms; 5, equal steps	boxes: 29; gone: 2; marks: geometry 0.26, statistics 0.4, order 0.52, order, mean 0.38, information 0.41, information, mean 0.34; best: 0.517; nearest row: 0.7; plain sum: 0.765; readings shuffled, as good, in 100: 0; all columns shuffled: 0; second readings asked: order 25, geometry 47, statistics 11; tries: 300	computed on measured values
+c2	H three in one; 3, equal numbers	boxes: 44; gone: 0; marks: geometry 0.33, statistics 0.32, order 0.33, order, mean 0.33, information 0.38, information, mean 0.31; best: 0.379; nearest row: 0.509; plain sum: None; readings shuffled, as good, in 100: 5; all columns shuffled: 1; second readings asked: order 88, geometry 88, statistics 88; tries: 300	computed on measured values
+c2	H three in one; 3, equal steps	boxes: 44; gone: 0; marks: geometry 0.33, statistics 0.39, order 0.33, order, mean 0.33, information 0.35, information, mean 0.34; best: 0.386; nearest row: 0.519; plain sum: None; readings shuffled, as good, in 100: 23; all columns shuffled: 0; second readings asked: order 88, geometry 88, statistics 68; tries: 300	computed on measured values
+c2	H three in one; 4, equal numbers	boxes: 44; gone: 0; marks: geometry 0.27, statistics 0.34, order 0.25, order, mean 0.26, information 0.33, information, mean 0.25; best: 0.339; nearest row: 0.401; plain sum: None; readings shuffled, as good, in 100: 1; all columns shuffled: 0; second readings asked: order 132, geometry 120, statistics 82; tries: 300	computed on measured values
+c2	H three in one; 4, equal steps	boxes: 44; gone: 0; marks: geometry 0.25, statistics 0.28, order 0.25, order, mean 0.25, information 0.27, information, mean 0.27; best: 0.284; nearest row: 0.43; plain sum: None; readings shuffled, as good, in 100: 34; all columns shuffled: 5; second readings asked: order 132, geometry 132, statistics 95; tries: 300	computed on measured values
+c2	H three in one; 5, equal numbers	boxes: 44; gone: 0; marks: geometry 0.2, statistics 0.19, order 0.19, order, mean 0.2, information 0.21, information, mean 0.18; best: 0.208; nearest row: 0.313; plain sum: None; readings shuffled, as good, in 100: 40; all columns shuffled: 19; second readings asked: order 176, geometry 164, statistics 137; tries: 300	computed on measured values
+c2	H three in one; 5, equal steps	boxes: 44; gone: 0; marks: geometry 0.2, statistics 0.26, order 0.2, order, mean 0.2, information 0.28, information, mean 0.23; best: 0.277; nearest row: 0.368; plain sum: None; readings shuffled, as good, in 100: 8; all columns shuffled: 1; second readings asked: order 176, geometry 176, statistics 113; tries: 300	computed on measured values

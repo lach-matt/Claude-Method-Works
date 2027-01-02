@@ -1,0 +1,586 @@
+position	README	amount	own units (own atom widths; own atom energies; degrees; pure)	by the metre on the spot, or joule	unit	the rule: times ours	turned back into ours (angstrom, eV)	ours, same sums	left over, a share	two ways part by, a share	method
+1.1	H2	H-H, at rest	1.40518	7.4359e-11	m	1	0.743589	0.743589	0.00e+00	see home	coupled clusters with threes
+1.1	H2	H-H, mean, as it shakes	1.44981	7.6721e-11	m	1	0.767208	0.767208	0.00e+00	see home	coupled clusters with threes
+1.1	H2	quickest shaking, smooth	0.0200434	8.7384e-20	J	1	0.545409	0.545409	0.00e+00	see home	B3LYP
+1.1	H2	one join, from the bottom	0.173971	7.5847e-19	J	1	4.73399	4.73399	0.00e+00	see home	coupled clusters with threes
+1.1	H2	one join, as it has to be broken	0.16405	7.1521e-19	J	1	4.46402	4.46402	0.00e+00	see home	coupled clusters with threes
+1.1	H2	quickest shaking over one join	0.122179	0.12218	-	1	0.122179	0.122179	0.00e+00	see home	B3LYP
+1.1	H2O	O-H, at rest	1.8137	9.5977e-11	m	1	0.959769	0.959769	0.00e+00	see home	coupled clusters with threes
+1.1	H2O	angle H-O-H, at rest	103.538	103.54	degrees	1	103.538	103.538	0.00e+00	see home	coupled clusters with threes
+1.1	H2O	quickest shaking, smooth	0.017811	7.7651e-20	J	1	0.484662	0.484662	0.00e+00	see home	B3LYP
+1.1	H2O	slowest shaking, smooth	0.00744228	3.2446e-20	J	1	0.202515	0.202515	0.00e+00	see home	B3LYP
+1.1	H2O	one join, from the bottom	0.194393	8.475e-19	J	1	5.2897	5.2897	0.00e+00	see home	coupled clusters with threes
+1.1	H2O	one join, as it has to be broken	0.18167	7.9203e-19	J	1	4.94349	4.94349	0.00e+00	see home	coupled clusters with threes
+1.1	H2O	quickest shaking over one join	0.0980405	0.098041	-	1	0.0980405	0.0980405	0.00e+00	see home	B3LYP
+1.1	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	see home	B3LYP
+1.1	NH3	N-H, at rest	1.91697	1.0144e-10	m	1	1.01442	1.01442	0.00e+00	see home	coupled clusters with threes
+1.1	NH3	angle H-N-H, at rest	105.61	105.61	degrees	1	105.61	105.61	0.00e+00	see home	coupled clusters with threes
+1.1	NH3	quickest shaking, smooth	0.0163532	7.1296e-20	J	1	0.444992	0.444992	0.00e+00	see home	B3LYP
+1.1	NH3	slowest shaking, smooth	0.00472362	2.0594e-20	J	1	0.128536	0.128536	0.00e+00	see home	B3LYP
+1.1	NH3	one join, from the bottom	0.179553	7.8281e-19	J	1	4.8859	4.8859	0.00e+00	see home	coupled clusters with threes
+1.1	NH3	one join, as it has to be broken	0.164435	7.169e-19	J	1	4.47451	4.47451	0.00e+00	see home	coupled clusters with threes
+1.1	NH3	quickest shaking over one join	0.0994505	0.09945	-	1	0.0994505	0.0994505	0.00e+00	see home	B3LYP
+1.1	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	see home	B3LYP
+1.1	CH4	C-H, at rest	2.05831	1.0892e-10	m	1	1.08921	1.08921	0.00e+00	see home	coupled clusters with threes
+1.1	CH4	quickest shaking, smooth	0.0142741	6.2232e-20	J	1	0.388419	0.388419	0.00e+00	see home	B3LYP
+1.1	CH4	slowest shaking, smooth	0.00611392	2.6655e-20	J	1	0.166368	0.166368	0.00e+00	see home	B3LYP
+1.1	CH4	one join, from the bottom	0.177269	7.7285e-19	J	1	4.82373	4.82373	0.00e+00	see home	coupled clusters with threes
+1.1	CH4	one join, as it has to be broken	0.162453	7.0825e-19	J	1	4.42058	4.42058	0.00e+00	see home	coupled clusters with threes
+1.1	CH4	quickest shaking over one join	0.0878662	0.087866	-	1	0.0878662	0.0878662	0.00e+00	see home	B3LYP
+1.1	H2O2	O-O, at rest	2.7567	1.4588e-10	m	1	1.45878	1.45878	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	O-H, at rest	1.82223	9.6428e-11	m	1	0.964281	0.964281	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	angle O-O-H, at rest	99.4818	99.482	degrees	1	99.4818	99.4818	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	twist, at rest	114.47	114.47	degrees	1	114.47	114.47	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	quickest shaking, smooth	0.0171737	7.4873e-20	J	1	0.467321	0.467321	0.00e+00	see home	B3LYP
+1.1	H2O2	slowest shaking, smooth	0.00167489	7.3021e-21	J	1	0.0455762	0.0455762	0.00e+00	see home	B3LYP
+1.1	H2O2	one join, from the bottom	0.0828609	3.6125e-19	J	1	2.25476	2.25476	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	one join, as it has to be broken	0.0735444	3.2063e-19	J	1	2.00125	2.00125	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	quickest shaking over one join	0.233515	0.23351	-	1	0.233515	0.233515	0.00e+00	see home	B3LYP
+1.1	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	see home	B3LYP
+1.1	H2S	S-H, at rest	2.53421	1.341e-10	m	1	1.34105	1.34105	0.00e+00	see home	coupled clusters with threes
+1.1	H2S	angle H-S-H, at rest	92.2265	92.227	degrees	1	92.2265	92.2265	0.00e+00	see home	coupled clusters with threes
+1.1	H2S	quickest shaking, smooth	0.0122878	5.3572e-20	J	1	0.334367	0.334367	0.00e+00	see home	B3LYP
+1.1	H2S	slowest shaking, smooth	0.00553077	2.4113e-20	J	1	0.1505	0.1505	0.00e+00	see home	B3LYP
+1.1	H2S	one join, from the bottom	0.148126	6.4579e-19	J	1	4.03071	4.03071	0.00e+00	see home	coupled clusters with threes
+1.1	H2S	one join, as it has to be broken	0.139258	6.0713e-19	J	1	3.7894	3.7894	0.00e+00	see home	coupled clusters with threes
+1.1	H2S	quickest shaking over one join	0.0882375	0.088238	-	1	0.0882375	0.0882375	0.00e+00	see home	B3LYP
+1.1	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	see home	B3LYP
+1.1	H2	first step	0.0189447	8.2594e-20	J	1	0.515513	0.515513	0.00e+00	see home	coupled clusters with threes
+1.1	H2	first step over one join	0.115482	0.11548	-	1	0.115482	0.115482	0.00e+00	see home	coupled clusters with threes
+1.1	HI	H-I, at rest	3.04204	1.6098e-10	m	1	1.60978	1.60978	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	HI	H-I, mean, as it shakes	3.07343	1.6264e-10	m	1	1.62639	1.62639	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	HI	quickest shaking, smooth	0.0106635	4.649e-20	J	1	0.290168	0.290168	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	HI	one join, from the bottom	0.119372	5.2043e-19	J	1	3.24827	3.24827	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	HI	one join, as it has to be broken	0.11404	4.9719e-19	J	1	3.10319	3.10319	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	HI	quickest shaking over one join	0.0935064	0.093506	-	1	0.0935064	0.0935064	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	I2	I-I, at rest	5.02108	2.657e-10	m	1	2.65704	2.65704	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	I2	I-I, mean, as it shakes	5.02551	2.6594e-10	m	1	2.65938	2.65938	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	I2	quickest shaking, smooth	0.0010365	4.5189e-21	J	1	0.0282046	0.0282046	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	I2	one join, from the bottom	0.0667425	2.9098e-19	J	1	1.81616	1.81616	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	I2	one join, as it has to be broken	0.0662242	2.8872e-19	J	1	1.80205	1.80205	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	I2	quickest shaking over one join	0.0156514	0.015651	-	1	0.0156514	0.0156514	0.00e+00	see home	PBE0, all electrons, light by two components
+1.1	NH3	ridge	0.00882315	3.8467e-20	J	1	0.24009	0.24009	0.00e+00	see home	coupled clusters with threes
+1.1	NH3	hop, inside out	5.36952e-06	2.341e-23	J	1	0.000146112	0.000146112	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	ridge, far side	0.00166958	7.2789e-21	J	1	0.0454316	0.0454316	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	ridge, over nought	0.0118066	5.1474e-20	J	1	0.321274	0.321274	0.00e+00	see home	coupled clusters with threes
+1.1	H2O2	hop, one twist to the other	6.41055e-05	6.4106e-05	degrees	1	6.41055e-05	6.41055e-05	0.00e+00	see home	coupled clusters with threes
+c(n)	H2	H-H, at rest	1.40518	7.4359e-11	m	1	0.743589	0.743589	0.00e+00	exact	coupled clusters with threes
+c(n)	H2	H-H, mean, as it shakes	1.44981	7.6721e-11	m	1	0.767208	0.767208	0.00e+00	exact	coupled clusters with threes
+c(n)	H2	quickest shaking, smooth	0.0200434	8.7384e-20	J	1	0.545409	0.545409	0.00e+00	exact	B3LYP
+c(n)	H2	one join, from the bottom	0.173971	7.5847e-19	J	1	4.73399	4.73399	0.00e+00	exact	coupled clusters with threes
+c(n)	H2	one join, as it has to be broken	0.16405	7.1521e-19	J	1	4.46402	4.46402	0.00e+00	exact	coupled clusters with threes
+c(n)	H2	quickest shaking over one join	0.122179	0.12218	-	1	0.122179	0.122179	0.00e+00	exact	B3LYP
+c(n)	H2O	O-H, at rest	1.8137	9.5977e-11	m	1	0.959769	0.959769	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O	angle H-O-H, at rest	103.538	103.54	degrees	1	103.538	103.538	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O	quickest shaking, smooth	0.017811	7.7651e-20	J	1	0.484662	0.484662	0.00e+00	exact	B3LYP
+c(n)	H2O	slowest shaking, smooth	0.00744228	3.2446e-20	J	1	0.202515	0.202515	0.00e+00	exact	B3LYP
+c(n)	H2O	one join, from the bottom	0.194393	8.475e-19	J	1	5.2897	5.2897	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O	one join, as it has to be broken	0.18167	7.9203e-19	J	1	4.94349	4.94349	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O	quickest shaking over one join	0.0980405	0.098041	-	1	0.0980405	0.0980405	0.00e+00	exact	B3LYP
+c(n)	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	exact	B3LYP
+c(n)	NH3	N-H, at rest	1.91697	1.0144e-10	m	1	1.01442	1.01442	0.00e+00	exact	coupled clusters with threes
+c(n)	NH3	angle H-N-H, at rest	105.61	105.61	degrees	1	105.61	105.61	0.00e+00	exact	coupled clusters with threes
+c(n)	NH3	quickest shaking, smooth	0.0163532	7.1296e-20	J	1	0.444992	0.444992	0.00e+00	exact	B3LYP
+c(n)	NH3	slowest shaking, smooth	0.00472362	2.0594e-20	J	1	0.128536	0.128536	0.00e+00	exact	B3LYP
+c(n)	NH3	one join, from the bottom	0.179553	7.8281e-19	J	1	4.8859	4.8859	0.00e+00	exact	coupled clusters with threes
+c(n)	NH3	one join, as it has to be broken	0.164435	7.169e-19	J	1	4.47451	4.47451	0.00e+00	exact	coupled clusters with threes
+c(n)	NH3	quickest shaking over one join	0.0994505	0.09945	-	1	0.0994505	0.0994505	0.00e+00	exact	B3LYP
+c(n)	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	exact	B3LYP
+c(n)	CH4	C-H, at rest	2.05831	1.0892e-10	m	1	1.08921	1.08921	0.00e+00	exact	coupled clusters with threes
+c(n)	CH4	quickest shaking, smooth	0.0142741	6.2232e-20	J	1	0.388419	0.388419	0.00e+00	exact	B3LYP
+c(n)	CH4	slowest shaking, smooth	0.00611392	2.6655e-20	J	1	0.166368	0.166368	0.00e+00	exact	B3LYP
+c(n)	CH4	one join, from the bottom	0.177269	7.7285e-19	J	1	4.82373	4.82373	0.00e+00	exact	coupled clusters with threes
+c(n)	CH4	one join, as it has to be broken	0.162453	7.0825e-19	J	1	4.42058	4.42058	0.00e+00	exact	coupled clusters with threes
+c(n)	CH4	quickest shaking over one join	0.0878662	0.087866	-	1	0.0878662	0.0878662	0.00e+00	exact	B3LYP
+c(n)	H2O2	O-O, at rest	2.7567	1.4588e-10	m	1	1.45878	1.45878	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	O-H, at rest	1.82223	9.6428e-11	m	1	0.964281	0.964281	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	angle O-O-H, at rest	99.4818	99.482	degrees	1	99.4818	99.4818	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	twist, at rest	114.47	114.47	degrees	1	114.47	114.47	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	quickest shaking, smooth	0.0171737	7.4873e-20	J	1	0.467321	0.467321	0.00e+00	exact	B3LYP
+c(n)	H2O2	slowest shaking, smooth	0.00167489	7.3021e-21	J	1	0.0455762	0.0455762	0.00e+00	exact	B3LYP
+c(n)	H2O2	one join, from the bottom	0.0828609	3.6125e-19	J	1	2.25476	2.25476	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	one join, as it has to be broken	0.0735444	3.2063e-19	J	1	2.00125	2.00125	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	quickest shaking over one join	0.233515	0.23351	-	1	0.233515	0.233515	0.00e+00	exact	B3LYP
+c(n)	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	exact	B3LYP
+c(n)	H2S	S-H, at rest	2.53421	1.341e-10	m	1	1.34105	1.34105	0.00e+00	exact	coupled clusters with threes
+c(n)	H2S	angle H-S-H, at rest	92.2265	92.227	degrees	1	92.2265	92.2265	0.00e+00	exact	coupled clusters with threes
+c(n)	H2S	quickest shaking, smooth	0.0122878	5.3572e-20	J	1	0.334367	0.334367	0.00e+00	exact	B3LYP
+c(n)	H2S	slowest shaking, smooth	0.00553077	2.4113e-20	J	1	0.1505	0.1505	0.00e+00	exact	B3LYP
+c(n)	H2S	one join, from the bottom	0.148126	6.4579e-19	J	1	4.03071	4.03071	0.00e+00	exact	coupled clusters with threes
+c(n)	H2S	one join, as it has to be broken	0.139258	6.0713e-19	J	1	3.7894	3.7894	0.00e+00	exact	coupled clusters with threes
+c(n)	H2S	quickest shaking over one join	0.0882375	0.088238	-	1	0.0882375	0.0882375	0.00e+00	exact	B3LYP
+c(n)	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	exact	B3LYP
+c(n)	H2	first step	0.0189447	8.2594e-20	J	1	0.515513	0.515513	0.00e+00	exact	coupled clusters with threes
+c(n)	H2	first step over one join	0.115482	0.11548	-	1	0.115482	0.115482	0.00e+00	exact	coupled clusters with threes
+c(n)	HI	H-I, at rest	3.04204	1.6098e-10	m	1	1.60978	1.60978	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	HI	H-I, mean, as it shakes	3.07343	1.6264e-10	m	1	1.62639	1.62639	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	HI	quickest shaking, smooth	0.0106635	4.649e-20	J	1	0.290168	0.290168	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	HI	one join, from the bottom	0.119372	5.2043e-19	J	1	3.24827	3.24827	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	HI	one join, as it has to be broken	0.11404	4.9719e-19	J	1	3.10319	3.10319	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	HI	quickest shaking over one join	0.0935064	0.093506	-	1	0.0935064	0.0935064	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	I2	I-I, at rest	5.02108	2.657e-10	m	1	2.65704	2.65704	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	I2	I-I, mean, as it shakes	5.02551	2.6594e-10	m	1	2.65938	2.65938	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	I2	quickest shaking, smooth	0.0010365	4.5189e-21	J	1	0.0282046	0.0282046	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	I2	one join, from the bottom	0.0667425	2.9098e-19	J	1	1.81616	1.81616	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	I2	one join, as it has to be broken	0.0662242	2.8872e-19	J	1	1.80205	1.80205	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	I2	quickest shaking over one join	0.0156514	0.015651	-	1	0.0156514	0.0156514	0.00e+00	exact	PBE0, all electrons, light by two components
+c(n)	NH3	ridge	0.00882315	3.8467e-20	J	1	0.24009	0.24009	0.00e+00	exact	coupled clusters with threes
+c(n)	NH3	hop, inside out	5.36952e-06	2.341e-23	J	1	0.000146112	0.000146112	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	ridge, far side	0.00166958	7.2789e-21	J	1	0.0454316	0.0454316	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	ridge, over nought	0.0118066	5.1474e-20	J	1	0.321274	0.321274	0.00e+00	exact	coupled clusters with threes
+c(n)	H2O2	hop, one twist to the other	6.41055e-05	6.4106e-05	degrees	1	6.41055e-05	6.41055e-05	0.00e+00	exact	coupled clusters with threes
+2.3	H2	H-H, at rest	1.40518	1.0623e-14	m	0.00014286	0.743589	0.743589	0.00e+00	exact	coupled clusters with threes
+2.3	H2	H-H, mean, as it shakes	1.44981	1.096e-14	m	0.00014286	0.767208	0.767208	0.00e+00	exact	coupled clusters with threes
+2.3	H2	quickest shaking, smooth	0.0200434	6.1169e-16	J	7000	0.545409	0.545409	0.00e+00	exact	B3LYP
+2.3	H2	one join, from the bottom	0.173971	5.3093e-15	J	7000	4.73399	4.73399	0.00e+00	exact	coupled clusters with threes
+2.3	H2	one join, as it has to be broken	0.16405	5.0065e-15	J	7000	4.46402	4.46402	0.00e+00	exact	coupled clusters with threes
+2.3	H2	quickest shaking over one join	0.122179	0.12218	-	1	0.122179	0.122179	0.00e+00	exact	B3LYP
+2.3	H2O	O-H, at rest	1.8137	1.3711e-14	m	0.00014286	0.959769	0.959769	0.00e+00	exact	coupled clusters with threes
+2.3	H2O	angle H-O-H, at rest	103.538	103.54	degrees	1	103.538	103.538	0.00e+00	exact	coupled clusters with threes
+2.3	H2O	quickest shaking, smooth	0.017811	5.4356e-16	J	7000	0.484662	0.484662	0.00e+00	exact	B3LYP
+2.3	H2O	slowest shaking, smooth	0.00744228	2.2713e-16	J	7000	0.202515	0.202515	0.00e+00	exact	B3LYP
+2.3	H2O	one join, from the bottom	0.194393	5.9325e-15	J	7000	5.2897	5.2897	0.00e+00	exact	coupled clusters with threes
+2.3	H2O	one join, as it has to be broken	0.18167	5.5442e-15	J	7000	4.94349	4.94349	0.00e+00	exact	coupled clusters with threes
+2.3	H2O	quickest shaking over one join	0.0980405	0.098041	-	1	0.0980405	0.0980405	0.00e+00	exact	B3LYP
+2.3	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	exact	B3LYP
+2.3	NH3	N-H, at rest	1.91697	1.4492e-14	m	0.00014286	1.01442	1.01442	0.00e+00	exact	coupled clusters with threes
+2.3	NH3	angle H-N-H, at rest	105.61	105.61	degrees	1	105.61	105.61	0.00e+00	exact	coupled clusters with threes
+2.3	NH3	quickest shaking, smooth	0.0163532	4.9907e-16	J	7000	0.444992	0.444992	0.00e+00	exact	B3LYP
+2.3	NH3	slowest shaking, smooth	0.00472362	1.4416e-16	J	7000	0.128536	0.128536	0.00e+00	exact	B3LYP
+2.3	NH3	one join, from the bottom	0.179553	5.4796e-15	J	7000	4.8859	4.8859	0.00e+00	exact	coupled clusters with threes
+2.3	NH3	one join, as it has to be broken	0.164435	5.0183e-15	J	7000	4.47451	4.47451	0.00e+00	exact	coupled clusters with threes
+2.3	NH3	quickest shaking over one join	0.0994505	0.09945	-	1	0.0994505	0.0994505	0.00e+00	exact	B3LYP
+2.3	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	exact	B3LYP
+2.3	CH4	C-H, at rest	2.05831	1.556e-14	m	0.00014286	1.08921	1.08921	0.00e+00	exact	coupled clusters with threes
+2.3	CH4	quickest shaking, smooth	0.0142741	4.3562e-16	J	7000	0.388419	0.388419	0.00e+00	exact	B3LYP
+2.3	CH4	slowest shaking, smooth	0.00611392	1.8659e-16	J	7000	0.166368	0.166368	0.00e+00	exact	B3LYP
+2.3	CH4	one join, from the bottom	0.177269	5.4099e-15	J	7000	4.82373	4.82373	0.00e+00	exact	coupled clusters with threes
+2.3	CH4	one join, as it has to be broken	0.162453	4.9578e-15	J	7000	4.42058	4.42058	0.00e+00	exact	coupled clusters with threes
+2.3	CH4	quickest shaking over one join	0.0878662	0.087866	-	1	0.0878662	0.0878662	0.00e+00	exact	B3LYP
+2.3	H2O2	O-O, at rest	2.7567	2.084e-14	m	0.00014286	1.45878	1.45878	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	O-H, at rest	1.82223	1.3775e-14	m	0.00014286	0.964281	0.964281	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	angle O-O-H, at rest	99.4818	99.482	degrees	1	99.4818	99.4818	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	twist, at rest	114.47	114.47	degrees	1	114.47	114.47	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	quickest shaking, smooth	0.0171737	5.2411e-16	J	7000	0.467321	0.467321	0.00e+00	exact	B3LYP
+2.3	H2O2	slowest shaking, smooth	0.00167489	5.1115e-17	J	7000	0.0455762	0.0455762	0.00e+00	exact	B3LYP
+2.3	H2O2	one join, from the bottom	0.0828609	2.5288e-15	J	7000	2.25476	2.25476	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	one join, as it has to be broken	0.0735444	2.2444e-15	J	7000	2.00125	2.00125	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	quickest shaking over one join	0.233515	0.23351	-	1	0.233515	0.233515	0.00e+00	exact	B3LYP
+2.3	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	exact	B3LYP
+2.3	H2S	S-H, at rest	2.53421	1.9158e-14	m	0.00014286	1.34105	1.34105	0.00e+00	exact	coupled clusters with threes
+2.3	H2S	angle H-S-H, at rest	92.2265	92.227	degrees	1	92.2265	92.2265	0.00e+00	exact	coupled clusters with threes
+2.3	H2S	quickest shaking, smooth	0.0122878	3.75e-16	J	7000	0.334367	0.334367	0.00e+00	exact	B3LYP
+2.3	H2S	slowest shaking, smooth	0.00553077	1.6879e-16	J	7000	0.1505	0.1505	0.00e+00	exact	B3LYP
+2.3	H2S	one join, from the bottom	0.148126	4.5205e-15	J	7000	4.03071	4.03071	0.00e+00	exact	coupled clusters with threes
+2.3	H2S	one join, as it has to be broken	0.139258	4.2499e-15	J	7000	3.7894	3.7894	0.00e+00	exact	coupled clusters with threes
+2.3	H2S	quickest shaking over one join	0.0882375	0.088238	-	1	0.0882375	0.0882375	0.00e+00	exact	B3LYP
+2.3	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	exact	B3LYP
+2.3	H2	first step	0.0189447	5.7816e-16	J	7000	0.515513	0.515513	0.00e+00	exact	coupled clusters with threes
+2.3	H2	first step over one join	0.115482	0.11548	-	1	0.115482	0.115482	0.00e+00	exact	coupled clusters with threes
+2.3	HI	H-I, at rest	3.04204	2.2997e-14	m	0.00014286	1.60978	1.60978	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	HI	H-I, mean, as it shakes	3.07343	2.3234e-14	m	0.00014286	1.62639	1.62639	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	HI	quickest shaking, smooth	0.0106635	3.2543e-16	J	7000	0.290168	0.290168	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	HI	one join, from the bottom	0.119372	3.643e-15	J	7000	3.24827	3.24827	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	HI	one join, as it has to be broken	0.11404	3.4803e-15	J	7000	3.10319	3.10319	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	HI	quickest shaking over one join	0.0935064	0.093506	-	1	0.0935064	0.0935064	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	I2	I-I, at rest	5.02108	3.7958e-14	m	0.00014286	2.65704	2.65704	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	I2	I-I, mean, as it shakes	5.02551	3.7991e-14	m	0.00014286	2.65938	2.65938	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	I2	quickest shaking, smooth	0.0010365	3.1632e-17	J	7000	0.0282046	0.0282046	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	I2	one join, from the bottom	0.0667425	2.0369e-15	J	7000	1.81616	1.81616	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	I2	one join, as it has to be broken	0.0662242	2.021e-15	J	7000	1.80205	1.80205	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	I2	quickest shaking over one join	0.0156514	0.015651	-	1	0.0156514	0.0156514	0.00e+00	exact	PBE0, all electrons, light by two components
+2.3	NH3	ridge	0.00882315	2.6927e-16	J	7000	0.24009	0.24009	0.00e+00	exact	coupled clusters with threes
+2.3	NH3	hop, inside out	5.36952e-06	1.6387e-19	J	7000	0.000146112	0.000146112	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	ridge, far side	0.00166958	5.0953e-17	J	7000	0.0454316	0.0454316	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	ridge, over nought	0.0118066	3.6032e-16	J	7000	0.321274	0.321274	0.00e+00	exact	coupled clusters with threes
+2.3	H2O2	hop, one twist to the other	6.41055e-05	6.4106e-05	degrees	1	6.41055e-05	6.41055e-05	0.00e+00	exact	coupled clusters with threes
+1.2	H2	H-H, at rest	1.40518	1.4872e-07	m	2000	0.743589	0.743589	0.00e+00	exact	coupled clusters with threes
+1.2	H2	H-H, mean, as it shakes	1.44981	1.5344e-07	m	2000	0.767208	0.767208	0.00e+00	exact	coupled clusters with threes
+1.2	H2	quickest shaking, smooth	0.0200434	4.3692e-23	J	0.0005	0.545409	0.545409	0.00e+00	exact	B3LYP
+1.2	H2	one join, from the bottom	0.173971	3.7923e-22	J	0.0005	4.73399	4.73399	0.00e+00	exact	coupled clusters with threes
+1.2	H2	one join, as it has to be broken	0.16405	3.5761e-22	J	0.0005	4.46402	4.46402	0.00e+00	exact	coupled clusters with threes
+1.2	H2	quickest shaking over one join	0.122179	0.12218	-	1	0.122179	0.122179	0.00e+00	exact	B3LYP
+1.2	H2O	O-H, at rest	1.8137	1.9195e-07	m	2000	0.959769	0.959769	0.00e+00	exact	coupled clusters with threes
+1.2	H2O	angle H-O-H, at rest	103.538	103.54	degrees	1	103.538	103.538	0.00e+00	exact	coupled clusters with threes
+1.2	H2O	quickest shaking, smooth	0.017811	3.8826e-23	J	0.0005	0.484662	0.484662	0.00e+00	exact	B3LYP
+1.2	H2O	slowest shaking, smooth	0.00744228	1.6223e-23	J	0.0005	0.202515	0.202515	0.00e+00	exact	B3LYP
+1.2	H2O	one join, from the bottom	0.194393	4.2375e-22	J	0.0005	5.2897	5.2897	0.00e+00	exact	coupled clusters with threes
+1.2	H2O	one join, as it has to be broken	0.18167	3.9602e-22	J	0.0005	4.94349	4.94349	0.00e+00	exact	coupled clusters with threes
+1.2	H2O	quickest shaking over one join	0.0980405	0.098041	-	1	0.0980405	0.0980405	0.00e+00	exact	B3LYP
+1.2	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	exact	B3LYP
+1.2	NH3	N-H, at rest	1.91697	2.0288e-07	m	2000	1.01442	1.01442	0.00e+00	exact	coupled clusters with threes
+1.2	NH3	angle H-N-H, at rest	105.61	105.61	degrees	1	105.61	105.61	0.00e+00	exact	coupled clusters with threes
+1.2	NH3	quickest shaking, smooth	0.0163532	3.5648e-23	J	0.0005	0.444992	0.444992	0.00e+00	exact	B3LYP
+1.2	NH3	slowest shaking, smooth	0.00472362	1.0297e-23	J	0.0005	0.128536	0.128536	0.00e+00	exact	B3LYP
+1.2	NH3	one join, from the bottom	0.179553	3.914e-22	J	0.0005	4.8859	4.8859	0.00e+00	exact	coupled clusters with threes
+1.2	NH3	one join, as it has to be broken	0.164435	3.5845e-22	J	0.0005	4.47451	4.47451	0.00e+00	exact	coupled clusters with threes
+1.2	NH3	quickest shaking over one join	0.0994505	0.09945	-	1	0.0994505	0.0994505	0.00e+00	exact	B3LYP
+1.2	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	exact	B3LYP
+1.2	CH4	C-H, at rest	2.05831	2.1784e-07	m	2000	1.08921	1.08921	0.00e+00	exact	coupled clusters with threes
+1.2	CH4	quickest shaking, smooth	0.0142741	3.1116e-23	J	0.0005	0.388419	0.388419	0.00e+00	exact	B3LYP
+1.2	CH4	slowest shaking, smooth	0.00611392	1.3328e-23	J	0.0005	0.166368	0.166368	0.00e+00	exact	B3LYP
+1.2	CH4	one join, from the bottom	0.177269	3.8642e-22	J	0.0005	4.82373	4.82373	0.00e+00	exact	coupled clusters with threes
+1.2	CH4	one join, as it has to be broken	0.162453	3.5413e-22	J	0.0005	4.42058	4.42058	0.00e+00	exact	coupled clusters with threes
+1.2	CH4	quickest shaking over one join	0.0878662	0.087866	-	1	0.0878662	0.0878662	0.00e+00	exact	B3LYP
+1.2	H2O2	O-O, at rest	2.7567	2.9176e-07	m	2000	1.45878	1.45878	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	O-H, at rest	1.82223	1.9286e-07	m	2000	0.964281	0.964281	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	angle O-O-H, at rest	99.4818	99.482	degrees	1	99.4818	99.4818	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	twist, at rest	114.47	114.47	degrees	1	114.47	114.47	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	quickest shaking, smooth	0.0171737	3.7437e-23	J	0.0005	0.467321	0.467321	0.00e+00	exact	B3LYP
+1.2	H2O2	slowest shaking, smooth	0.00167489	3.6511e-24	J	0.0005	0.0455762	0.0455762	0.00e+00	exact	B3LYP
+1.2	H2O2	one join, from the bottom	0.0828609	1.8063e-22	J	0.0005	2.25476	2.25476	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	one join, as it has to be broken	0.0735444	1.6032e-22	J	0.0005	2.00125	2.00125	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	quickest shaking over one join	0.233515	0.23351	-	1	0.233515	0.233515	0.00e+00	exact	B3LYP
+1.2	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	exact	B3LYP
+1.2	H2S	S-H, at rest	2.53421	2.6821e-07	m	2000	1.34105	1.34105	0.00e+00	exact	coupled clusters with threes
+1.2	H2S	angle H-S-H, at rest	92.2265	92.227	degrees	1	92.2265	92.2265	0.00e+00	exact	coupled clusters with threes
+1.2	H2S	quickest shaking, smooth	0.0122878	2.6786e-23	J	0.0005	0.334367	0.334367	0.00e+00	exact	B3LYP
+1.2	H2S	slowest shaking, smooth	0.00553077	1.2056e-23	J	0.0005	0.1505	0.1505	0.00e+00	exact	B3LYP
+1.2	H2S	one join, from the bottom	0.148126	3.229e-22	J	0.0005	4.03071	4.03071	0.00e+00	exact	coupled clusters with threes
+1.2	H2S	one join, as it has to be broken	0.139258	3.0356e-22	J	0.0005	3.7894	3.7894	0.00e+00	exact	coupled clusters with threes
+1.2	H2S	quickest shaking over one join	0.0882375	0.088238	-	1	0.0882375	0.0882375	0.00e+00	exact	B3LYP
+1.2	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	exact	B3LYP
+1.2	H2	first step	0.0189447	4.1297e-23	J	0.0005	0.515513	0.515513	0.00e+00	exact	coupled clusters with threes
+1.2	H2	first step over one join	0.115482	0.11548	-	1	0.115482	0.115482	0.00e+00	exact	coupled clusters with threes
+1.2	HI	H-I, at rest	3.04204	3.2196e-07	m	2000	1.60978	1.60978	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	HI	H-I, mean, as it shakes	3.07343	3.2528e-07	m	2000	1.62639	1.62639	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	HI	quickest shaking, smooth	0.0106635	2.3245e-23	J	0.0005	0.290168	0.290168	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	HI	one join, from the bottom	0.119372	2.6022e-22	J	0.0005	3.24827	3.24827	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	HI	one join, as it has to be broken	0.11404	2.4859e-22	J	0.0005	3.10319	3.10319	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	HI	quickest shaking over one join	0.0935064	0.093506	-	1	0.0935064	0.0935064	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	I2	I-I, at rest	5.02108	5.3141e-07	m	2000	2.65704	2.65704	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	I2	I-I, mean, as it shakes	5.02551	5.3188e-07	m	2000	2.65938	2.65938	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	I2	quickest shaking, smooth	0.0010365	2.2594e-24	J	0.0005	0.0282046	0.0282046	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	I2	one join, from the bottom	0.0667425	1.4549e-22	J	0.0005	1.81616	1.81616	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	I2	one join, as it has to be broken	0.0662242	1.4436e-22	J	0.0005	1.80205	1.80205	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	I2	quickest shaking over one join	0.0156514	0.015651	-	1	0.0156514	0.0156514	0.00e+00	exact	PBE0, all electrons, light by two components
+1.2	NH3	ridge	0.00882315	1.9233e-23	J	0.0005	0.24009	0.24009	0.00e+00	exact	coupled clusters with threes
+1.2	NH3	hop, inside out	5.36952e-06	1.1705e-26	J	0.0005	0.000146112	0.000146112	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	ridge, far side	0.00166958	3.6395e-24	J	0.0005	0.0454316	0.0454316	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	ridge, over nought	0.0118066	2.5737e-23	J	0.0005	0.321274	0.321274	0.00e+00	exact	coupled clusters with threes
+1.2	H2O2	hop, one twist to the other	6.41055e-05	6.4106e-05	degrees	1	6.41055e-05	6.41055e-05	0.00e+00	exact	coupled clusters with threes
+2.1	H2	H-H, at rest	1.40519	1.144e-10	m	1.5385	0.743594	0.743589	6.18e-06	1e-05, put: a tenth	coupled clusters with threes
+2.1	H2	H-H, mean, as it shakes	1.44982	1.1803e-10	m	1.5385	0.767212	0.767208	5.99e-06	1e-05, put: a tenth	coupled clusters with threes
+2.1	H2	quickest shaking, smooth	0.0200434	3.692e-20	J	0.4225	0.545409	0.545409	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2	one join, from the bottom	0.173971	3.2045e-19	J	0.4225	4.73399	4.73399	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+2.1	H2	one join, as it has to be broken	0.16405	3.0218e-19	J	0.4225	4.46402	4.46402	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+2.1	H2	quickest shaking over one join	0.122179	0.12218	-	1	0.122179	0.122179	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2O	O-H, at rest	1.8137	1.4766e-10	m	1.5385	0.959766	0.959769	-3.54e-06	1e-05, put: a tenth	coupled clusters with threes
+2.1	H2O	angle H-O-H, at rest	103.573	103.57	degrees	1	103.573	103.538	3.36e-04	3e-05, put: a tenth	coupled clusters with threes
+2.1	H2O	quickest shaking, smooth	0.017811	3.2808e-20	J	0.4225	0.484662	0.484662	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2O	slowest shaking, smooth	0.00744228	1.3709e-20	J	0.4225	0.202515	0.202515	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2O	one join, from the bottom	0.194547	3.5835e-19	J	0.4225	5.2939	5.2897	7.95e-04	8e-05, put: a tenth	coupled clusters with threes
+2.1	H2O	one join, as it has to be broken	0.181824	3.3492e-19	J	0.4225	4.9477	4.94349	8.51e-04	9e-05, put: a tenth	coupled clusters with threes
+2.1	H2O	quickest shaking over one join	0.0979571	0.097957	-	1	0.0979571	0.0980405	-8.50e-04	9e-05, put: a tenth	B3LYP
+2.1	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	NH3	N-H, at rest	1.91699	1.5607e-10	m	1.5385	1.01443	1.01442	1.07e-05	1e-05, put: a tenth	coupled clusters with threes
+2.1	NH3	angle H-N-H, at rest	105.639	105.64	degrees	1	105.639	105.61	2.75e-04	3e-05, put: a tenth	coupled clusters with threes
+2.1	NH3	quickest shaking, smooth	0.0163532	3.0122e-20	J	0.4225	0.444992	0.444992	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	NH3	slowest shaking, smooth	0.00472362	8.7009e-21	J	0.4225	0.128536	0.128536	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	NH3	one join, from the bottom	0.179656	3.3093e-19	J	0.4225	4.88869	4.8859	5.73e-04	6e-05, put: a tenth	coupled clusters with threes
+2.1	NH3	one join, as it has to be broken	0.164538	3.0308e-19	J	0.4225	4.47731	4.47451	6.25e-04	6e-05, put: a tenth	coupled clusters with threes
+2.1	NH3	quickest shaking over one join	0.0993883	0.099388	-	1	0.0993883	0.0994505	-6.25e-04	6e-05, put: a tenth	B3LYP
+2.1	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	CH4	C-H, at rest	2.05843	1.6758e-10	m	1.5385	1.08927	1.08921	5.96e-05	1e-05, put: a tenth	coupled clusters with threes
+2.1	CH4	quickest shaking, smooth	0.0142741	2.6293e-20	J	0.4225	0.388419	0.388419	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	CH4	slowest shaking, smooth	0.00611392	1.1262e-20	J	0.4225	0.166368	0.166368	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	CH4	one join, from the bottom	0.17729	3.2657e-19	J	0.4225	4.82432	4.82373	1.23e-04	1e-05, put: a tenth	coupled clusters with threes
+2.1	CH4	one join, as it has to be broken	0.162475	2.9928e-19	J	0.4225	4.42117	4.42058	1.34e-04	1e-05, put: a tenth	coupled clusters with threes
+2.1	CH4	quickest shaking over one join	0.0878544	0.087854	-	1	0.0878544	0.0878662	-1.34e-04	1e-05, put: a tenth	B3LYP
+2.1	H2O2	O-O, at rest	2.75596	2.2437e-10	m	1.5385	1.45839	1.45878	-2.68e-04	3e-05, put: a tenth	coupled clusters with threes
+2.1	H2O2	O-H, at rest	1.82222	1.4835e-10	m	1.5385	0.964277	0.964281	-3.72e-06	1e-05, put: a tenth	coupled clusters with threes
+2.1	H2O2	angle O-O-H, at rest	99.5132	99.513	degrees	1	99.5132	99.4818	3.16e-04	3e-05, put: a tenth	coupled clusters with threes
+2.1	H2O2	twist, at rest	114.507	114.51	degrees	1	114.507	114.47	3.24e-04	3e-05, put: a tenth	coupled clusters with threes
+2.1	H2O2	quickest shaking, smooth	0.0171737	3.1634e-20	J	0.4225	0.467321	0.467321	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2O2	slowest shaking, smooth	0.00167489	3.0851e-21	J	0.4225	0.0455762	0.0455762	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2O2	one join, from the bottom	0.083028	1.5294e-19	J	0.4225	2.25931	2.25476	2.02e-03	2e-04, put: a tenth	coupled clusters with threes
+2.1	H2O2	one join, as it has to be broken	0.0737116	1.3578e-19	J	0.4225	2.00579	2.00125	2.27e-03	2e-04, put: a tenth	coupled clusters with threes
+2.1	H2O2	quickest shaking over one join	0.232986	0.23299	-	1	0.232986	0.233515	-2.27e-03	2e-04, put: a tenth	B3LYP
+2.1	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2S	S-H, at rest	2.53435	2.0633e-10	m	1.5385	1.34112	1.34105	5.46e-05	1e-05, put: a tenth	coupled clusters with threes
+2.1	H2S	angle H-S-H, at rest	92.2726	92.273	degrees	1	92.2726	92.2265	4.99e-04	5e-05, put: a tenth	coupled clusters with threes
+2.1	H2S	quickest shaking, smooth	0.0122878	2.2634e-20	J	0.4225	0.334367	0.334367	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2S	slowest shaking, smooth	0.00553077	1.0188e-20	J	0.4225	0.1505	0.1505	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2S	one join, from the bottom	0.148342	2.7324e-19	J	0.4225	4.03658	4.03071	1.46e-03	1e-04, put: a tenth	coupled clusters with threes
+2.1	H2S	one join, as it has to be broken	0.139474	2.5691e-19	J	0.4225	3.79528	3.7894	1.55e-03	2e-04, put: a tenth	coupled clusters with threes
+2.1	H2S	quickest shaking over one join	0.088101	0.088101	-	1	0.088101	0.0882375	-1.55e-03	2e-04, put: a tenth	B3LYP
+2.1	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	1e-05, put: a tenth	B3LYP
+2.1	H2	first step	0.0189447	3.4896e-20	J	0.4225	0.515513	0.515513	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+2.1	H2	first step over one join	0.115482	0.11548	-	1	0.115482	0.115482	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+2.1	HI	H-I, at rest	3.04913	2.4824e-10	m	1.5385	1.61353	1.60978	2.33e-03	7e-05	PBE0, all electrons, light by two components
+2.1	HI	H-I, mean, as it shakes	3.08045	2.5079e-10	m	1.5385	1.6301	1.62639	2.28e-03	7e-05	PBE0, all electrons, light by two components
+2.1	HI	quickest shaking, smooth	0.0107092	1.9726e-20	J	0.4225	0.291411	0.290168	4.29e-03	3e-03	PBE0, all electrons, light by two components
+2.1	HI	one join, from the bottom	0.123373	2.2725e-19	J	0.4225	3.35716	3.24827	3.35e-02	2e-02	PBE0, all electrons, light by two components
+2.1	HI	one join, as it has to be broken	0.118019	2.1739e-19	J	0.4225	3.21145	3.10319	3.49e-02	2e-02	PBE0, all electrons, light by two components
+2.1	HI	quickest shaking over one join	0.0907412	0.090741	-	1	0.0907412	0.0935064	-2.96e-02	2e-02	PBE0, all electrons, light by two components
+2.1	I2	I-I, at rest	5.03022	4.0952e-10	m	1.5385	2.66188	2.65704	1.82e-03	4e-04	PBE0, all electrons, light by two components
+2.1	I2	I-I, mean, as it shakes	5.03464	4.0988e-10	m	1.5385	2.66421	2.65938	1.82e-03	4e-04	PBE0, all electrons, light by two components
+2.1	I2	quickest shaking, smooth	0.00104076	1.9171e-21	J	0.4225	0.0283204	0.0282046	4.11e-03	3e-03	PBE0, all electrons, light by two components
+2.1	I2	one join, from the bottom	0.0731681	1.3478e-19	J	0.4225	1.99101	1.81616	9.63e-02	8e-02	PBE0, all electrons, light by two components
+2.1	I2	one join, as it has to be broken	0.0726477	1.3382e-19	J	0.4225	1.97685	1.80205	9.70e-02	8e-02	PBE0, all electrons, light by two components
+2.1	I2	quickest shaking over one join	0.0143261	0.014326	-	1	0.0143261	0.0156514	-8.47e-02	8e-02	PBE0, all electrons, light by two components
+2.1	NH3	ridge	0.00882315	1.6252e-20	J	0.4225	0.24009	0.24009	0.00e+00	0e+00	coupled clusters with threes
+2.1	NH3	hop, inside out	5.36952e-06	9.8906e-24	J	0.4225	0.000146112	0.000146112	0.00e+00	0e+00	coupled clusters with threes
+2.1	H2O2	ridge, far side	0.00166958	3.0754e-21	J	0.4225	0.0454316	0.0454316	0.00e+00	0e+00	coupled clusters with threes
+2.1	H2O2	ridge, over nought	0.0118066	2.1748e-20	J	0.4225	0.321274	0.321274	0.00e+00	0e+00	coupled clusters with threes
+2.1	H2O2	hop, one twist to the other	6.41055e-05	6.4106e-05	degrees	1	6.41055e-05	6.41055e-05	0.00e+00	0e+00	coupled clusters with threes
+5.1	H2	H-H, at rest	1.40569	2.5873e-11	m	0.34783	0.743857	0.743589	3.60e-04	4e-05, put: a tenth	coupled clusters with threes
+5.1	H2	H-H, mean, as it shakes	1.47533	2.7155e-11	m	0.34783	0.780712	0.767208	1.76e-02	2e-03, put: a tenth	coupled clusters with threes
+5.1	H2	quickest shaking, smooth	0.0303973	4.7626e-19	J	5.4502	0.545409	0.545409	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	H2	one join, from the bottom	0.173971	2.7257e-18	J	3.5937	4.73399	4.73399	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+5.1	H2	one join, as it has to be broken	0.159006	2.4913e-18	J	3.5937	4.32676	4.46402	-3.07e-02	3e-03, put: a tenth	coupled clusters with threes
+5.1	H2	quickest shaking over one join	0.191172	0.19117	-	1	0.191172	0.122179	5.65e-01	6e-02, put: a tenth	B3LYP
+5.1	H2O	O-H, at rest	1.81381	3.3385e-11	m	0.34783	0.959829	0.959769	6.20e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1	H2O	angle H-O-H, at rest	103.526	103.53	degrees	1	103.526	103.538	-1.19e-04	1e-05, put: a tenth	coupled clusters with threes
+5.1	H2O	quickest shaking, smooth	0.0270117	4.2322e-19	J	5.4502	0.484662	0.484662	2.22e-16	1e-05, put: a tenth	B3LYP
+5.1	H2O	slowest shaking, smooth	0.0112868	1.7684e-19	J	5.4502	0.202515	0.202515	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	H2O	one join, from the bottom	0.194242	3.0434e-18	J	3.5937	5.2856	5.2897	-7.75e-04	8e-05, put: a tenth	coupled clusters with threes
+5.1	H2O	one join, as it has to be broken	0.174947	2.741e-18	J	3.5937	4.76055	4.94349	-3.70e-02	4e-03, put: a tenth	coupled clusters with threes
+5.1	H2O	quickest shaking over one join	0.1544	0.1544	-	1	0.1544	0.0980405	5.75e-01	6e-02, put: a tenth	B3LYP
+5.1	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	NH3	N-H, at rest	1.91708	3.5286e-11	m	0.34783	1.01447	1.01442	5.55e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1	NH3	angle H-N-H, at rest	105.617	105.62	degrees	1	105.617	105.61	6.14e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1	NH3	quickest shaking, smooth	0.0248008	3.8857e-19	J	5.4502	0.444992	0.444992	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	NH3	slowest shaking, smooth	0.00716372	1.1224e-19	J	5.4502	0.128536	0.128536	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	NH3	one join, from the bottom	0.179453	2.8116e-18	J	3.5937	4.88317	4.8859	-5.58e-04	6e-05, put: a tenth	coupled clusters with threes
+5.1	NH3	one join, as it has to be broken	0.156526	2.4524e-18	J	3.5937	4.25928	4.47451	-4.81e-02	5e-03, put: a tenth	coupled clusters with threes
+5.1	NH3	quickest shaking over one join	0.158446	0.15845	-	1	0.158446	0.0994505	5.93e-01	6e-02, put: a tenth	B3LYP
+5.1	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	CH4	C-H, at rest	2.05841	3.7887e-11	m	0.34783	1.08926	1.08921	4.83e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1	CH4	quickest shaking, smooth	0.0216478	3.3917e-19	J	5.4502	0.388419	0.388419	-1.11e-16	1e-05, put: a tenth	B3LYP
+5.1	CH4	slowest shaking, smooth	0.00927223	1.4528e-19	J	5.4502	0.166368	0.166368	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	CH4	one join, from the bottom	0.177247	2.7771e-18	J	3.5937	4.82315	4.82373	-1.20e-04	1e-05, put: a tenth	coupled clusters with threes
+5.1	CH4	one join, as it has to be broken	0.154779	2.425e-18	J	3.5937	4.21175	4.42058	-4.72e-02	5e-03, put: a tenth	coupled clusters with threes
+5.1	CH4	quickest shaking over one join	0.139863	0.13986	-	1	0.139863	0.0878662	5.92e-01	6e-02, put: a tenth	B3LYP
+5.1	H2O2	O-O, at rest	2.75746	5.0754e-11	m	0.34783	1.45919	1.45878	2.76e-04	3e-05, put: a tenth	coupled clusters with threes
+5.1	H2O2	O-H, at rest	1.82234	3.3542e-11	m	0.34783	0.964343	0.964281	6.50e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1	H2O2	angle O-O-H, at rest	99.4517	99.452	degrees	1	99.4517	99.4818	-3.03e-04	3e-05, put: a tenth	coupled clusters with threes
+5.1	H2O2	twist, at rest	114.584	114.58	degrees	1	114.584	114.47	1.00e-03	1e-04, put: a tenth	coupled clusters with threes
+5.1	H2O2	quickest shaking, smooth	0.0260452	4.0807e-19	J	5.4502	0.467321	0.467321	-1.11e-16	1e-05, put: a tenth	B3LYP
+5.1	H2O2	slowest shaking, smooth	0.0025401	3.9798e-20	J	5.4502	0.0455762	0.0455762	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	H2O2	one join, from the bottom	0.0826981	1.2957e-18	J	3.5937	2.25033	2.25476	-1.96e-03	2e-04, put: a tenth	coupled clusters with threes
+5.1	H2O2	one join, as it has to be broken	0.068569	1.0743e-18	J	3.5937	1.86586	2.00125	-6.77e-02	7e-03, put: a tenth	coupled clusters with threes
+5.1	H2O2	quickest shaking over one join	0.37984	0.37984	-	1	0.37984	0.233515	6.27e-01	6e-02, put: a tenth	B3LYP
+5.1	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	H2S	S-H, at rest	2.53437	4.6648e-11	m	0.34783	1.34113	1.34105	6.17e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1	H2S	angle H-S-H, at rest	92.1876	92.188	degrees	1	92.1876	92.2265	-4.22e-04	4e-05, put: a tenth	coupled clusters with threes
+5.1	H2S	quickest shaking, smooth	0.0186353	2.9198e-19	J	5.4502	0.334367	0.334367	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	H2S	slowest shaking, smooth	0.00838782	1.3142e-19	J	5.4502	0.1505	0.1505	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	H2S	one join, from the bottom	0.147916	2.3175e-18	J	3.5937	4.02499	4.03071	-1.42e-03	1e-04, put: a tenth	coupled clusters with threes
+5.1	H2S	one join, as it has to be broken	0.134467	2.1068e-18	J	3.5937	3.65903	3.7894	-3.44e-02	3e-03, put: a tenth	coupled clusters with threes
+5.1	H2S	quickest shaking over one join	0.138587	0.13859	-	1	0.138587	0.0882375	5.71e-01	6e-02, put: a tenth	B3LYP
+5.1	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1	H2	first step	0.0278827	4.3686e-19	J	5.4502	0.500289	0.515513	-2.95e-02	3e-03, put: a tenth	coupled clusters with threes
+5.1	H2	first step over one join	0.175357	0.17536	-	1	0.175357	0.115482	5.18e-01	5e-02, put: a tenth	coupled clusters with threes
+5.1	HI	H-I, at rest	3.03561	5.5874e-11	m	0.34783	1.60637	1.60978	-2.12e-03	2e-06	PBE0, all electrons, light by two components
+5.1	HI	H-I, mean, as it shakes	3.08328	5.6751e-11	m	0.34783	1.6316	1.62639	3.20e-03	2e-06	PBE0, all electrons, light by two components
+5.1	HI	quickest shaking, smooth	0.0160992	2.5224e-19	J	5.4502	0.288862	0.290168	-4.50e-03	3e-03	PBE0, all electrons, light by two components
+5.1	HI	one join, from the bottom	0.115472	1.8092e-18	J	3.5937	3.14214	3.24827	-3.27e-02	2e-02	PBE0, all electrons, light by two components
+5.1	HI	one join, as it has to be broken	0.107422	1.6831e-18	J	3.5937	2.9231	3.10319	-5.80e-02	2e-02	PBE0, all electrons, light by two components
+5.1	HI	quickest shaking over one join	0.149869	0.14987	-	1	0.149869	0.0935064	6.03e-01	2e-02	PBE0, all electrons, light by two components
+5.1	I2	I-I, at rest	5.01105	9.2234e-11	m	0.34783	2.65173	2.65704	-2.00e-03	5e-04	PBE0, all electrons, light by two components
+5.1	I2	I-I, mean, as it shakes	5.01777	9.2358e-11	m	0.34783	2.65529	2.65938	-1.54e-03	5e-04	PBE0, all electrons, light by two components
+5.1	I2	quickest shaking, smooth	0.00156693	2.455e-20	J	5.4502	0.0281149	0.0282046	-3.18e-03	3e-03	PBE0, all electrons, light by two components
+5.1	I2	one join, from the bottom	0.0606211	9.498e-19	J	3.5937	1.64959	1.81616	-9.17e-02	8e-02	PBE0, all electrons, light by two components
+5.1	I2	one join, as it has to be broken	0.0598377	9.3753e-19	J	3.5937	1.62827	1.80205	-9.64e-02	8e-02	PBE0, all electrons, light by two components
+5.1	I2	quickest shaking over one join	0.0261864	0.026186	-	1	0.0261864	0.0156514	6.73e-01	8e-02	PBE0, all electrons, light by two components
+5.1	NH3	ridge	0.00882315	1.3824e-19	J	3.5937	0.24009	0.24009	0.00e+00	0e+00	coupled clusters with threes
+5.1	NH3	hop, inside out	0.000139524	2.186e-21	J	3.5937	0.00379665	0.000146112	2.50e+01	3e-01	coupled clusters with threes
+5.1	H2O2	ridge, far side	0.00166958	2.6159e-20	J	3.5937	0.0454316	0.0454316	0.00e+00	0e+00	coupled clusters with threes
+5.1	H2O2	ridge, over nought	0.0118066	1.8498e-19	J	3.5937	0.321274	0.321274	0.00e+00	0e+00	coupled clusters with threes
+5.1	H2O2	hop, one twist to the other	0.000317294	0.00031729	degrees	1	0.000317294	6.41055e-05	3.95e+00	2e-01	coupled clusters with threes
+5.1, heavy hydrogen	H2	H-H, at rest	1.40523	2.5865e-11	m	0.34783	0.743617	0.743589	3.64e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2	H-H, mean, as it shakes	1.45336	2.6751e-11	m	0.34783	0.769087	0.767208	2.45e-03	2e-04, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2	quickest shaking, smooth	0.0215024	3.369e-19	J	5.4502	0.385811	0.545409	-2.93e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2	one join, from the bottom	0.173971	2.7257e-18	J	3.5937	4.73399	4.73399	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2	one join, as it has to be broken	0.163335	2.5591e-18	J	3.5937	4.44458	4.46402	-4.35e-03	4e-04, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2	quickest shaking over one join	0.131646	0.13165	-	1	0.131646	0.122179	7.75e-02	8e-03, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2O	O-H, at rest	1.81372	3.3384e-11	m	0.34783	0.959777	0.959769	8.06e-06	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O	angle H-O-H, at rest	103.509	103.51	degrees	1	103.509	103.538	-2.85e-04	3e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O	quickest shaking, smooth	0.0196648	3.081e-19	J	5.4502	0.352839	0.484662	-2.72e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2O	slowest shaking, smooth	0.00821689	1.2874e-19	J	5.4502	0.147433	0.202515	-2.72e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2O	one join, from the bottom	0.194242	3.0434e-18	J	3.5937	5.2856	5.2897	-7.75e-04	8e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O	one join, as it has to be broken	0.180195	2.8233e-18	J	3.5937	4.90336	4.94349	-8.12e-03	8e-04, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O	quickest shaking over one join	0.109131	0.10913	-	1	0.109131	0.0980405	1.13e-01	1e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1, heavy hydrogen	NH3	N-H, at rest	1.91697	3.5284e-11	m	0.34783	1.01442	1.01442	-1.06e-06	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	NH3	angle H-N-H, at rest	105.588	105.59	degrees	1	105.588	105.61	-2.04e-04	2e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	NH3	quickest shaking, smooth	0.018122	2.8393e-19	J	5.4502	0.325158	0.444992	-2.69e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	NH3	slowest shaking, smooth	0.00523456	8.2014e-20	J	5.4502	0.093922	0.128536	-2.69e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	NH3	one join, from the bottom	0.179453	2.8116e-18	J	3.5937	4.88317	4.8859	-5.58e-04	6e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	NH3	one join, as it has to be broken	0.1627	2.5492e-18	J	3.5937	4.42729	4.47451	-1.06e-02	1e-03, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	NH3	quickest shaking over one join	0.111383	0.11138	-	1	0.111383	0.0994505	1.20e-01	1e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1, heavy hydrogen	CH4	C-H, at rest	2.05823	3.7884e-11	m	0.34783	1.08917	1.08921	-3.75e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	CH4	quickest shaking, smooth	0.0160646	2.517e-19	J	5.4502	0.288242	0.388419	-2.58e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	CH4	slowest shaking, smooth	0.00688083	1.0781e-19	J	5.4502	0.12346	0.166368	-2.58e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	CH4	one join, from the bottom	0.177247	2.7771e-18	J	3.5937	4.82315	4.82373	-1.20e-04	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	CH4	one join, as it has to be broken	0.160819	2.5197e-18	J	3.5937	4.3761	4.42058	-1.01e-02	1e-03, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	CH4	quickest shaking over one join	0.0998928	0.099893	-	1	0.0998928	0.0878662	1.37e-01	1e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2O2	O-O, at rest	2.75742	5.0753e-11	m	0.34783	1.45916	1.45878	2.60e-04	3e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	O-H, at rest	1.82224	3.354e-11	m	0.34783	0.964286	0.964281	5.46e-06	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	angle O-O-H, at rest	99.4529	99.453	degrees	1	99.4529	99.4818	-2.91e-04	3e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	twist, at rest	114.461	114.46	degrees	1	114.461	114.47	-8.03e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	quickest shaking, smooth	0.0189612	2.9708e-19	J	5.4502	0.340214	0.467321	-2.72e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2O2	slowest shaking, smooth	0.00184922	2.8973e-20	J	5.4502	0.0331799	0.0455762	-2.72e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2O2	one join, from the bottom	0.0826981	1.2957e-18	J	3.5937	2.25033	2.25476	-1.96e-03	2e-04, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	one join, as it has to be broken	0.0720986	1.1296e-18	J	3.5937	1.9619	2.00125	-1.97e-02	2e-03, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	quickest shaking over one join	0.26299	0.26299	-	1	0.26299	0.233515	1.26e-01	1e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2S	S-H, at rest	2.53412	4.6643e-11	m	0.34783	1.341	1.34105	-3.42e-05	1e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2S	angle H-S-H, at rest	92.1824	92.182	degrees	1	92.1824	92.2265	-4.78e-04	5e-05, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2S	quickest shaking, smooth	0.0133818	2.0966e-19	J	5.4502	0.240106	0.334367	-2.82e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2S	slowest shaking, smooth	0.00602321	9.4371e-20	J	5.4502	0.108072	0.1505	-2.82e-01	3e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2S	one join, from the bottom	0.147916	2.3175e-18	J	3.5937	4.02499	4.03071	-1.42e-03	1e-04, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2S	one join, as it has to be broken	0.138258	2.1662e-18	J	3.5937	3.7622	3.7894	-7.18e-03	7e-04, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2S	quickest shaking over one join	0.0967887	0.096789	-	1	0.0967887	0.0882375	9.69e-02	1e-02, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	1e-05, put: a tenth	B3LYP
+5.1, heavy hydrogen	H2	first step	0.0202388	3.171e-19	J	5.4502	0.363138	0.515513	-2.96e-01	3e-02, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	H2	first step over one join	0.123909	0.12391	-	1	0.123909	0.115482	7.30e-02	7e-03, put: a tenth	coupled clusters with threes
+5.1, heavy hydrogen	HI	H-I, at rest	3.03561	5.5874e-11	m	0.34783	1.60637	1.60978	-2.12e-03	2e-06	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	HI	H-I, mean, as it shakes	3.06946	5.6497e-11	m	0.34783	1.62429	1.62639	-1.29e-03	2e-06	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	HI	quickest shaking, smooth	0.0114329	1.7913e-19	J	5.4502	0.205137	0.290168	-2.93e-01	3e-03	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	HI	one join, from the bottom	0.115472	1.8092e-18	J	3.5937	3.14214	3.24827	-3.27e-02	2e-02	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	HI	one join, as it has to be broken	0.109755	1.7196e-18	J	3.5937	2.98659	3.10319	-3.76e-02	2e-02	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	HI	quickest shaking over one join	0.104168	0.10417	-	1	0.104168	0.0935064	1.14e-01	2e-02	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	I2	I-I, at rest	5.01105	9.2234e-11	m	0.34783	2.65173	2.65704	-2.00e-03	5e-04	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	I2	I-I, mean, as it shakes	5.01777	9.2358e-11	m	0.34783	2.65529	2.65938	-1.54e-03	5e-04	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	I2	quickest shaking, smooth	0.00156693	2.455e-20	J	5.4502	0.0281149	0.0282046	-3.18e-03	3e-03	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	I2	one join, from the bottom	0.0606211	9.498e-19	J	3.5937	1.64959	1.81616	-9.17e-02	8e-02	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	I2	one join, as it has to be broken	0.0598377	9.3753e-19	J	3.5937	1.62827	1.80205	-9.64e-02	8e-02	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	I2	quickest shaking over one join	0.0261864	0.026186	-	1	0.0261864	0.0156514	6.73e-01	8e-02	PBE0, all electrons, light by two components
+5.1, heavy hydrogen	NH3	ridge	0.00882315	1.3824e-19	J	3.5937	0.24009	0.24009	0.00e+00	0e+00	coupled clusters with threes
+5.1, heavy hydrogen	NH3	hop, inside out	1.95468e-05	3.0626e-22	J	3.5937	0.000531897	0.000146112	2.64e+00	1e-01	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	ridge, far side	0.00166958	2.6159e-20	J	3.5937	0.0454316	0.0454316	0.00e+00	0e+00	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	ridge, over nought	0.0118066	1.8498e-19	J	3.5937	0.321274	0.321274	0.00e+00	0e+00	coupled clusters with threes
+5.1, heavy hydrogen	H2O2	hop, one twist to the other	0.000101453	0.00010145	degrees	1	0.000101453	6.41055e-05	5.83e-01	4e-02	coupled clusters with threes
+7.1	H2	H-H, at rest	1.40618	7.0869e-11	m	0.95238	0.74412	0.743589	7.13e-04	7e-05, put: a tenth	coupled clusters with threes
+7.1	H2	H-H, mean, as it shakes	1.49323	7.5256e-11	m	0.95238	0.790184	0.767208	2.99e-02	3e-03, put: a tenth	coupled clusters with threes
+7.1	H2	quickest shaking, smooth	0.0374978	5.1496e-20	J	0.58931	0.545409	0.545409	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	H2	one join, from the bottom	0.173971	2.3892e-19	J	0.315	4.73399	4.73399	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+7.1	H2	one join, as it has to be broken	0.155579	2.1366e-19	J	0.315	4.23352	4.46402	-5.16e-02	5e-03, put: a tenth	coupled clusters with threes
+7.1	H2	quickest shaking over one join	0.241021	0.24102	-	1	0.241021	0.122179	9.73e-01	1e-01, put: a tenth	B3LYP
+7.1	H2O	O-H, at rest	1.81389	9.1416e-11	m	0.95238	0.959872	0.959769	1.06e-04	1e-05, put: a tenth	coupled clusters with threes
+7.1	H2O	angle H-O-H, at rest	103.635	103.63	degrees	1	103.635	103.538	9.33e-04	9e-05, put: a tenth	coupled clusters with threes
+7.1	H2O	quickest shaking, smooth	0.0333213	4.5761e-20	J	0.58931	0.484662	0.484662	-1.11e-16	1e-05, put: a tenth	B3LYP
+7.1	H2O	slowest shaking, smooth	0.0139232	1.9121e-20	J	0.58931	0.202515	0.202515	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	H2O	one join, from the bottom	0.194636	2.673e-19	J	0.315	5.29632	5.2897	1.25e-03	1e-04, put: a tenth	coupled clusters with threes
+7.1	H2O	one join, as it has to be broken	0.170834	2.3461e-19	J	0.315	4.64863	4.94349	-5.96e-02	6e-03, put: a tenth	coupled clusters with threes
+7.1	H2O	quickest shaking over one join	0.195051	0.19505	-	1	0.195051	0.0980405	9.89e-01	1e-01, put: a tenth	B3LYP
+7.1	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	NH3	N-H, at rest	1.91725	9.6625e-11	m	0.95238	1.01456	1.01442	1.43e-04	1e-05, put: a tenth	coupled clusters with threes
+7.1	NH3	angle H-N-H, at rest	105.723	105.72	degrees	1	105.723	105.61	1.07e-03	1e-04, put: a tenth	coupled clusters with threes
+7.1	NH3	quickest shaking, smooth	0.030594	4.2015e-20	J	0.58931	0.444992	0.444992	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	NH3	slowest shaking, smooth	0.00883708	1.2136e-20	J	0.58931	0.128536	0.128536	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	NH3	one join, from the bottom	0.179715	2.4681e-19	J	0.315	4.8903	4.8859	9.02e-04	9e-05, put: a tenth	coupled clusters with threes
+7.1	NH3	one join, as it has to be broken	0.151432	2.0796e-19	J	0.315	4.12068	4.47451	-7.91e-02	8e-03, put: a tenth	coupled clusters with threes
+7.1	NH3	quickest shaking over one join	0.202031	0.20203	-	1	0.202031	0.0994505	1.03e+00	1e-01, put: a tenth	B3LYP
+7.1	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	CH4	C-H, at rest	2.05892	1.0377e-10	m	0.95238	1.08953	1.08921	2.98e-04	3e-05, put: a tenth	coupled clusters with threes
+7.1	CH4	quickest shaking, smooth	0.0267045	3.6674e-20	J	0.58931	0.388419	0.388419	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	CH4	slowest shaking, smooth	0.0114381	1.5708e-20	J	0.58931	0.166368	0.166368	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	CH4	one join, from the bottom	0.177303	2.4349e-19	J	0.315	4.82466	4.82373	1.94e-04	2e-05, put: a tenth	coupled clusters with threes
+7.1	CH4	one join, as it has to be broken	0.149586	2.0543e-19	J	0.315	4.07044	4.42058	-7.92e-02	8e-03, put: a tenth	coupled clusters with threes
+7.1	CH4	quickest shaking over one join	0.178523	0.17852	-	1	0.178523	0.0878662	1.03e+00	1e-01, put: a tenth	B3LYP
+7.1	H2O2	O-O, at rest	2.75561	1.3888e-10	m	0.95238	1.45821	1.45878	-3.96e-04	4e-05, put: a tenth	coupled clusters with threes
+7.1	H2O2	O-H, at rest	1.82243	9.1846e-11	m	0.95238	0.964388	0.964281	1.11e-04	1e-05, put: a tenth	coupled clusters with threes
+7.1	H2O2	angle O-O-H, at rest	99.5321	99.532	degrees	1	99.5321	99.4818	5.05e-04	5e-05, put: a tenth	coupled clusters with threes
+7.1	H2O2	twist, at rest	114.818	114.82	degrees	1	114.818	114.47	3.05e-03	3e-04, put: a tenth	coupled clusters with threes
+7.1	H2O2	quickest shaking, smooth	0.0321291	4.4124e-20	J	0.58931	0.467321	0.467321	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	H2O2	slowest shaking, smooth	0.00313344	4.3032e-21	J	0.58931	0.0455762	0.0455762	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	H2O2	one join, from the bottom	0.0831242	1.1416e-19	J	0.315	2.26193	2.25476	3.18e-03	3e-04, put: a tenth	coupled clusters with threes
+7.1	H2O2	one join, as it has to be broken	0.0656948	9.022e-20	J	0.315	1.78765	2.00125	-1.07e-01	1e-02, put: a tenth	coupled clusters with threes
+7.1	H2O2	quickest shaking over one join	0.489066	0.48907	-	1	0.489066	0.233515	1.09e+00	1e-01, put: a tenth	B3LYP
+7.1	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	H2S	S-H, at rest	2.53497	1.2776e-10	m	0.95238	1.34145	1.34105	3.01e-04	3e-05, put: a tenth	coupled clusters with threes
+7.1	H2S	angle H-S-H, at rest	92.3108	92.311	degrees	1	92.3108	92.2265	9.14e-04	9e-05, put: a tenth	coupled clusters with threes
+7.1	H2S	quickest shaking, smooth	0.0229883	3.157e-20	J	0.58931	0.334367	0.334367	2.22e-16	1e-05, put: a tenth	B3LYP
+7.1	H2S	slowest shaking, smooth	0.0103471	1.421e-20	J	0.58931	0.1505	0.1505	-2.22e-16	1e-05, put: a tenth	B3LYP
+7.1	H2S	one join, from the bottom	0.148466	2.0389e-19	J	0.315	4.03996	4.03071	2.30e-03	2e-04, put: a tenth	coupled clusters with threes
+7.1	H2S	one join, as it has to be broken	0.131876	1.8111e-19	J	0.315	3.58852	3.7894	-5.30e-02	5e-03, put: a tenth	coupled clusters with threes
+7.1	H2S	quickest shaking over one join	0.174318	0.17432	-	1	0.174318	0.0882375	9.76e-01	1e-01, put: a tenth	B3LYP
+7.1	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	1e-05, put: a tenth	B3LYP
+7.1	H2	first step	0.0336838	4.6259e-20	J	0.58931	0.489934	0.515513	-4.96e-02	5e-03, put: a tenth	coupled clusters with threes
+7.1	H2	first step over one join	0.216506	0.21651	-	1	0.216506	0.115482	8.75e-01	9e-02, put: a tenth	coupled clusters with threes
+7.1	HI	H-I, at rest	3.05341	1.5389e-10	m	0.95238	1.61579	1.60978	3.74e-03	1e-04	PBE0, all electrons, light by two components
+7.1	HI	H-I, mean, as it shakes	3.11188	1.5683e-10	m	0.95238	1.64674	1.62639	1.25e-02	1e-04	PBE0, all electrons, light by two components
+7.1	HI	quickest shaking, smooth	0.0200807	2.7577e-20	J	0.58931	0.292075	0.290168	6.57e-03	5e-03	PBE0, all electrons, light by two components
+7.1	HI	one join, from the bottom	0.12567	1.7259e-19	J	0.315	3.41966	3.24827	5.28e-02	4e-02	PBE0, all electrons, light by two components
+7.1	HI	one join, as it has to be broken	0.11563	1.588e-19	J	0.315	3.14645	3.10319	1.39e-02	4e-02	PBE0, all electrons, light by two components
+7.1	HI	quickest shaking over one join	0.173663	0.17366	-	1	0.173663	0.0935064	8.57e-01	4e-02	PBE0, all electrons, light by two components
+7.1	I2	I-I, at rest	5.03501	2.5375e-10	m	0.95238	2.66441	2.65704	2.77e-03	7e-04	PBE0, all electrons, light by two components
+7.1	I2	I-I, mean, as it shakes	5.04326	2.5417e-10	m	0.95238	2.66878	2.65938	3.53e-03	7e-04	PBE0, all electrons, light by two components
+7.1	I2	quickest shaking, smooth	0.00195244	2.6813e-21	J	0.58931	0.0283985	0.0282046	6.87e-03	5e-03	PBE0, all electrons, light by two components
+7.1	I2	one join, from the bottom	0.0769278	1.0565e-19	J	0.315	2.09331	1.81616	1.53e-01	1e-01	PBE0, all electrons, light by two components
+7.1	I2	one join, as it has to be broken	0.0759516	1.0431e-19	J	0.315	2.06675	1.80205	1.47e-01	1e-01	PBE0, all electrons, light by two components
+7.1	I2	quickest shaking over one join	0.0257064	0.025706	-	1	0.0257064	0.0156514	6.42e-01	1e-01	PBE0, all electrons, light by two components
+7.1	NH3	ridge	0.00882315	1.2117e-20	J	0.315	0.24009	0.24009	0.00e+00	0e+00	coupled clusters with threes
+7.1	NH3	hop, inside out	0.00046825	6.4306e-22	J	0.315	0.0127417	0.000146112	8.62e+01	4e-01	coupled clusters with threes
+7.1	H2O2	ridge, far side	0.00166958	2.2929e-21	J	0.315	0.0454316	0.0454316	0.00e+00	0e+00	coupled clusters with threes
+7.1	H2O2	ridge, over nought	0.0118066	1.6214e-20	J	0.315	0.321274	0.321274	0.00e+00	0e+00	coupled clusters with threes
+7.1	H2O2	hop, one twist to the other	0.000571983	0.00057198	degrees	1	0.000571983	6.41055e-05	7.92e+00	2e-01	coupled clusters with threes
+z(n)	H2	H-H, at rest	1.40518	7.4359e-11	m	1	0.743589	0.743589	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2	H-H, mean, as it shakes	1.44981	7.6721e-11	m	1	0.767208	0.767208	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2	quickest shaking, smooth	0.0200434	8.7384e-20	J	1	0.545409	0.545409	0.00e+00	1e-05, put: a tenth	B3LYP
+z(n)	H2	one join, from the bottom	0.173971	7.5847e-19	J	1	4.73399	4.73399	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2	one join, as it has to be broken	0.16405	7.1521e-19	J	1	4.46402	4.46402	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2	quickest shaking over one join	0.122179	0.12218	-	1	0.122179	0.122179	0.00e+00	1e-05, put: a tenth	B3LYP
+z(n)	H2O	O-H, at rest	1.8137	9.5977e-11	m	1	0.95977	0.959769	7.70e-07	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O	angle H-O-H, at rest	103.538	103.54	degrees	1	103.538	103.538	-5.53e-06	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O	quickest shaking, smooth	0.0176341	7.688e-20	J	1	0.479847	0.484662	-9.93e-03	1e-03, put: a tenth	B3LYP
+z(n)	H2O	slowest shaking, smooth	0.00736834	3.2124e-20	J	1	0.200503	0.202515	-9.93e-03	1e-03, put: a tenth	B3LYP
+z(n)	H2O	one join, from the bottom	0.194393	8.475e-19	J	1	5.2897	5.2897	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O	one join, as it has to be broken	0.181796	7.9259e-19	J	1	4.94693	4.94349	6.96e-04	7e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O	quickest shaking over one join	0.096999	0.096999	-	1	0.096999	0.0980405	-1.06e-02	1e-03, put: a tenth	B3LYP
+z(n)	H2O	dipole over charge and width	0.76442	0.76442	-	1	0.76442	0.76442	0.00e+00	1e-05, put: a tenth	B3LYP
+z(n)	NH3	N-H, at rest	1.91697	1.0144e-10	m	1	1.01442	1.01442	-4.21e-07	1e-05, put: a tenth	coupled clusters with threes
+z(n)	NH3	angle H-N-H, at rest	105.609	105.61	degrees	1	105.609	105.61	-7.54e-06	1e-05, put: a tenth	coupled clusters with threes
+z(n)	NH3	quickest shaking, smooth	0.0161692	7.0494e-20	J	1	0.439987	0.444992	-1.12e-02	1e-03, put: a tenth	B3LYP
+z(n)	NH3	slowest shaking, smooth	0.00467049	2.0362e-20	J	1	0.12709	0.128536	-1.12e-02	1e-03, put: a tenth	B3LYP
+z(n)	NH3	one join, from the bottom	0.179553	7.8281e-19	J	1	4.8859	4.8859	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	NH3	one join, as it has to be broken	0.164605	7.1764e-19	J	1	4.47914	4.47451	1.03e-03	1e-04, put: a tenth	coupled clusters with threes
+z(n)	NH3	quickest shaking over one join	0.0982302	0.09823	-	1	0.0982302	0.0994505	-1.23e-02	1e-03, put: a tenth	B3LYP
+z(n)	NH3	dipole over charge and width	0.63004	0.63004	-	1	0.63004	0.63004	0.00e+00	1e-05, put: a tenth	B3LYP
+z(n)	CH4	C-H, at rest	2.0583	1.0892e-10	m	1	1.08921	1.08921	-2.38e-06	1e-05, put: a tenth	coupled clusters with threes
+z(n)	CH4	quickest shaking, smooth	0.0140325	6.1178e-20	J	1	0.381844	0.388419	-1.69e-02	2e-03, put: a tenth	B3LYP
+z(n)	CH4	slowest shaking, smooth	0.00601043	2.6204e-20	J	1	0.163552	0.166368	-1.69e-02	2e-03, put: a tenth	B3LYP
+z(n)	CH4	one join, from the bottom	0.177269	7.7285e-19	J	1	4.82373	4.82373	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	CH4	one join, as it has to be broken	0.162625	7.09e-19	J	1	4.42526	4.42058	1.06e-03	1e-04, put: a tenth	coupled clusters with threes
+z(n)	CH4	quickest shaking over one join	0.0862875	0.086287	-	1	0.0862875	0.0878662	-1.80e-02	2e-03, put: a tenth	B3LYP
+z(n)	H2O2	O-O, at rest	2.7567	1.4588e-10	m	1	1.45879	1.45878	1.15e-06	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O2	O-H, at rest	1.82223	9.6428e-11	m	1	0.964282	0.964281	1.68e-06	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O2	angle O-O-H, at rest	99.4814	99.481	degrees	1	99.4814	99.4818	-4.63e-06	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O2	twist, at rest	114.467	114.47	degrees	1	114.467	114.47	-2.50e-05	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O2	quickest shaking, smooth	0.0170031	7.4129e-20	J	1	0.462678	0.467321	-9.93e-03	1e-03, put: a tenth	B3LYP
+z(n)	H2O2	slowest shaking, smooth	0.00165825	7.2296e-21	J	1	0.0451234	0.0455762	-9.93e-03	1e-03, put: a tenth	B3LYP
+z(n)	H2O2	one join, from the bottom	0.0828609	3.6125e-19	J	1	2.25476	2.25476	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2O2	one join, as it has to be broken	0.073769	3.2161e-19	J	1	2.00736	2.00125	3.05e-03	3e-04, put: a tenth	coupled clusters with threes
+z(n)	H2O2	quickest shaking over one join	0.230491	0.23049	-	1	0.230491	0.233515	-1.29e-02	1e-03, put: a tenth	B3LYP
+z(n)	H2O2	dipole over charge and width	0.69408	0.69408	-	1	0.69408	0.69408	0.00e+00	1e-05, put: a tenth	B3LYP
+z(n)	H2S	S-H, at rest	2.53421	1.341e-10	m	1	1.34104	1.34105	-5.18e-07	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2S	angle H-S-H, at rest	92.2265	92.226	degrees	1	92.2265	92.2265	-7.29e-07	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2S	quickest shaking, smooth	0.0122249	5.3298e-20	J	1	0.332657	0.334367	-5.12e-03	5e-04, put: a tenth	B3LYP
+z(n)	H2S	slowest shaking, smooth	0.00550248	2.3989e-20	J	1	0.14973	0.1505	-5.12e-03	5e-04, put: a tenth	B3LYP
+z(n)	H2S	one join, from the bottom	0.148126	6.4579e-19	J	1	4.03071	4.03071	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2S	one join, as it has to be broken	0.139303	6.0733e-19	J	1	3.79064	3.7894	3.26e-04	3e-05, put: a tenth	coupled clusters with threes
+z(n)	H2S	quickest shaking over one join	0.0877576	0.087758	-	1	0.0877576	0.0882375	-5.44e-03	5e-04, put: a tenth	B3LYP
+z(n)	H2S	dipole over charge and width	0.42065	0.42065	-	1	0.42065	0.42065	0.00e+00	1e-05, put: a tenth	B3LYP
+z(n)	H2	first step	0.0189447	8.2594e-20	J	1	0.515513	0.515513	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	H2	first step over one join	0.115482	0.11548	-	1	0.115482	0.115482	0.00e+00	1e-05, put: a tenth	coupled clusters with threes
+z(n)	HI	H-I, at rest	3.04204	1.6098e-10	m	1	1.60978	1.60978	0.00e+00	0e+00	PBE0, all electrons, light by two components
+z(n)	HI	H-I, mean, as it shakes	3.07339	1.6264e-10	m	1	1.62637	1.62639	-1.48e-05	0e+00	PBE0, all electrons, light by two components
+z(n)	HI	quickest shaking, smooth	0.010648	4.6422e-20	J	1	0.289746	0.290168	-1.45e-03	0e+00	PBE0, all electrons, light by two components
+z(n)	HI	one join, from the bottom	0.119372	5.2043e-19	J	1	3.24827	3.24827	0.00e+00	0e+00	PBE0, all electrons, light by two components
+z(n)	HI	one join, as it has to be broken	0.114048	4.9722e-19	J	1	3.1034	3.10319	6.79e-05	0e+00	PBE0, all electrons, light by two components
+z(n)	HI	quickest shaking over one join	0.0933641	0.093364	-	1	0.0933641	0.0935064	-1.52e-03	0e+00	PBE0, all electrons, light by two components
+z(n)	I2	I-I, at rest	5.02108	2.657e-10	m	1	2.65704	2.65704	0.00e+00	0e+00	PBE0, all electrons, light by two components
+z(n)	I2	I-I, mean, as it shakes	5.0246	2.6589e-10	m	1	2.6589	2.65938	-1.81e-04	0e+00	PBE0, all electrons, light by two components
+z(n)	I2	quickest shaking, smooth	0.000823587	3.5906e-21	J	1	0.0224109	0.0282046	-2.05e-01	0e+00	PBE0, all electrons, light by two components
+z(n)	I2	one join, from the bottom	0.0667425	2.9098e-19	J	1	1.81616	1.81616	0.00e+00	0e+00	PBE0, all electrons, light by two components
+z(n)	I2	one join, as it has to be broken	0.0663307	2.8918e-19	J	1	1.80495	1.80205	1.61e-03	0e+00	PBE0, all electrons, light by two components
+z(n)	I2	quickest shaking over one join	0.0124164	0.012416	-	1	0.0124164	0.0156514	-2.07e-01	0e+00	PBE0, all electrons, light by two components
+z(n)	NH3	ridge	0.00882315	3.8467e-20	J	1	0.24009	0.24009	0.00e+00	0e+00	coupled clusters with threes
+z(n)	NH3	hop, inside out	4.07609e-06	1.7771e-23	J	1	0.000110916	0.000146112	-2.41e-01	3e-02	coupled clusters with threes
+z(n)	H2O2	ridge, far side	0.00166958	7.2789e-21	J	1	0.0454316	0.0454316	0.00e+00	0e+00	coupled clusters with threes
+z(n)	H2O2	ridge, over nought	0.0118066	5.1474e-20	J	1	0.321274	0.321274	0.00e+00	0e+00	coupled clusters with threes
+z(n)	H2O2	hop, one twist to the other	6.07076e-05	6.0708e-05	degrees	1	6.07076e-05	6.41055e-05	-5.30e-02	5e-03	coupled clusters with threes
